@@ -1254,30 +1254,6 @@ window.LEAGUE_DATA = {
      "roundExact": true
     },
     {
-     "id": "l1",
-     "weather": {
-      "t": 39,
-      "c": "partly",
-      "src": "observed",
-      "at": "2026-11-18"
-     },
-     "comp": "league",
-     "round": 1,
-     "date": "2026-08-23",
-     "time": "21:00",
-     "home": "العلا",
-     "away": "الجبلين",
-     "venue": "استاد الأمير محمد بن عبدالعزيز (المدينة المنورة)",
-     "status": "played",
-     "score": [
-      3,
-      1
-     ],
-     "saffId": "33489",
-     "roundExact": true,
-     "timeSrc": "ysscores.com (14:00 New York), Saudi time"
-    },
-    {
      "id": "m33487",
      "saffId": "33487",
      "comp": "league",
@@ -1322,6 +1298,30 @@ window.LEAGUE_DATA = {
       "at": "2026-11-18"
      },
      "roundExact": true
+    },
+    {
+     "id": "l1",
+     "weather": {
+      "t": 39,
+      "c": "partly",
+      "src": "observed",
+      "at": "2026-11-18"
+     },
+     "comp": "league",
+     "round": 1,
+     "date": "2026-08-23",
+     "time": "21:00",
+     "home": "العلا",
+     "away": "الجبلين",
+     "venue": "استاد الأمير محمد بن عبدالعزيز (المدينة المنورة)",
+     "status": "played",
+     "score": [
+      3,
+      1
+     ],
+     "saffId": "33489",
+     "roundExact": true,
+     "timeSrc": "ysscores.com (14:00 New York), Saudi time"
     },
     {
      "id": "m33490",
@@ -1696,30 +1696,6 @@ window.LEAGUE_DATA = {
      "roundExact": true
     },
     {
-     "id": "l3",
-     "weather": {
-      "t": 39,
-      "c": "clear",
-      "src": "observed",
-      "at": "2026-11-18"
-     },
-     "comp": "league",
-     "round": 3,
-     "date": "2026-09-02",
-     "time": "20:40",
-     "home": "العلا",
-     "away": "الرائد",
-     "venue": "استاد الأمير محمد بن عبدالعزيز (المدينة المنورة)",
-     "status": "played",
-     "score": [
-      2,
-      0
-     ],
-     "saffId": "33507",
-     "roundExact": true,
-     "timeSrc": "ysscores.com (13:40 New York), Saudi time"
-    },
-    {
      "id": "m33505",
      "saffId": "33505",
      "comp": "league",
@@ -1764,6 +1740,30 @@ window.LEAGUE_DATA = {
       "at": "2026-11-18"
      },
      "roundExact": true
+    },
+    {
+     "id": "l3",
+     "weather": {
+      "t": 39,
+      "c": "clear",
+      "src": "observed",
+      "at": "2026-11-18"
+     },
+     "comp": "league",
+     "round": 3,
+     "date": "2026-09-02",
+     "time": "20:40",
+     "home": "العلا",
+     "away": "الرائد",
+     "venue": "استاد الأمير محمد بن عبدالعزيز (المدينة المنورة)",
+     "status": "played",
+     "score": [
+      2,
+      0
+     ],
+     "saffId": "33507",
+     "roundExact": true,
+     "timeSrc": "ysscores.com (13:40 New York), Saudi time"
     },
     {
      "id": "m33508",
@@ -2057,6 +2057,29 @@ window.LEAGUE_DATA = {
      "roundExact": true
     },
     {
+     "id": "m33520",
+     "saffId": "33520",
+     "comp": "league",
+     "round": 5,
+     "date": "2026-09-14",
+     "time": "18:50",
+     "home": "البكيرية",
+     "away": "ضمك",
+     "venue": "ملعب نادي البكيرية (البكيرية)",
+     "status": "played",
+     "score": [
+      1,
+      2
+     ],
+     "weather": {
+      "t": 40,
+      "c": "clear",
+      "src": "observed",
+      "at": "2026-11-18"
+     },
+     "roundExact": true
+    },
+    {
      "id": "l5",
      "weather": {
       "t": 42,
@@ -2079,29 +2102,6 @@ window.LEAGUE_DATA = {
      "saffId": "33521",
      "roundExact": true,
      "timeSrc": "ysscores.com (12:05 New York), Saudi time"
-    },
-    {
-     "id": "m33520",
-     "saffId": "33520",
-     "comp": "league",
-     "round": 5,
-     "date": "2026-09-14",
-     "time": "18:50",
-     "home": "البكيرية",
-     "away": "ضمك",
-     "venue": "ملعب نادي البكيرية (البكيرية)",
-     "status": "played",
-     "score": [
-      1,
-      2
-     ],
-     "weather": {
-      "t": 40,
-      "c": "clear",
-      "src": "observed",
-      "at": "2026-11-18"
-     },
-     "roundExact": true
     },
     {
      "id": "m33522",

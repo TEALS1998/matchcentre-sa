@@ -4034,8 +4034,11 @@ window.LEAGUE_DATA = {
      "home": "الحزم",
      "away": "النصر",
      "venue": "استاد مدينة الملك عبدالله الرياضية (بريدة)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      0,
+      1
+     ],
      "roundExact": true,
      "weather": {
       "t": 26,

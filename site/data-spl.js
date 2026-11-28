@@ -1,7 +1,7 @@
 /* Saudi Pro League (دوري روشن) match centre data: every club's fixtures, the table, venues and weather.
    Updated by scripts/league.mjs (LEAGUE=spl) from the SAFF website, championship 415. Same rules as data.js. */
 window.LEAGUE_DATA = {
- "lastChecked": "2026-11-28",
+ "lastChecked": "2026-11-29",
  "source": "https://www.saff.com.sa/championship.php?id=415",
  "current": "2026/27",
  "teams": {
@@ -661,7 +661,7 @@ window.LEAGUE_DATA = {
    ],
    "totalRounds": 34,
    "firstHalfRounds": 17,
-   "currentRound": 13,
+   "currentRound": 14,
    "zones": {
     "champion": 1,
     "relegation": 3
@@ -4181,10 +4181,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 28,
-      "c": "partly",
+      "t": 25,
+      "c": "cloud",
       "src": "forecast",
-      "at": "2026-11-28"
+      "at": "2026-11-29"
      }
     },
     {
@@ -4201,10 +4201,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 19,
+      "t": 20,
       "c": "cloud",
       "src": "forecast",
-      "at": "2026-11-28"
+      "at": "2026-11-29"
      }
     },
     {
@@ -4221,10 +4221,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 23,
+      "t": 22,
       "c": "partly",
       "src": "forecast",
-      "at": "2026-11-28"
+      "at": "2026-11-29"
      }
     },
     {
@@ -4241,10 +4241,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 16,
+      "t": 17,
       "c": "cloud",
       "src": "forecast",
-      "at": "2026-11-28"
+      "at": "2026-11-29"
      }
     },
     {
@@ -4261,10 +4261,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 23,
-      "c": "partly",
+      "t": 24,
+      "c": "cloud",
       "src": "forecast",
-      "at": "2026-11-28"
+      "at": "2026-11-29"
      }
     },
     {
@@ -4281,10 +4281,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 26,
-      "c": "partly",
+      "t": 27,
+      "c": "clear",
       "src": "forecast",
-      "at": "2026-11-28"
+      "at": "2026-11-29"
      }
     },
     {
@@ -4301,10 +4301,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 24,
+      "t": 21,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-11-28"
+      "at": "2026-11-29"
      }
     },
     {
@@ -4322,9 +4322,9 @@ window.LEAGUE_DATA = {
      "roundExact": true,
      "weather": {
       "t": 20,
-      "c": "partly",
+      "c": "sun",
       "src": "forecast",
-      "at": "2026-11-28"
+      "at": "2026-11-29"
      },
      "changes": [
       {
@@ -4357,10 +4357,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 25,
-      "c": "partly",
+      "t": 26,
+      "c": "clear",
       "src": "forecast",
-      "at": "2026-11-28"
+      "at": "2026-11-29"
      }
     },
     {
@@ -4377,10 +4377,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 18,
-      "c": "rain",
+      "t": 19,
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-11-28"
+      "at": "2026-11-29"
      },
      "changes": [
       {
@@ -4427,10 +4427,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 18,
-      "c": "rain",
+      "t": 19,
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-11-28"
+      "at": "2026-11-29"
      }
     },
     {
@@ -4447,10 +4447,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 15,
-      "c": "clear",
+      "t": 7,
+      "c": "cloud",
       "src": "forecast",
-      "at": "2026-11-28"
+      "at": "2026-11-29"
      }
     },
     {
@@ -4467,10 +4467,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 15,
-      "c": "clear",
+      "t": 10,
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-11-28"
+      "at": "2026-11-29"
      }
     },
     {
@@ -4487,10 +4487,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 21,
-      "c": "sun",
+      "t": 14,
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-11-28"
+      "at": "2026-11-29"
      }
     },
     {
@@ -4507,10 +4507,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 15,
-      "c": "partly",
+      "t": 9,
+      "c": "cloud",
       "src": "forecast",
-      "at": "2026-11-28"
+      "at": "2026-11-29"
      }
     },
     {
@@ -4527,10 +4527,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 27,
-      "c": "clear",
+      "t": 25,
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-11-28"
+      "at": "2026-11-29"
      }
     },
     {
@@ -4547,10 +4547,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 16,
+      "t": 17,
       "c": "sun",
       "src": "forecast",
-      "at": "2026-11-28"
+      "at": "2026-11-29"
      }
     },
     {
@@ -4567,10 +4567,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 24,
-      "c": "cloud",
+      "t": 19,
+      "c": "sun",
       "src": "forecast",
-      "at": "2026-11-28"
+      "at": "2026-11-29"
      }
     },
     {
@@ -4587,10 +4587,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 22,
-      "c": "partly",
+      "t": 14,
+      "c": "clear",
       "src": "forecast",
-      "at": "2026-11-28"
+      "at": "2026-11-29"
      }
     },
     {

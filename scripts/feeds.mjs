@@ -18,7 +18,7 @@ const PREFIX = process.env.NTFY_PREFIX || "matchcentre-sa";
 const SEND = process.env.NTFY !== "0";
 const DRY = process.env.DRY === "1";
 const STATE_DIR = path.join(ROOT, ".state");
-const SITE_URL = process.env.SITE_URL || "https://teals1998.github.io/yelo-league-centre";
+const SITE_URL = process.env.SITE_URL || "https://teals1998.github.io/matchcentre-sa";
 const MAX_ALERTS = 40;
 const STALE_MIN = 45;
 const log = (...a) => console.log("[feeds]", ...a);

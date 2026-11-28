@@ -122,7 +122,7 @@ td.pts{font-family:var(--dinc);font-size:19px;font-weight:800}
 .sc{font-family:var(--dinc);font-size:22px;font-weight:800;background:var(--night);color:#fff;border-radius:10px;padding:4px 10px;letter-spacing:.06em}
 .vs{font-family:var(--dinc);font-size:15px;font-weight:800;color:var(--muted);border:1px solid var(--line);border-radius:10px;padding:6px 12px}
 .m .v{grid-area:v;border-top:1px dashed var(--line);padding-top:8px;display:flex;justify-content:space-between;gap:8px;font-size:11px;color:var(--muted)}
-.m .v span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.m .v span{min-width:0;line-height:1.4}
 .m.chg{border-color:#e7c46c;box-shadow:0 0 0 3px rgba(231,196,108,.18)}
 .tag{display:inline-block;font-size:9.5px;font-weight:800;letter-spacing:.08em;background:#f6e7bf;color:#7a5a12;border-radius:5px;padding:1px 6px;margin-left:6px}
 /* leaders */
@@ -609,7 +609,7 @@ nav.innerHTML=Array.from({length:N},(_,i)=>`<button data-r="${i+1}" class="${i+1
 const card=m=>{const pp=m.status==="postponed",[dE,dA]=pp?["Postponed · date not set","مؤجلة · لم يُحدد الموعد"]:dd(m.date),w=pp?null:m.weather,wx=w&&WX[w.c];
   const s=m.status==="played"&&m.score?`<span class="sc">${m.score[0]} - ${m.score[1]}</span>`:m.status==="postponed"?`<span class="vs">PPD</span>`:`<span class="vs">${m.time||"VS"}</span>`;
   const pr=m.status!=="played"&&PM?PREDICT.match(PM,m.home,m.away):null,pc=x=>Math.round(x*100);
-  const prH=pr?`<div class="pr"><div class="pb"><span style="flex:${pr.pw};background:#5fa37c">${pc(pr.pw)}%</span><span style="flex:${pr.pd};background:#d2a941">${pc(pr.pd)}%</span><span style="flex:${pr.pl};background:#c96f68">${pc(pr.pl)}%</span></div><div class="pl"><span>فوز ${esc(m.home)}</span><span>تعادل · الأرجح <b dir="ltr" style="unicode-bidi:isolate">${pr.top[0][0]} - ${pr.top[0][1]}</b></span><span>فوز ${esc(m.away)}</span></div></div>`:"";
+  const prH=pr?`<div class="pr"><div class="pb"><span style="flex:${pr.pw};background:#5fa37c" title="${pc(pr.pw)}%">${pr.pw>=.09?pc(pr.pw)+"%":""}</span><span style="flex:${pr.pd};background:#d2a941" title="${pc(pr.pd)}%">${pr.pd>=.09?pc(pr.pd)+"%":""}</span><span style="flex:${pr.pl};background:#c96f68" title="${pc(pr.pl)}%">${pr.pl>=.09?pc(pr.pl)+"%":""}</span></div><div class="pl"><span>فوز ${esc(m.home)}</span><span>تعادل · الأرجح <b dir="ltr" style="unicode-bidi:isolate">${pr.top[0][0]} - ${pr.top[0][1]}</b></span><span>فوز ${esc(m.away)}</span></div></div>`:"";
   return `<div class="m${pr?" hp":""}${m.changes&&m.changes.length&&m.status!=="played"?" chg":""}"><div class="d"><span>${dE}${m.time&&!pp?" · "+m.time:""}${m.changes&&m.changes.length?`<span class="tag">CHANGED</span>`:""}</span><span class="ar">${dA}</span></div>
    <div class="t h"><img src="${LOGO(m.home)}" alt=""><b>${esc(TN(m.home))}</b><span class="ar">${esc(m.home)}</span></div>
    <div class="s">${s}</div>

@@ -130,6 +130,8 @@ body{background:var(--bg);color:var(--ink);font-family:var(--din);font-size:14px
 
 /* runway timeline */
 .runway svg{display:block;width:100%;height:auto;overflow:visible}
+.rscroll.rwide{overflow-x:auto;scrollbar-width:thin;padding-bottom:6px;mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent)}.rscroll.rwide #runway{min-width:0!important}
+.rhint{font-size:11.5px;color:var(--muted);margin:-4px 0 6px;display:flex;gap:8px;align-items:center}.rhint .ar{font-size:11.5px}
 .runway .m{cursor:default}
 .keys{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:11.5px;color:var(--muted);margin-top:8px}
 .keys i{display:inline-block;width:11px;height:11px;border-radius:50%;vertical-align:-1px;margin-right:5px}
@@ -389,7 +391,7 @@ html[data-theme="dark"] .in1 .big{color:#fff}
 .mrd{display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--navy);color:#fff;border-radius:7px;height:42px;position:relative}
 .mrd b{font-family:var(--dinc);font-size:16px}.mrd .ar{color:#cfd7e2!important;font-size:10px!important}
 .mdt,.mw{position:relative;min-width:0}
-.mw b,.mw .ar{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mw b,.mw .ar{display:block;overflow-wrap:anywhere;line-height:1.3}
 .mw small{display:inline-block;margin-top:2px;font-size:10.5px;font-weight:700;color:var(--muted)}
 .mw small.tight{color:#9a7a22}
 .mt{display:flex;align-items:center;gap:10px;min-width:0}
@@ -447,6 +449,7 @@ html[data-theme="dark"] .in1 .big{color:#fff}
 .qbox,.qbox.q1,.qbox.q2,.qbox.q3,.qbox.q4{border-radius:0 10px 10px 0}
 .qtg{margin-top:14px}
 @media (max-width:1100px){.qwrap{grid-template-columns:1fr}}
+@media (max-width:820px){#quad{overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:thin}#quad svg{min-width:700px}}
 /* ===== phone layout (laptop and desktop unchanged) ===== */
 .mnav{display:none}
 html{scroll-behavior:smooth}.sec,#matches{scroll-margin-top:12px}
@@ -614,7 +617,7 @@ footer{flex-direction:column}}
 .bpr>div:not(.bpl){display:flex;flex-direction:column;min-width:0}
 .bpr small{font-size:9.5px;font-weight:800;letter-spacing:.14em;color:var(--muted)}
 .bpr b{font-family:var(--dinc);font-size:38px;font-weight:700;color:var(--navy);line-height:1;letter-spacing:.02em}
-.bpr span{font-size:11.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bpr span{font-size:11.5px;color:var(--muted);line-height:1.3}
 .bpl{flex:1;display:flex;align-items:center;gap:6px;color:var(--c);min-width:50px}
 .bpl i{flex:1;height:0;border-top:2px dashed var(--c);opacity:.7}
 .bpl svg{width:24px;height:24px;stroke:var(--c);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
@@ -624,8 +627,8 @@ footer{flex-direction:column}}
 .bpt b{font-family:var(--dinc);font-size:19px;color:var(--navy);line-height:1.15;display:block;margin-top:3px}
 .bpt small .ar{display:block;letter-spacing:0;font-size:10px;font-weight:600}
 .bpi{display:flex;flex-wrap:wrap;gap:6px}
-.bpi span{font-size:11px;font-weight:700;border-radius:6px;padding:3px 8px;background:#f8e5e3;color:#9b4a44}
-.bpi span.ok{background:#e3f2e9;color:#2f6b4a}
+.bpi>span:not(.stmp){font-size:11px;font-weight:700;border-radius:6px;padding:3px 8px;background:#f8e5e3;color:#9b4a44}
+.bpi>span.ok{background:#e3f2e9;color:#2f6b4a}
 .bpn{font-size:11px;color:var(--muted)}.bpn .ar{display:block}
 .bps{background:#f7f5f1;border-left:2px dashed #d8d1c6;padding:14px 12px;display:flex;flex-direction:column;gap:7px;position:relative}
 .bps::before,.bps::after{content:"";position:absolute;left:-11px;width:20px;height:20px;border-radius:50%;background:var(--card,#f7f8f9);border:1px solid var(--line)}
@@ -636,7 +639,7 @@ footer{flex-direction:column}}
 .bwt{display:flex;gap:2px}.bwt i{width:8px;height:16px;border-radius:2px;background:#e3ded6}.bwt i.on{background:var(--c)}
 .bpo{display:grid;grid-template-columns:26px minmax(0,1fr) auto;gap:7px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:9px;padding:4px 6px}
 .bpo img,.bpo .nl{width:26px;height:26px;object-fit:contain}
-.bpo b{display:block;font-size:11.5px;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bpo b{display:block;font-size:11.5px;color:var(--ink);line-height:1.25}
 .bpo .ar{display:block;font-size:10.5px;color:var(--muted)}
 .bpo i{font-style:normal;font-size:10px;font-weight:700;border-radius:5px;padding:2px 6px;color:#fff;background:#4d5f7a;text-align:center;line-height:1.2}
 .bpo i .ar{color:#fff;opacity:.85;font-size:9.5px;display:block}
@@ -654,7 +657,7 @@ footer{flex-direction:column}}
 .bpl{min-width:28px}.bpl svg{width:18px;height:18px}
 .bpc{padding-left:8px}.bpc b{font-size:15px!important}
 .bpt{padding:5px 0}.bpt small{font-size:8.5px}.bpt small .ar{font-size:9px}.bpt b{font-size:14.5px;margin-top:1px}
-.bpi{gap:4px}.bpi span{font-size:9.5px;padding:2px 6px}
+.bpi{gap:4px}.bpi>span:not(.stmp){font-size:9.5px;padding:2px 6px}
 .bpn{display:none}
 .bps{padding:9px 8px;gap:5px}
 .bps::before,.bps::after{width:16px;height:16px;left:-9px}.bps::before{top:-9px}.bps::after{bottom:-9px}
@@ -686,7 +689,7 @@ footer{flex-direction:column}}
 .bpr .ap:last-child{text-align:right}
 .bpr small{font-size:8.5px;font-weight:800;letter-spacing:.16em;color:#8a8278}
 .bpr b{font-family:var(--dinc);font-size:34px;font-weight:700;color:#27333e;line-height:.95;letter-spacing:.02em}
-.bpr span{font-size:10px;color:#8a8278;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bpr span{font-size:10px;color:#8a8278;line-height:1.3;overflow-wrap:anywhere}
 .bpl{flex:1;display:flex;align-items:center;gap:5px;min-width:30px}
 .bpl i{flex:1;height:0;border-top:2px dotted #c5bcae}
 .bpl svg{width:20px;height:20px;stroke:var(--c);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
@@ -695,8 +698,8 @@ footer{flex-direction:column}}
 .bpf b{display:block;font-family:var(--dinc);font-size:15px;color:#262c36;line-height:1.1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .bpf .ar{display:block;font-size:9.5px;color:#8a8278}
 .bpi{display:flex;flex-wrap:wrap;gap:4px;padding:0 12px 8px}
-.bpi span{font-size:9.5px;font-weight:700;border-radius:4px;padding:2px 6px;background:#f8e5e3;color:#9b4a44}
-.bpi span.ok{background:#e3f2e9;color:#2f6b4a}
+.bpi>span:not(.stmp){font-size:9.5px;font-weight:700;border-radius:4px;padding:2px 6px;background:#f8e5e3;color:#9b4a44}
+.bpi>span.ok{background:#e3f2e9;color:#2f6b4a}
 .bpbar{margin-top:auto;display:flex;align-items:center;gap:10px;padding:6px 12px 10px}
 .bpbar .bc{width:150px;height:24px;fill:#262c36}
 .bpbar span{font-size:8.5px;font-weight:800;letter-spacing:.14em;color:#8a8278}
@@ -706,6 +709,59 @@ footer{flex-direction:column}}
 .bps1{display:flex;justify-content:space-between;align-items:center;font-family:var(--dinc);color:#27333e}
 .bps1 small{font-size:13px;font-weight:700;letter-spacing:.06em}
 .bps1 svg{width:14px;height:14px;stroke:var(--c);fill:none;stroke-width:2}
+/* travel passes: vehicles, stamps and motion */
+.bpf b{white-space:normal!important;overflow:visible!important;overflow-wrap:anywhere}
+.bp,.tk{--sw:128px}
+.veh .vb{fill:var(--c);stroke:none}.veh .vw{fill:#fff;stroke:none}.veh path:not([class]){stroke:#fff;stroke-width:1.1;fill:none}.veh .wh{fill:#27333e;stroke:#fff;stroke-width:1.3}.veh .rl{stroke:#8a8278;stroke-width:1.2;fill:none}
+.bpl svg.veh{width:32px;height:28px;overflow:visible}.bpl svg.pln{width:26px;height:26px}
+.bps1 svg.veh{width:22px;height:19px;stroke:none}.bps1 svg.pln{width:15px;height:15px}
+.bp.bus .bpb{background:linear-gradient(100deg,#27333e,#3a4a5c)}
+.bp.bus .bpr b{font-size:34px}
+.bp.bus .bpr .ap span .ar{display:block;font-size:10.5px}
+.tkb{background:linear-gradient(100deg,#1f2a36 0%,#33475e 60%,#4d5f7a 100%)!important;position:relative;overflow:hidden}
+.tkb::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 22px,rgba(255,255,255,.07) 22px 60px);transform:skewX(-24deg);pointer-events:none}
+.tkl1 svg.veh{width:34px;height:28px;stroke:none}.tkl1 .veh .vb{fill:#fff}.tkl1 .veh .vw{fill:#33475e}.tkl1 .veh path:not([class]){stroke:#d2a941;stroke-width:1.4}.tkl1 .veh .rl{stroke:#fff;opacity:.6}
+.trk .tmv{position:absolute;left:0;right:0;top:-21px;height:24px;pointer-events:none}
+.trk .tmv svg{position:absolute!important;left:50%;top:0!important;margin-left:-17px;width:34px!important;height:26px!important;stroke:none!important;fill:none!important}
+.trk .veh .vb{fill:#27333e}.trk .veh path:not([class]){stroke:#d2a941;stroke-width:1.5}.trk .veh .rl{display:none}
+.trk .rail{background:repeating-linear-gradient(90deg,transparent 0 5px,#4d5f7a 5px 7px),linear-gradient(90deg,transparent,rgba(210,169,65,.0) 40%,rgba(210,169,65,.55) 50%,rgba(210,169,65,0) 60%,transparent) -100% 0/200% 100% no-repeat!important}
+.trk em .ar{font-size:10px}
+.tks .bps1 svg.veh .vb{fill:#27333e}.tks .bps1 .veh path:not([class]){stroke:#d2a941}.tks .bps1 .veh .rl{display:none}
+.bpi{align-items:center}.tkn{display:flex;align-items:center;gap:10px}.tkn>span:first-child{flex:1;min-width:0}
+.stmp{position:relative;z-index:3;margin-left:auto;flex:none;transform:rotate(-8deg);border:2.5px solid currentColor;border-radius:8px;padding:3px 10px 4px;font-family:var(--dinc);font-weight:800;font-size:12.5px;letter-spacing:.16em;text-align:center;line-height:1.1;opacity:.85;pointer-events:none;background:rgba(255,255,255,.55);box-shadow:inset 0 0 0 2px rgba(255,255,255,.6)}
+.stmp b{display:block;letter-spacing:0;font-size:11px;font-weight:800}
+.stmp.nx{color:#c96f68}.stmp.dn{color:#4f8f6a}
+.bps,.tks{transition:transform .35s cubic-bezier(.3,1.4,.5,1)}
+.bp:hover .bps,.tk:hover .tks{transform:rotate(1.6deg) translate(4px,3px)}
+.bpg .bp,.bpg .tk{opacity:0;transform:translateY(22px) rotate(-.5deg);transition:opacity .6s ease,transform .75s cubic-bezier(.2,.9,.25,1.15),box-shadow .3s;transition-delay:calc(var(--i,0)*80ms)}
+.bpg .bp.in,.bpg .tk.in{opacity:1;transform:none}
+.bpg .bp.in:hover,.bpg .tk.in:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(46,74,114,.16);transition-delay:0s}
+.bpg .bpl i{transform:scaleX(0);transform-origin:left}
+.bpg .in .bpl i{animation:bpdash .55s ease calc(var(--i,0)*80ms + .2s) forwards}.bpg .in .bpl i+svg+i{animation-delay:calc(var(--i,0)*80ms + .85s)}
+@keyframes bpdash{to{transform:none}}
+.bpg .bpl .veh{opacity:0;transform:translateX(-70px)}
+.bpg .in .bpl .veh{animation:vgo 1.15s cubic-bezier(.3,.75,.25,1) calc(var(--i,0)*80ms + .3s) forwards}
+.bpg .in .bpl .pln{animation:vgo 1.15s cubic-bezier(.3,.75,.25,1) calc(var(--i,0)*80ms + .3s) forwards,pfly 3.4s ease-in-out calc(var(--i,0)*80ms + 1.5s) infinite}
+.bpg .in .bpl .bus{animation:vgo 1.3s cubic-bezier(.3,.75,.25,1) calc(var(--i,0)*80ms + .3s) forwards,bbob .5s ease-in-out calc(var(--i,0)*80ms + 1.6s) 6}
+@keyframes vgo{0%{opacity:0;transform:translateX(-70px)}25%{opacity:1}100%{opacity:1;transform:none}}
+@keyframes pfly{0%,100%{opacity:1;transform:none}50%{opacity:1;transform:translate(3px,-3px) rotate(-7deg)}}
+@keyframes bbob{0%,100%{opacity:1;transform:none}50%{opacity:1;transform:translateY(-1.6px)}}
+.bpg .trk .tmv svg{opacity:0;transform:translateX(-90px)}
+.bpg .tk.in .trk .tmv svg{animation:tgo 1.5s cubic-bezier(.12,.8,.2,1) calc(var(--i,0)*80ms + .3s) forwards}
+.bpg .tk.in .trk .rail{animation:gleam 2.6s ease-in-out calc(var(--i,0)*80ms + 1.6s) infinite}
+@keyframes tgo{0%{opacity:0;transform:translateX(-90px)}20%{opacity:1}100%{opacity:1;transform:none}}
+@keyframes gleam{0%{background-position:0 0,-100% 0}100%{background-position:0 0,200% 0}}
+.bpg .stmp{opacity:0;transform:rotate(-8deg) scale(2.3)}
+.bpg .in .stmp{animation:stmp .42s cubic-bezier(.3,1.7,.5,1) calc(var(--i,0)*80ms + 1.25s) forwards}
+@keyframes stmp{to{opacity:.88;transform:rotate(-8deg) scale(1)}}
+.bpbar,.tkbar{position:relative}
+.bpbar::after,.tkbar::after{content:"";position:absolute;left:10px;top:4px;bottom:8px;width:3px;border-radius:2px;background:#c96f68;box-shadow:0 0 10px 2px rgba(201,111,104,.7);opacity:0;pointer-events:none}
+.bpg .in .bpbar::after,.bpg .in .tkbar::after{animation:scan 1.1s ease-in-out calc(var(--i,0)*80ms + .9s) 1}
+@keyframes scan{0%{opacity:0;transform:translateX(0)}12%,88%{opacity:1}100%{opacity:0;transform:translateX(150px)}}
+
+@media (prefers-reduced-motion:reduce){.bpg .bp,.bpg .tk{opacity:1;transform:none;transition:none}.bpg .bpl i,.bpg .veh,.bpg .trk .tmv svg{animation:none!important;opacity:1!important;transform:none!important}.bpg .stmp{animation:none!important;opacity:.88;transform:rotate(-8deg)}.bpbar::after,.tkbar::after{display:none}.bpg .tk .trk .rail{animation:none!important}}
+@media print{.bpg .bp,.bpg .tk{opacity:1!important;transform:none!important}.bpg .bpl i,.bpg .veh,.bpg .trk .tmv svg,.bpg .stmp{opacity:1!important;animation:none!important}.bpg .bpl i,.bpg .veh,.bpg .trk .tmv svg{transform:none!important}}
+
 .bpw{display:flex;align-items:baseline;gap:6px;border-bottom:1px dashed #d8cfc0;padding-bottom:4px}
 .bpw b{font-family:var(--dinc);font-size:26px;color:var(--c);line-height:1}
 .bpw small{font-size:8.5px;font-weight:800;letter-spacing:.12em;color:#8a8278}.bpw .ar{display:block;letter-spacing:0;font-size:9.5px}
@@ -750,9 +806,10 @@ footer{flex-direction:column}}
 .tkbar .bc{width:150px;height:22px;fill:#262c36}
 .tkbar span{font-size:8.5px;font-weight:800;letter-spacing:.14em;color:#8a8278}
 .tks{background:#efe7da}
-.tkr{grid-template-columns:minmax(0,1fr) 64px minmax(0,1fr)!important;padding:12px 12px 8px}
+.tkr{grid-template-columns:minmax(0,1fr) 96px minmax(0,1fr)!important;padding:12px 12px 8px}
 .tkr .tst{min-width:0}
-.tkr .tst b{font-size:18px!important;letter-spacing:.03em!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tkr .tst b{font-size:18px!important;letter-spacing:.03em!important;overflow-wrap:anywhere}
+@media (max-width:560px){.tkr{grid-template-columns:minmax(0,1fr) 62px minmax(0,1fr)!important}.tkr .tst b{font-size:15px!important}}
 .tkr .tst small{white-space:nowrap}
 .tkl1 b,.tkl2 b{letter-spacing:.06em!important;white-space:nowrap}
 .tkf small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -1164,8 +1221,8 @@ svg path.pl{fill:currentColor;stroke:none}
 .schn{position:absolute;right:10px;top:50%;transform:translateY(-50%);z-index:1;background:#1b2530;color:#fff;border:2px solid #fff;border-radius:50%;width:58px;height:58px;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 4px 10px rgba(0,0,0,.25)}
 .schn b{font-family:var(--dinc);font-size:24px;line-height:1}.schn small{font-size:8px;font-weight:700;text-align:center;line-height:1.1;opacity:.85}
 .scb{padding:11px 13px 6px;display:flex;flex-direction:column;gap:3px;flex:1}
-.scn{font-size:14.5px;color:#1b2530;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:36px}
-.sca{font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.scn{font-size:14.5px;color:#1b2530;line-height:1.25;min-height:36px;overflow-wrap:anywhere}
+.sca{font-size:12.5px;color:var(--muted);line-height:1.5}
 .scc{font-size:12px;color:#27333e;display:flex;gap:5px;align-items:center;margin-top:3px}.scc svg{width:13px;height:13px;flex:none}
 .sco{display:flex;align-items:center;margin-top:6px;min-height:24px}.sco .lg,.sco .mono2{width:22px;height:22px;margin-inline-end:-5px;background:#fff;border-radius:50%;box-shadow:0 0 0 2px #fff}
 .sco em{font-style:normal;font-size:11.5px;color:var(--muted);margin-inline-start:12px}
@@ -2053,17 +2110,18 @@ const HUBS=["RUH","JED","DMM"],RAIL=["المدينة المنورة","جدة","�
 const RAILMIN={"المدينة المنورة|جدة":110,"المدينة المنورة|مكة المكرمة":135,"جدة|مكة المكرمة":30};
 const cities=JSON.parse(JSON.stringify(L.cities));
 for(const [c,ci] of Object.entries(cities)){
-  if(c===bc){Object.assign(ci,{direct:"road",air:20,ground:0,inCity:true,code:ci.code,note:["Same city, a short bus ride","في نفس المدينة، مشوار قصير بالحافلة"]});continue;}
+  if(c===bc){Object.assign(ci,{direct:"road",air:20,ground:0,inCity:true,same:true,km:0,code:ci.code,note:["Same city, a short bus ride","في نفس المدينة، مشوار قصير بالحافلة"]});continue;}
   if(T==="العلا"&&L.madinahTravel&&L.madinahTravel[c]){Object.assign(ci,L.madinahTravel[c]);continue;}
   const a=BC.ll||window.BASE.ll,b=ci.ll;if(!a||!b)continue;
   const km=Math.round(hav(a,b)),ground=L.madinahTravel&&L.madinahTravel[c]?L.madinahTravel[c].ground:20;
   const rk=[bc,c].sort().join("|");
   if(RAIL.includes(bc)&&RAIL.includes(c)&&RAILMIN[rk]){Object.assign(ci,{direct:"train",air:RAILMIN[rk],ground,note:["Haramain high speed train","قطار الحرمين السريع"]});continue;}
-  if(km<=420||(BC.code&&BC.code===ci.code)){const m=Math.round(km/85*60);
-    Object.assign(ci,{direct:"road",air:m,ground:0,inCity:true,code:ci.code,note:[`By road, about ${km} km`,`بالحافلة، نحو ${km} كم`]});continue;}
+  if(km<=300||(BC.code&&BC.code===ci.code)){const m=Math.max(20,Math.round(km/85*60));
+    Object.assign(ci,{direct:"road",air:m,ground:0,inCity:true,km,code:ci.code,note:[`By road, about ${km} km`,`بالحافلة، نحو ${km} كم`]});continue;}
   const direct=HUBS.includes(BC.code)||HUBS.includes(ci.code)?"yes":"no";
   const air=Math.round(45+km/750*60)+(direct==="no"?100:0);
-  Object.assign(ci,{direct,air,ground,note:direct==="yes"?[`Estimated: direct flights likely via ${BC.code} to ${ci.code}`,"تقدير: رحلات مباشرة غالبًا"]:[`Estimated: connect through Riyadh or Jeddah`,"تقدير: رحلة بتوقف في الرياض أو جدة"]});
+  if(/Haramain/.test((ci.airport||[""])[0])){ci.airport=["King Abdulaziz International Airport (JED)","مطار الملك عبدالعزيز الدولي"];if(ci.code!=="JED"){ci.code="JED";ci.inCity=false;}ci.gw=[21.68,39.16];}
+  Object.assign(ci,{direct,air,ground:ci.code==="JED"&&c!=="جدة"?80:ground,note:direct==="yes"?[`Estimated: direct flights likely via ${BC.code} to ${ci.code}`,"تقدير: رحلات مباشرة غالبًا"]:[`Estimated: connect through Riyadh or Jeddah`,"تقدير: رحلة بتوقف في الرياض أو جدة"]});
 }
 
 /* the chosen club's season */
@@ -2463,7 +2521,10 @@ function tick(){if(!NX)return;const ms=Math.max(0,kickoff(NX)-new Date());
   setTimeout(render,0);})();
 
 /* fixture runway */
-(()=>{const W=1400,H=290,pl=20,pr=20,base=170,dts=MATCHES.flatMap(m=>[m.date,m.orig].filter(Boolean)).sort(),start=new Date(D(dts[0]).getTime()-7*DAY),end=new Date(D(dts[dts.length-1]).getTime()+7*DAY);
+(()=>{const H=290,pl=20,pr=20,base=170,dts=MATCHES.flatMap(m=>[m.date,m.orig].filter(Boolean)).sort(),start=new Date(D(dts[0]).getTime()-7*DAY),end=new Date(D(dts[dts.length-1]).getTime()+7*DAY);
+  /* wide enough that no two matches touch: clubs with packed schedules (Roshn, cups, Asia) get a longer runway that scrolls sideways */
+  const spanD=(end-start)/DAY,ld=live.map(m=>m.date).sort();let minGap=99;for(let i=1;i<ld.length;i++){const g0=days(ld[i-1],ld[i]);if(g0>0)minGap=Math.min(minGap,g0);}
+  const W=Math.round(Math.max(1400,Math.min(spanD*14,spanD*(40/minGap))));
   const X=iso=>pl+(D(iso)-start)/(end-start)*(W-pl-pr);
   let g=`<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3d7f78"/></marker><pattern id="hatch2" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#eceef0"/><rect width="3" height="6" fill="#c6cbd1"/></pattern></defs>`;
   // months
@@ -2513,7 +2574,10 @@ function tick(){if(!NX)return;const ms=Math.max(0,kickoff(NX)-new Date());
       <text x="${x}" y="${base+55+lo}" text-anchor="middle" font-size="9.5" fill="#69717b">${tEn(m.home===US?m.away:m.home).replace(/^Al /,"")}</text>
       ${pl_&&m.score?`<text x="${x}" y="${base-16}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#262c36">${gfga(m).join(":")}</text>`:""}
       ${!pl_?`<text x="${x}" y="${base-16}" text-anchor="middle" font-size="9.5" font-weight="600" fill="#4b5969">${D(m.date).getUTCDate()}</text>`:""}</g>`;});
-  document.getElementById("runway").innerHTML=TH(`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Fixture timeline">${g}</svg>`);
+  {const rw=document.getElementById("runway"),wide=W>1400;rw.innerHTML=TH(`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Fixture timeline"${wide?` style="width:${Math.round(W*.86)}px;max-width:none"`:""}>${g}</svg>`);
+   rw.parentElement.classList.toggle("rwide",wide);
+   if(wide){const sc=rw.parentElement;requestAnimationFrame(()=>{const f=(xt-pl)/(W-pl-pr);sc.scrollLeft=Math.max(0,f*sc.scrollWidth-sc.clientWidth*.45);});
+     sc.insertAdjacentHTML("beforebegin",`<div class="rhint">⟷ Swipe or scroll sideways for the whole season <span class="ar">اسحب يمينًا ويسارًا لرؤية الموسم كاملًا</span></div>`);}}
   bindTip(document.getElementById("runway"));
   document.getElementById("rkeys").innerHTML=`<span><i style="background:var(--win)"></i>Win ${ar("فوز")}</span><span><i style="background:var(--draw)"></i>Draw ${ar("تعادل")}</span><span><i style="background:#fff;border:2px solid var(--navy)"></i>Upcoming, home ${ar("قادمة على أرضه")}</span><span><i style="background:#fff;border:2px solid var(--taupe)"></i>Upcoming, away ${ar("قادمة خارج أرضه")}</span><span><i style="background:var(--slate);border-radius:2px;transform:rotate(45deg)"></i>King's Cup ${ar("كأس الملك")}</span><span><i style="background:var(--khaki);height:4px;border-radius:2px;vertical-align:3px;width:18px"></i>4 rest days or fewer ${ar("راحة 4 أيام أو أقل")}</span><span>${US_EN}'s goals shown first ${ar("أهداف "+US+" أولاً")}</span>`;})();
 
@@ -2562,7 +2626,7 @@ function tick(){if(!NX)return;const ms=Math.max(0,kickoff(NX)-new Date());
   // ---------- opponents map (attack vs defence) ----------
   (()=>{const pts=all.filter(o=>o.p>0),W=880,H=520,pl=64,pr=24,pt=30,pb=56;
     const xs=pts.map(o=>o.att),ys=pts.map(o=>o.def);
-    const x0=Math.min(...xs)-.15,x1=Math.max(...xs)+.15,y0=Math.min(...ys)-.15,y1=Math.max(...ys)+.15;
+    const x0=Math.min(...xs)-.2,x1=Math.max(...xs)+.2,ys0=Math.min(...ys),ys1=Math.max(...ys),yp=Math.max(.3,(ys1-ys0)*.2),y0=ys0-yp,y1=ys1+yp; /* room at top and bottom so crests never sit under the corner labels */
     const X=v=>pl+(v-x0)/(x1-x0)*(W-pl-pr), Y=v=>pt+(v-y0)/(y1-y0)*(H-pt-pb);
     const ax=pts.reduce((a,o)=>a+o.att,0)/pts.length, ay=pts.reduce((a,o)=>a+o.def,0)/pts.length;
     const mx=X(ax),my=Y(ay);
@@ -2766,7 +2830,8 @@ window.__TEN=TEN;window.__LOGOS=LOGOS;
       if(i.direct==="train"){arcs+=`<path d="${d}" fill="none" stroke="#4d5f7a" stroke-width="7" stroke-linecap="round"/><path d="${d}" fill="none" stroke="#f2efe9" stroke-width="3" stroke-dasharray="2 7"/>`;planes+=`<g><g transform="scale(1.5) translate(-2,0)" style="filter:drop-shadow(0 0 1.5px #fff) drop-shadow(0 1px 2px rgba(0,0,0,.35))"><rect x="-13" y="-4.5" width="12" height="9" rx="2" fill="#fff" stroke="#1b2530" stroke-width="1.6"/><rect x="0" y="-4.5" width="17" height="9" rx="4.5" fill="#1b2530"/><path d="M11 -4.5 Q17 -4.5 17 0 Q17 4.5 11 4.5Z" fill="#5a6b78"/><rect x="3" y="-2" width="2.5" height="4" fill="#fff"/><rect x="7" y="-2" width="2.5" height="4" fill="#fff"/><rect x="-10" y="-2" width="2.5" height="4" fill="#1b2530"/><rect x="-6" y="-2" width="2.5" height="4" fill="#1b2530"/></g><animateMotion dur="${(4+idx*.5).toFixed(1)}s" repeatCount="indefinite" rotate="auto" keyPoints="0;1;1" keyTimes="0;.8;1" calcMode="linear" path="${d}"/></g>`;}
       else{const dash=i.direct==="yes"?"":i.direct==="limited"?"14 7":i.direct==="road"?"2 6":"5 7";
         arcs+=`<path d="${d}" fill="none" stroke="${col}" stroke-width="${i.direct==="no"?3:3.5}" stroke-dasharray="${dash}" stroke-linecap="round" opacity=".95"/>`;
-        planes+=`<g><path d="M-9,0 L6,-1.6 L9,0 L6,1.6Z M-1,0 L-5,-7 L-2,-7 L4,0 L-2,7 L-5,7Z M-8,0 L-10,-3.5 L-8.5,-3.5 L-6,0 L-8.5,3.5 L-10,3.5Z" fill="${col}"/><animateMotion dur="${(5+idx*.7).toFixed(1)}s" repeatCount="indefinite" rotate="auto" path="${d}"/></g>`;}
+        planes+=i.direct==="road"?(len>14?`<g><g style="filter:drop-shadow(0 0 1.5px #fff)"><path d="M-10,4 V-3 a2,2 0 0 1 2,-2 h13 a2,2 0 0 1 1.8,1.1 l2.4,4.2 V4 Z" fill="${col}"/><path d="M-7.5,-2.6h3v3h-3zM-3,-2.6h3v3h-3zM1.5,-2.6h3v3h-3z" fill="#fff"/><circle cx="-5.5" cy="4.6" r="1.9" fill="#27333e" stroke="#fff" stroke-width="1"/><circle cx="5" cy="4.6" r="1.9" fill="#27333e" stroke="#fff" stroke-width="1"/></g><animateMotion dur="${(4.5+idx*.6).toFixed(1)}s" repeatCount="indefinite" path="${d}"/></g>`:"")
+          :`<g><path d="M-9,0 L6,-1.6 L9,0 L6,1.6Z M-1,0 L-5,-7 L-2,-7 L4,0 L-2,7 L-5,7Z M-8,0 L-10,-3.5 L-8.5,-3.5 L-6,0 L-8.5,3.5 L-10,3.5Z" fill="${col}"/><animateMotion dur="${(5+idx*.7).toFixed(1)}s" repeatCount="indefinite" rotate="auto" path="${d}"/></g>`;}
       if(i.code&&i.direct!=="train")gt.push({x:gx-58,y:gy-11,w:44,h:22}),pins+=`<g><rect x="${gx-56}" y="${gy-9}" width="40" height="18" rx="5" fill="#27333e"/><text x="${gx-36}" y="${gy+4}" text-anchor="middle" font-size="11" font-weight="800" fill="#fff" letter-spacing="1">${i.code}</text></g>`;}
     if(Math.hypot(cx-gx,cy-gy)>6)legs+=`<path d="M${gx.toFixed(1)},${gy.toFixed(1)} L${cx.toFixed(1)},${cy.toFixed(1)}" stroke="#5a6b78" stroke-width="3" stroke-dasharray="1 6" stroke-linecap="round"/>`;if(Math.hypot(cx-gx,cy-gy)>22)planes+=`<g><g><rect x="-7" y="-3.5" width="14" height="7" rx="2" fill="#5a6b78"/><rect x="-4.5" y="-2" width="2.5" height="4" fill="#fff" opacity=".9"/><rect x="-0.5" y="-2" width="2.5" height="4" fill="#fff" opacity=".9"/><rect x="3.5" y="-2" width="2" height="4" fill="#fff" opacity=".9"/></g><animateMotion dur="3.2s" repeatCount="indefinite" rotate="auto" path="M${gx.toFixed(1)},${gy.toFixed(1)} L${cx.toFixed(1)},${cy.toFixed(1)}"/></g>`;
     const r=9+c.ms.length*3.5;
@@ -2792,6 +2857,7 @@ window.__TEN=TEN;window.__LOGOS=LOGOS;
     <div><svg width="46" height="10"><path d="M2,5H44" stroke="#c96f68" stroke-width="3" stroke-dasharray="5 7" stroke-linecap="round"/></svg><span>Connection needed<span class="ar">رحلة بتوقف</span></span></div>
     <div><svg width="46" height="12"><path d="M2,6H44" stroke="#4d5f7a" stroke-width="7"/><path d="M2,6H44" stroke="#f2efe9" stroke-width="3" stroke-dasharray="2 7"/></svg><span>Haramain train<span class="ar">قطار الحرمين</span></span></div>
     <div><svg width="46" height="10"><path d="M2,5H44" stroke="#5a6b78" stroke-width="3" stroke-dasharray="1 6" stroke-linecap="round"/></svg><span>Bus from the airport<span class="ar">حافلة من المطار</span></span></div>
+    <div><svg width="46" height="10"><path d="M2,5H44" stroke="#5fa37c" stroke-width="3.5" stroke-dasharray="2 6" stroke-linecap="round"/></svg><span>Team bus by road<span class="ar">حافلة الفريق برًا</span></span></div>
     <div><svg width="20" height="20"><circle cx="10" cy="10" r="8" fill="#27333e"/><text x="10" y="14" text-anchor="middle" font-size="10" font-weight="800" fill="#fff">2</text></svg><span>Trips to the city<span class="ar">عدد السفريات</span></span></div>
     <div class="lvs">${[1,2,3,4,5].map(n=>`<i style="background:${LVC[n]}"></i>`).join("")}<span>Easy to hardest<span class="ar">من الأسهل للأصعب</span></span></div></div>`;
 
@@ -2800,34 +2866,70 @@ window.__TEN=TEN;window.__LOGOS=LOGOS;
   const chip=m=>{const r=res(m),lab=r==="X"?["2nd half","الدور الثاني"]:r==="U"?[dE(m.date),dA(m.date)]:[{W:"Won",D:"Drew",L:"Lost"}[r],{W:"فوز",D:"تعادل",L:"خسارة"}[r]];
     return `<div class="sto ${r}">${LG(m.home)?`<img src="${LG(m.home)}" alt="">`:"<span class='nl'></span>"}<div><b>${E(TN(m.home))}</b><span class="ar">${m.home}</span></div><i>${lab[0]}<span class="ar">${lab[1]}</span></i></div>`;};
   const CR=(document.querySelector(".crest img")||{}).src||"";
+  /* vehicle icons, all drawn facing right so they can travel along the route line */
+  const IC={plane:`<svg class="veh pln" viewBox="0 0 24 24"><path class="pl" transform="rotate(90 12 12)" d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg>`,
+    bus:`<svg class="veh bus" viewBox="0 0 26 24"><path class="vb" d="M2.5 16.5V7.2A2.2 2.2 0 0 1 4.7 5h14.6a2.4 2.4 0 0 1 2.1 1.25l2.6 4.75c.2.35.3.75.3 1.15v4.35a1 1 0 0 1-1 1H3.5a1 1 0 0 1-1-1z"/><path class="vw" d="M5 8h3.2v3.4H5zM9.6 8h3.2v3.4H9.6zM14.2 8h3.2v3.4h-3.2zM18.8 8h1.1l1.9 3.4h-3z"/><path d="M2.5 13.4h21.6"/><circle class="wh" cx="7.2" cy="17.6" r="2"/><circle class="wh" cx="18.6" cy="17.6" r="2"/></svg>`,
+    train:`<svg class="veh trn" viewBox="0 0 28 24"><path class="vb" d="M1.5 16.5V9.3A2.3 2.3 0 0 1 3.8 7H16c4.6 0 8.6 2.9 10 7.1l.5 1.5a.7.7 0 0 1-.66.9H1.5z"/><path class="vw" d="M4.5 9.6h3v2.6h-3zM9.3 9.6h3v2.6h-3zM14.1 9.6h2.2c2.2.1 4.2 1.1 5.4 2.6h-7.6z"/><path d="M1.5 14h24.2"/><path class="rl" d="M.5 20h27M3 20v1.6M8 20v1.6M13 20v1.6M18 20v1.6M23 20v1.6"/></svg>`};
+  const vehOf=i=>!i?IC.plane:i.direct==="train"?IC.train:i.direct==="road"?IC.bus:IC.plane;
+  const stamp=c=>{const nx=c.ms.find(m=>m.status!=="played"&&m.status!=="expected"&&m.date),done=c.ms.length&&c.ms.every(m=>m.status==="played");
+    return nx&&nx===NEXTAWAY?`<span class="stmp nx">NEXT TRIP<b class="ar">الرحلة القادمة</b></span>`:done?`<span class="stmp dn">COMPLETED<b class="ar">تمت</b></span>`:"";};
+  const NEXTAWAY=(()=>{const td=new Date(Date.now()+3*36e5).toISOString().slice(0,10);return L.flatMap(g=>g.ms).filter(m=>m.status!=="played"&&m.status!=="expected"&&m.date&&m.date>=td).sort((a,b)=>a.date<b.date?-1:1)[0];})();
+  /* bus pass: same-city and road trips travel by team coach, so no airport codes and no plane */
+  const busPass=c=>{const i=c.i,col=LVC[c.lv],lvn=LVN[c.lv],city=i.en.replace(/ \(.*\)/,"");
+    const next=c.ms.find(m=>m.status!=="played"&&m.date),last=c.ms.slice().reverse().find(m=>m.status==="played");
+    const dt=next?[dE(next.date),dA(next.date)]:c.ms.some(m=>m.status==="expected")?["2nd half","الدور الثاني"]:last?[dE(last.date),"تمت · played"]:["TBC","لاحقاً"];
+    const vm=(next||last||c.ms[0]||{}).venue||"",vE=vm?vEn(vm):"";
+    const issues=i.same?[`<span class="ok">Same city · نفس المدينة</span>`]:i.air>=180?[`<span>Long road trip, ${hm2(i.air)} · طريق طويل</span>`]:[`<span class="ok">Short road trip · مشوار قريب</span>`];
+    const c3=s=>s.replace(/^Al /,"").slice(0,3).toUpperCase();
+    return `<div class="bp bus" style="--c:${col}">
+      <div class="bpm">
+        <div class="bpb"><span class="bpl1">${CR?`<img src="${CR}" alt="">`:""}<span><b>${US_EN.toUpperCase()}</b><small>FIRST TEAM · ${i.same?"HOME CITY":"AWAY TRIP"}</small></span></span><span class="bpl2"><b>TEAM COACH</b><small class="ar">تذكرة حافلة الفريق</small></span></div>
+        <div class="bpstripe"><span>CLASS · ${lvn[0].toUpperCase()}</span><span class="ar">${lvn[1]}</span></div>
+        <div class="bpr"><div class="ap"><small>FROM</small><b>${c3(BASE.en)}</b><span>Club base · ${E(BASE.en)}<span class="ar">مقر النادي</span></span></div>
+          <div class="bpl"><i></i>${IC.bus}<i></i></div>
+          <div class="ap"><small>TO</small><b>${c3(city)}</b><span>${E(vE||city)}${vm?`<span class="ar">${E(vm)}</span>`:""}</span></div></div>
+        <div class="bpf">
+          <div><small>PASSENGER</small><b>${US_EN}</b></div>
+          <div><small>DESTINATION</small><b>${E(city)}</b><span class="ar">${c.c}</span></div>
+          <div><small>DATE</small><b>${dt[0]}</b><span class="ar">${dt[1]}</span></div>
+          <div><small>DOOR TO DOOR</small><b>${hm2(c.total)}</b><span class="ar">المدة الكلية</span></div>
+          <div><small>VIA</small><b>Team bus</b><span class="ar">حافلة الفريق</span></div>
+          <div><small>DISTANCE</small><b>${i.same?"In the city":`≈ ${i.km} km`}</b><span class="ar">${i.same?"داخل المدينة":`نحو ${i.km} كم`}</span></div></div>
+        <div class="bpi">${issues.join("")}${stamp(c)}</div>
+        <div class="bpbar">${bar(c.c+"b",220,26)}<span>COACH · ${c3(BASE.en)} ${c3(city)} · ${c.ms.length} TRIP${c.ms.length>1?"S":""}</span></div>
+      </div>
+      <div class="bps"><div class="bps1"><small>${c3(BASE.en)}</small>${IC.bus}<small>${c3(city)}</small></div>
+        <div class="bpw"><b>${c.ms.length}</b><small>TRIP${c.ms.length>1?"S":""}<span class="ar">سفريات</span></small></div>
+        ${c.ms.map(chip).join("")}
+      </div></div>`;};
   const trainPass=c=>{const i=c.i,col=LVC[c.lv],lvn=LVN[c.lv],city=i.en.replace(/ \(.*\)/,"");
     const next=c.ms.find(m=>m.status!=="played"&&m.date),last=c.ms.slice().reverse().find(m=>m.status==="played");
     const dt=next?[dE(next.date),dA(next.date)]:c.ms.some(m=>m.status==="expected")?["2nd half","الدور الثاني"]:last?[dE(last.date),"تمت · played"]:["TBC","لاحقاً"];
-    const ticon=`<svg viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="14" rx="3"/><path d="M6 11h12M9 21l1.5-4M15 21l-1.5-4"/></svg>`;
+    const ticon=IC.train;
     return `<div class="tk" style="--c:${col}">
       <div class="tkm">
         <div class="tkb"><span class="tkl1">${ticon}<span><b>HARAMAIN TRAIN</b><small class="ar">قطار الحرمين</small></span></span><span class="tkl2"><b>TICKET</b><small class="ar">تذكرة قطار</small></span></div>
         <div class="tkstripe"><span>${US_EN.toUpperCase()} · FIRST TEAM</span><span>CLASS · ${lvn[0].toUpperCase()} · <span class="ar">${lvn[1]}</span></span></div>
         <div class="tkr"><div class="tst"><small>DEPART</small><b>${BASE.en.toUpperCase()}</b><span class="ar">محطة ${BASE.ar}</span></div>
-          <div class="trk"><span class="rail"></span>${ticon}<em>${hm2(i.air)}</em></div>
+          <div class="trk"><span class="rail"></span><span class="tmv">${ticon}</span><em>${hm2(i.air)} · <span class="ar">سريع</span></em></div>
           <div class="tst r"><small>ARRIVE</small><b>${E(city.toUpperCase())}</b><span class="ar">محطة ${c.c}</span></div></div>
         <div class="tkf">
           <div><small>DATE</small><b>${dt[0]}</b><span class="ar">${dt[1]}</span></div>
           <div><small>TRAIN TIME</small><b>${hm2(i.air)}</b><span class="ar">مدة القطار</span></div>
           <div><small>DOOR TO DOOR</small><b>${hm2(c.total)}</b><span class="ar">المدة الكلية</span></div>
           <div><small>THEN</small><b>Bus ${i.ground}m</b><span class="ar">حافلة من المحطة</span></div></div>
-        <div class="tkn">${i.note[0]}<span class="ar">${i.note[1]}</span></div>
+        <div class="tkn"><span>${i.note[0]}<span class="ar">${i.note[1]}</span></span>${stamp(c)}</div>
         <div class="tkbar">${bar(c.c+"t",220,22)}<span>MAD ${E(city.slice(0,3).toUpperCase())} · ${c.ms.length} TRIP${c.ms.length>1?"S":""}</span></div>
       </div>
       <div class="bps tks"><div class="bps1"><small>MAD</small>${ticon}<small>${E(city.slice(0,3).toUpperCase())}</small></div>
         <div class="bpw"><b>${c.ms.length}</b><small>TRIP${c.ms.length>1?"S":""}<span class="ar">سفريات</span></small></div>
         ${c.ms.map(chip).join("")}
         <div class="vbc">${bar(c.c+"y",80,22)}</div></div></div>`;};
-  const pass=c=>{const i=c.i,col=LVC[c.lv],lvn=LVN[c.lv];if(i&&i.direct==="train")return trainPass(c);
+  const pass=c=>{const i=c.i,col=LVC[c.lv],lvn=LVN[c.lv];if(i&&i.direct==="train")return trainPass(c);if(i&&i.direct==="road")return busPass(c);
     const to=i?(i.direct==="train"?"RAIL":(i.code||"···")):"TBC",toN=i?i.airport[0].replace(/ \(.*| station.*|,.*/,""):"To confirm";
     const via=!i?"To confirm":i.direct==="train"?"Haramain train":i.direct==="road"?"Road trip":i.direct==="no"?"Connecting flight":"Flight";
     const issues=[];if(i){if(!i.inCity)issues.push(i.direct==="train"?"No airport · لا يوجد مطار":"No airport · لا يوجد مطار");if(i.direct==="no")issues.push("No direct flight · لا توجد رحلة مباشرة");else if(i.direct==="limited")issues.push("Few direct flights · رحلات مباشرة قليلة");if(i.ground>=90)issues.push(`Long bus ride, ${hm2(i.ground)} · رحلة حافلة طويلة`);}
-    const icon=i&&i.direct==="train"?`<svg viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="14" rx="3"/><path d="M6 11h12M9 21l1.5-4M15 21l-1.5-4"/></svg>`:`<svg viewBox="0 0 24 24"><path class="pl" transform="rotate(90 12 12)" d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg>`;
+    const icon=vehOf(i);
     const next=c.ms.find(m=>m.status!=="played"&&m.date),last=c.ms.slice().reverse().find(m=>m.status==="played");
     const dt=next?[dE(next.date),dA(next.date)]:c.ms.some(m=>m.status==="expected")?["2nd half","الدور الثاني"]:last?[dE(last.date),"تمت · played"]:["TBC","لاحقاً"];
     const city=i?i.en.replace(/ \(.*\)/,""):c.c;
@@ -2845,7 +2947,7 @@ window.__TEN=TEN;window.__LOGOS=LOGOS;
           <div><small>DOOR TO DOOR</small><b>${i?hm2(c.total):"TBC"}</b><span class="ar">المدة الكلية</span></div>
           <div><small>VIA</small><b>${via}</b></div>
           <div><small>THEN</small><b>${i&&!i.inCity&&i.direct!=="train"?`Bus ${i.ground}m`:"No transfer"}</b></div></div>
-        ${issues.length?`<div class="bpi">${issues.map(t=>`<span>${t}</span>`).join("")}</div>`:`<div class="bpi"><span class="ok">No logistics issues · بدون صعوبات</span></div>`}
+        ${issues.length?`<div class="bpi">${issues.map(t=>`<span>${t}</span>`).join("")}${stamp(c)}</div>`:`<div class="bpi"><span class="ok">No logistics issues · بدون صعوبات</span>${stamp(c)}</div>`}
         <div class="bpbar">${bar(c.c,220,26)}<span>${BASE.code} ${to} · ${c.ms.length} TRIP${c.ms.length>1?"S":""}</span></div>
       </div>
       <div class="bps"><div class="bps1"><small>${BASE.code}</small>${icon}<small>${to}</small></div>
@@ -2883,7 +2985,11 @@ window.__TEN=TEN;window.__LOGOS=LOGOS;
       <div class="fhc"><span>${E((BASE.code||BASE.en).toUpperCase())} · ${done}/${AW.length} TRIPS</span><b id="fclk">--:--</b></div></div>
       <div class="fsc"><table><thead><tr><th></th><th>DATE<span class="ar">التاريخ</span></th><th>DESTINATION<span class="ar">الوجهة</span></th><th class="fhm">VIA<span class="ar">طريقة الوصول</span></th><th>GATE<span class="ar">المطار</span></th><th class="fhm">TIME<span class="ar">المدة</span></th><th>STATUS<span class="ar">الحالة</span></th></tr></thead><tbody>${body}</tbody></table></div>
       ${AW.length>rowsF.length?`<div class="fpend"><b>+${AW.length-rowsF.length}</b> ${AW.length-rowsF.length===1?"trip":"trips"} in the second half, waiting for SAFF to publish the dates · <span class="ar">+${AW.length-rowsF.length} ${AW.length-rowsF.length===1?"سفرية":"سفريات"} في الدور الثاني بانتظار إعلان المواعيد، وتنضاف هنا تلقائياً أول ما ينشرها الاتحاد</span></div>`:""}<div class="ffoot"><span>${LVC.slice(1).map((c,k)=>`<i style="background:${c}"></i>`).join("")} Easy → hardest · <span class="ar">من الأسهل للأصعب</span></span><span>Times are approximate · <span class="ar">الأوقات تقريبية</span></span></div></div>`;})();
-  el.innerHTML=`${fids}<div class="bph2"><b>Boarding passes · hardest trip first</b><span class="ar">بطاقات صعود الطائرة · الأصعب أولاً</span></div><div class="bpg">${L.map(pass).join("")}</div>`;
+  el.innerHTML=`${fids}<div class="bph2"><b>Travel passes · hardest trip first</b><span class="ar">بطاقات السفر: طيران وقطار وحافلة · الأصعب أولاً</span></div><div class="bpg">${L.map(pass).join("")}</div>`;
+  /* passes slide in one after another; the vehicle travels its route, the barcode is scanned and the next trip gets stamped */
+  {const ps=[...el.querySelectorAll(".bpg>.bp,.bpg>.tk")];ps.forEach((p,k)=>p.style.setProperty("--i",k%3));
+   if("IntersectionObserver" in window&&!matchMedia("(prefers-reduced-motion: reduce)").matches){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}}),{threshold:.25});ps.forEach(p=>io.observe(p));}
+   else ps.forEach(p=>p.classList.add("in"));}
   const dl=el.parentElement.querySelector(".dlg");if(dl)dl.remove();
   /* flip the letters into place when the board scrolls into view, and run the clock */
   const fb=document.getElementById("fids");if(fb){
@@ -4766,7 +4872,7 @@ let t;new MutationObserver(()=>{clearTimeout(t);t=setTimeout(addLoc,60);}).obser
 .tix::before{left:-9px;clip-path:inset(0 0 0 50%)}.tix::after{right:-9px;clip-path:inset(0 50% 0 0)}
 .tix .tkm{flex:1;min-width:0;padding:8px 13px;line-height:1.25;display:flex;flex-direction:column;justify-content:center}
 .tix .tkm small{font-size:9.5px;letter-spacing:.14em;font-weight:800;color:#5a6b78}.tix .tkm small .ar{letter-spacing:0;margin-inline-start:5px}
-.tix .tkm b{color:#3d5576;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tix .tkm b .ar{font-weight:600;color:var(--muted);font-size:12.5px}
+.tix .tkm b{color:#3d5576;font-size:14px;line-height:1.3}.tix .tkm b .ar{font-weight:600;color:var(--muted);font-size:12.5px}
 .tix .tkm em{font-style:normal;font-size:11.5px;color:var(--muted);font-weight:600}
 .tix .tks{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;width:64px;border-inline-start:2px dashed #d9cbb7;background:linear-gradient(160deg,#5b7396,#4a6286);color:#fff;font-size:10px;font-weight:800;border-radius:0 0 13px 0;transition:transform .35s cubic-bezier(.3,1.5,.5,1);transform-origin:0 0}
 .tix .tks svg{width:16px;height:16px}.tix .tks .ar{font-weight:700;font-size:10px;opacity:.85}
@@ -5438,7 +5544,7 @@ const flightMap=(fromLL,toLL,fromLbl,toLbl,mode)=>{
   <text x="${P([27.2,50.6])[0]}" y="${P([27.2,50.6])[1]}" font-size="3.6" fill="#ffffff" opacity=".25">ARABIAN GULF</text>
   ${cs.map(c=>{const p=P(c.ll);return `<circle cx="${p[0]}" cy="${p[1]}" r="1.1" fill="#ffffff" opacity=".35"/>`;}).join("")}
   <path d="M${a[0]} ${a[1]} Q${mx} ${my} ${b[0]} ${b[1]}" fill="none" stroke="#f2d98a" stroke-width="1.1" stroke-dasharray="${mode==="train"?"0":"3 2"}"/>
-  ${mode==="train"?"":`<g transform="translate(${mx} ${my+Math.abs(my-(a[1]+b[1])/2)/2}) rotate(${Math.atan2(b[1]-a[1],b[0]-a[0])*180/Math.PI})"><path d="M-3 0 3 0M0 0-1.5-2.6M0 0-1.5 2.6M2.4 0 1.6-1M2.4 0 1.6 1" stroke="#f2d98a" stroke-width=".9" fill="none"/></g>`}
+  ${mode==="train"||mode==="road"?"":`<g transform="translate(${mx} ${my+Math.abs(my-(a[1]+b[1])/2)/2}) rotate(${Math.atan2(b[1]-a[1],b[0]-a[0])*180/Math.PI})"><path d="M-3 0 3 0M0 0-1.5-2.6M0 0-1.5 2.6M2.4 0 1.6-1M2.4 0 1.6 1" stroke="#f2d98a" stroke-width=".9" fill="none"/></g>`}
   <circle cx="${a[0]}" cy="${a[1]}" r="2.6" fill="#c9b48a" stroke="#fff" stroke-width=".6"/><text x="${a[0]+4}" y="${a[1]+1.3}" font-size="4.4" fill="#fff" font-weight="700">${fromLbl}</text>
   <circle cx="${b[0]}" cy="${b[1]}" r="2.6" fill="#5fa37c" stroke="#fff" stroke-width=".6"/><text x="${b[0]+4}" y="${b[1]+1.3}" font-size="4.4" fill="#fff" font-weight="700">${toLbl}</text>
   <g transform="translate(${W-12} 12)" opacity=".7"><circle r="6" fill="none" stroke="#fff" stroke-width=".4"/><path d="M0-5 1.4 0 0 5-1.4 0z" fill="#fff"/><text y="-7" font-size="3.4" fill="#fff" text-anchor="middle">N</text></g></svg>`;};
@@ -5545,7 +5651,7 @@ function rMatch(){
   /* ---------- page 3: the journey and the ground ---------- */
   const away=!H;
   const destLL=away?(ci&&ci.ll)||vLL:MED.ll;
-  const mode=away?(ci&&ci.direct==="train"?"train":"air"):(oci&&oci.direct==="train"?"train":"air");
+  const mOf=c=>c&&c.direct==="train"?"train":c&&c.direct==="road"?"road":"air",mode=away?mOf(ci):mOf(oci);
   const passFrom=away?{code:MED.code,city:BASE.en.toUpperCase(),ar:BASE.ar}:{code:(oci&&oci.code)||"?",city:(oci&&oci.en||oppCity||"").toUpperCase(),ar:oppCity||""};
   const passTo=away?{code:(ci&&ci.code)||"?",city:(ci&&ci.en||city).toUpperCase(),ar:city}:{code:MED.code,city:BASE.en.toUpperCase(),ar:BASE.ar};
   const C=away?ci:oci;
@@ -5553,11 +5659,11 @@ function rMatch(){
   const dt=directTxt(C);
   const mins=m=>m==null?"?":m>=60?`${Math.floor(m/60)}h ${String(m%60).padStart(2,"0")}`:`${m} min`;
   const airToGround=away&&ci&&ci.gw&&vLL?Math.round(hav2(ci.gw,vLL)):(!away&&vLL?Math.round(hav2(MED.ll,vLL)):null);
-  const pass=`<div class="bp"><div class="bpm"><div class="bph"><span>${mode==="train"?"RAIL PASS · تذكرة القطار":"BOARDING PASS · بطاقة صعود"}</span><span>${away?US_EN+" travelling party":tn(o)+" travelling party"}</span></div>
+  const pass=`<div class="bp"><div class="bpm"><div class="bph"><span>${mode==="train"?"RAIL PASS · تذكرة القطار":mode==="road"?"TEAM COACH · حافلة الفريق":"BOARDING PASS · بطاقة صعود"}</span><span>${away?US_EN+" travelling party":tn(o)+" travelling party"}</span></div>
     <div class="bpr"><div><b>${passFrom.code}</b><span>${passFrom.city}</span><em class="ar">${passFrom.ar}</em></div>
-      <svg viewBox="0 0 60 12" style="width:34mm"><line x1="2" y1="6" x2="58" y2="6" stroke="#27333e" stroke-width=".8" stroke-dasharray="${mode==="train"?"0":"2 1.5"}"/>${mode==="train"?`<rect x="24" y="2" width="12" height="7" rx="2" fill="#27333e"/><circle cx="27" cy="10" r="1" fill="#27333e"/><circle cx="33" cy="10" r="1" fill="#27333e"/>`:`<path d="M26 6h10M32 6l-3-4M32 6l-3 4M35 6l-1-1.5M35 6l-1 1.5" stroke="#27333e" stroke-width="1.2" fill="none"/>`}</svg>
+      <svg viewBox="0 0 60 12" style="width:34mm"><line x1="2" y1="6" x2="58" y2="6" stroke="#27333e" stroke-width=".8" stroke-dasharray="${mode==="train"?"0":"2 1.5"}"/>${mode==="road"?`<path d="M23 9V3.6a1 1 0 0 1 1-1h10.5a1.2 1.2 0 0 1 1 .6L37.6 6V9z" fill="#27333e"/><path d="M25 3.8h2.4v2H25zM28.6 3.8H31v2h-2.4zM32.2 3.8h2.2v2h-2.2z" fill="#fff"/><circle cx="26" cy="9.6" r="1.3" fill="#27333e" stroke="#fff" stroke-width=".5"/><circle cx="34.5" cy="9.6" r="1.3" fill="#27333e" stroke="#fff" stroke-width=".5"/>`:mode==="train"?`<rect x="24" y="2" width="12" height="7" rx="2" fill="#27333e"/><circle cx="27" cy="10" r="1" fill="#27333e"/><circle cx="33" cy="10" r="1" fill="#27333e"/>`:`<path d="M26 6h10M32 6l-3-4M32 6l-3 4M35 6l-1-1.5M35 6l-1 1.5" stroke="#27333e" stroke-width="1.2" fill="none"/>`}</svg>
       <div style="text-align:right"><b>${passTo.code}</b><span>${passTo.city}</span><em class="ar">${passTo.ar}</em></div></div>
-    <div class="bpg"><div><span>Mode · الوسيلة</span><b>${mode==="train"?"Train · قطار":"Flight · طيران"}</b></div><div><span>Service · الخدمة</span><b>${dt[0]}</b><em class="ar">${dt[1]}</em></div><div><span>${mode==="train"?"Train time":"Air time"} · مدة الرحلة</span><b>${C?mins(C.air):"?"}</b></div><div><span>${away?"Then by coach · بعدها بالباص":"Airport to stadium · من المطار للملعب"}</span><b>${away?(C?mins(C.ground):"?"):(airToGround!=null?airToGround+" km":"?")}</b></div>
+    <div class="bpg"><div><span>Mode · الوسيلة</span><b>${mode==="train"?"Train · قطار":mode==="road"?"Team bus · حافلة الفريق":"Flight · طيران"}</b></div><div><span>Service · الخدمة</span><b>${dt[0]}</b><em class="ar">${dt[1]}</em></div><div><span>${mode==="train"?"Train time":mode==="road"?"Road time":"Air time"} · مدة الرحلة</span><b>${C?mins(C.air):"?"}</b></div><div><span>${away?"Then by coach · بعدها بالباص":"Airport to stadium · من المطار للملعب"}</span><b>${away?(C?(mode==="road"?"Direct · مباشرة":mins(C.ground)):"?"):(airToGround!=null?airToGround+" km":"?")}</b></div>
       ${away&&TRAVEL.party?`<div><span>Party · البعثة</span><b>${TRAVEL.party?TRAVEL.party.players+" players, "+TRAVEL.party.staff+" staff":"?"}</b></div>`:`<div><span>Distance to ${BASE.en} · المسافة</span><b>${oci&&oci.ll?Math.round(hav2(oci.ll,MED.ll)).toLocaleString("en")+" km":"?"}</b></div>`}
       ${away?`<div><span>Distance · المسافة</span><b>${kmFromBase?kmFromBase.toLocaleString("en")+" km":"?"}</b></div>`:`<div><span>Kick off · ضربة البداية</span><b>${next.time||"TBC"}</b></div>`}</div></div>
     <div class="bps"><span>GATE · البوابة</span><b>${passTo.code}</b><span>DAY · اليوم</span><b>${fE(next.date).split(" ").slice(0,3).join(" ")}</b></div></div>`;
@@ -5569,7 +5675,7 @@ function rMatch(){
     ${away&&ci&&ci.note?`<div><span>Travel note · ملاحظة السفر</span><b>${ci.note[0]}</b><em class="ar">${ci.note[1]}</em></div>`:""}
     ${away&&route?`<div><span>Hotel area · منطقة السكن</span><b>${route.hotelArea[0]}</b><em class="ar">${route.hotelArea[1]}</em></div><div><span>Training the day before · تدريب اليوم السابق</span><b>${route.pitch[0]}</b><em class="ar">${route.pitch[1]}</em></div>`:""}
     ${!away?`<div><span>Visitors · الفريق الضيف</span><b>${tn(o)} come from ${(oci&&oci.en)||oppCity||"?"}${oci?" by "+directTxt(oci)[0].toLowerCase():""}</b><em class="ar">${o} يجي من ${oppCity||"؟"}${oci?"، "+directTxt(oci)[1]:""}</em></div>`:""}</div></div>`;
-  const tl=away?[["Day before","اليوم السابق",`${mode==="train"?"Train":"Flight"} from ${BASE.en} ${C?mins(C.air):"?"}, coach ${C?mins(C.ground):"?"} to the hotel, then training · ${mode==="train"?"قطار":"طيران"} من ${BASE.ar} ثم باص للفندق ثم تدريب`],["Match day","يوم المباراة",`Coach to the stadium about two hours before kick off at ${next.time||"TBC"} · الباص للملعب قبل ضربة البداية بساعتين تقريبا`]]
+  const tl=away?[["Day before","اليوم السابق",(mode==="road"?`Team bus from ${BASE.en}, about ${C?mins(C.air):"?"} on the road to the hotel, then training · حافلة الفريق من ${BASE.ar} إلى الفندق ثم تدريب`:`${mode==="train"?"Train":"Flight"} from ${BASE.en} ${C?mins(C.air):"?"}, coach ${C?mins(C.ground):"?"} to the hotel, then training · ${mode==="train"?"قطار":"طيران"} من ${BASE.ar} ثم باص للفندق ثم تدريب`)],["Match day","يوم المباراة",`Coach to the stadium about two hours before kick off at ${next.time||"TBC"} · الباص للملعب قبل ضربة البداية بساعتين تقريبا`]]
     :[["Match day","يوم المباراة","Squad meets at the stadium about two hours before kick off · تجمع الفريق في الملعب قبل المباراة بساعتين تقريبا"],["Kick off","ضربة البداية",`${next.time||"TBC"} Saudi time · بتوقيت السعودية`]];
   const timeline=`<div class="tl">${tl.map(([e,a,d])=>`<div><i></i><b>${e}</b><span class="ar">${a}</span><p>${d}</p></div>`).join("")}</div>`;
   const t3=three(next.venue,520,600,.4);

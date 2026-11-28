@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Match Centre fan site · Author and rights holder: Tareem Alsaggaf · © 2026 -->
 <!-- لوحة مركز المباريات · موقع الجمهور · المؤلفة وصاحبة الحقوق: تريم إياد السقاف · © 2026 -->
-<title>مركز المباريات</title>
+<title>لوحة مركز المباريات</title>
 <link rel="stylesheet" href="fonts.css">
 <link rel="icon" href="favicon.png">
 <style>
@@ -93,7 +93,7 @@ function draw(T){
   const col=CLUB_COLOURS[T]||["#27333e","#4a9a90"];document.documentElement.style.setProperty("--m",col[0]);document.documentElement.style.setProperty("--s",col[1]);
   document.documentElement.lang=EN?"en":"ar";document.documentElement.dir=EN?"ltr":"rtl";
   const logo=t=>D.logos&&D.logos[t]?D.logos[t]:"favicon.png";
-  document.title=`${tn(T)} · ${EN?"Match Centre":"مركز المباريات"}`;
+  document.title=`${tn(T)} · ${EN?"Match Centre":"لوحة مركز المباريات"}`;
   document.getElementById("brand").textContent=EN?"Official fixtures":"المباريات الرسمية";
   document.getElementById("lang").textContent=EN?"العربية":"English";
   document.getElementById("lang").onclick=()=>{EN=!EN;q.set("lang",EN?"en":"ar");history.replaceState(null,"","?"+q);draw(T);};

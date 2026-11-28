@@ -5,7 +5,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>First Division League · All clubs | دوري الأولى · كل الأندية</title>
+<title>Match Centre · First Division League · All clubs | لوحة مركز المباريات · دوري الأولى</title>
 <link rel="stylesheet" href="fonts.css">
 <link rel="icon" href="favicon.png">
 <meta name="author" content="Tareem Alsaggaf">
@@ -488,7 +488,7 @@ tr.z1 td.pos::before{animation:glowbar 2.4s ease-in-out infinite}
     <img class="mark" src="fdl.png" alt="First Division League">
     <div class="brand"><b>Match Centre</b><span id="lgEn">League · All clubs</span></div>
     <nav class="lgsw" id="lgSw" aria-label="League · الدوري"></nav>
-    <div class="brand arb"><b class="ar">مركز مباريات دوري الأولى</b><span class="ar" id="lgAr">كل الأندية</span></div>
+    <div class="brand arb"><b class="ar">لوحة مركز المباريات · دوري الأولى</b><span class="ar" id="lgAr">كل الأندية</span></div>
     <nav class="soc" id="soc" aria-label="League accounts · حسابات دوري الأولى" hidden></nav>
     <div class="tsp"></div>
     <label class="chip"><span class="ar">النادي</span><select id="clubSel" aria-label="Club · النادي"></select></label>
@@ -551,7 +551,7 @@ const S=L.seasons[L.current],TN=t=>L.teams[t]||t,LOGO=t=>L.logos[t]||"";
 /* the two leagues: names, table zones and the switch */
 const SPL=window.LG==="spl",LN=SPL?{en:"Saudi Pro League",ar:"دوري روشن",full:"دوري روشن السعودي",short:"SPL"}:{en:"First Division League",ar:"دوري الأولى",full:"دوري الدرجة الأولى للمحترفين",short:"FDL"};
 const ZN=p=>SPL?(p===1?"z1":p>=16?"z3":""):(p<=2?"z1":p<=6?"z2":"");
-document.title=`${LN.en} · All clubs | ${LN.ar} · كل الأندية`;
+document.title=`Match Centre · ${LN.en} · All clubs | لوحة مركز المباريات · ${LN.ar} · كل الأندية`;
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const rows=S.table.rows.slice().sort((a,b)=>a[1]-b[1]);
 const LG=S.matches.filter(m=>m.comp==="league");
@@ -570,7 +570,7 @@ sel.innerHTML=`<option value="" selected>الكل · All clubs</option>`+rows.ma
 sel.onchange=()=>{if(sel.value)go(sel.value);};
 document.getElementById("strip").innerHTML=rows.map((r,k)=>`<a class="cl" href="index.html?${window.LGQ}club=${encodeURIComponent(r[0])}" title="${esc(TN(r[0]))} · ${esc(r[0])}"><span class="ring"><img src="${LOGO(r[0])}" alt="${esc(TN(r[0]))}"><b class="ps">${r[1]||k+1}</b></span><span class="nm">${esc(r[0])}</span></a>`).join("");
 document.getElementById("lgEn").textContent=`${LN.en} · All clubs · ${S.label[0]}`;
-{const a=document.querySelector(".brand.arb b.ar");if(a)a.textContent=`مركز مباريات ${LN.ar}`;const mk=document.querySelector("img.mark");if(mk&&SPL){mk.style.display="none";}
+{const a=document.querySelector(".brand.arb b.ar");if(a)a.textContent=`لوحة مركز المباريات · ${LN.ar}`;const mk=document.querySelector("img.mark");if(mk&&SPL){mk.style.display="none";}
  const lg=document.querySelector(".legend");if(lg&&SPL)lg.innerHTML=`<span><i style="background:var(--promo)"></i>Champion · البطل</span><span><i style="background:var(--loss)"></i>Relegation · الهبوط</span><span><i style="background:var(--win)"></i>Win · فوز</span><span><i style="background:var(--draw)"></i>Draw · تعادل</span><span><i style="background:var(--loss)"></i>Loss · خسارة</span>`;
  const sw=document.getElementById("lgSw");if(sw)sw.innerHTML=`<a href="all.html?league=spl" class="${SPL?"on":""}">دوري روشن<small>Pro League</small></a><a href="all.html" class="${SPL?"":"on"}">دوري الأولى<small>First Division</small></a>`;}
 document.getElementById("lgAr").textContent=`كل الأندية · ${S.label[1]}`;

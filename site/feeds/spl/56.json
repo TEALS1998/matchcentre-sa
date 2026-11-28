@@ -254,8 +254,11 @@
    "away": "التعاون",
    "venue": "ملعب الإنماء بمدينة الملك عبدالله الرياضية (جدة)",
    "venueEn": "Alinma Stadium, King Abdullah Sports City, Jeddah",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    3,
+    1
+   ],
    "changes": [
     {
      "field": "date",

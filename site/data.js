@@ -1102,7 +1102,7 @@ window.LEAGUE_DATA = {
      "comp": "cup",
      "round": "r32",
      "date": "2026-08-19",
-     "time": null,
+     "time": "21:00",
      "home": "العلا",
      "away": "الفتح",
      "venue": "استاد الأمير محمد بن عبدالعزيز (المدينة المنورة)",
@@ -1112,7 +1112,8 @@ window.LEAGUE_DATA = {
       0
      ],
      "result": "W",
-     "saffId": null
+     "saffId": null,
+     "timeSrc": "Goal.com and arrajol.com fixture lists, Saudi time"
     },
     {
      "id": "m33481",
@@ -1263,7 +1264,7 @@ window.LEAGUE_DATA = {
      "comp": "league",
      "round": 1,
      "date": "2026-08-23",
-     "time": null,
+     "time": "21:00",
      "home": "العلا",
      "away": "الجبلين",
      "venue": "استاد الأمير محمد بن عبدالعزيز (المدينة المنورة)",
@@ -1273,7 +1274,8 @@ window.LEAGUE_DATA = {
       1
      ],
      "saffId": "33489",
-     "roundExact": true
+     "roundExact": true,
+     "timeSrc": "ysscores.com (14:00 New York), Saudi time"
     },
     {
      "id": "m33487",
@@ -1496,7 +1498,7 @@ window.LEAGUE_DATA = {
      "comp": "league",
      "round": 2,
      "date": "2026-08-28",
-     "time": null,
+     "time": "18:55",
      "home": "الأنوار",
      "away": "العلا",
      "venue": "ملعب نادي الأنوار (حوطة بني تميم)",
@@ -1506,7 +1508,8 @@ window.LEAGUE_DATA = {
       1
      ],
      "saffId": "33496",
-     "roundExact": true
+     "roundExact": true,
+     "timeSrc": "ysscores.com (11:55 New York), Saudi time"
     },
     {
      "id": "m33497",
@@ -1703,7 +1706,7 @@ window.LEAGUE_DATA = {
      "comp": "league",
      "round": 3,
      "date": "2026-09-02",
-     "time": null,
+     "time": "20:40",
      "home": "العلا",
      "away": "الرائد",
      "venue": "استاد الأمير محمد بن عبدالعزيز (المدينة المنورة)",
@@ -1713,7 +1716,8 @@ window.LEAGUE_DATA = {
       0
      ],
      "saffId": "33507",
-     "roundExact": true
+     "roundExact": true,
+     "timeSrc": "ysscores.com (13:40 New York), Saudi time"
     },
     {
      "id": "m33505",
@@ -1855,7 +1859,7 @@ window.LEAGUE_DATA = {
      "comp": "league",
      "round": 4,
      "date": "2026-09-08",
-     "time": null,
+     "time": "18:50",
      "home": "ضمك",
      "away": "العلا",
      "venue": "مدينة الأمير سلطان بن عبدالعزيز الرياضية (أبها)",
@@ -1865,7 +1869,8 @@ window.LEAGUE_DATA = {
       1
      ],
      "saffId": "33512",
-     "roundExact": true
+     "roundExact": true,
+     "timeSrc": "ysscores.com (11:50 New York), Saudi time"
     },
     {
      "id": "m33511",
@@ -2062,7 +2067,7 @@ window.LEAGUE_DATA = {
      "comp": "league",
      "round": 5,
      "date": "2026-09-14",
-     "time": null,
+     "time": "19:05",
      "home": "العلا",
      "away": "جدة",
      "venue": "استاد الأمير محمد بن عبدالعزيز (المدينة المنورة)",
@@ -2072,7 +2077,8 @@ window.LEAGUE_DATA = {
       0
      ],
      "saffId": "33521",
-     "roundExact": true
+     "roundExact": true,
+     "timeSrc": "ysscores.com (12:05 New York), Saudi time"
     },
     {
      "id": "m33520",
@@ -2384,7 +2390,7 @@ window.LEAGUE_DATA = {
      "comp": "league",
      "round": 6,
      "date": "2026-10-08",
-     "time": null,
+     "time": "20:00",
      "home": "الأخدود",
      "away": "العلا",
      "venue": "استاد مدينة الملك فهد الرياضية (الطائف)",
@@ -2430,7 +2436,8 @@ window.LEAGUE_DATA = {
       }
      ],
      "saffId": "33529",
-     "roundExact": true
+     "roundExact": true,
+     "timeSrc": "ysscores.com (13:00 New York), Saudi time"
     },
     {
      "id": "m33542",
@@ -2604,7 +2611,7 @@ window.LEAGUE_DATA = {
      "comp": "league",
      "round": 8,
      "date": "2026-10-19",
-     "time": null,
+     "time": "18:05",
      "home": "الزلفي",
      "away": "العلا",
      "venue": "ملعب نادي الزلفي (الزلفي)",
@@ -2614,7 +2621,8 @@ window.LEAGUE_DATA = {
       1
      ],
      "saffId": "33544",
-     "roundExact": true
+     "roundExact": true,
+     "timeSrc": "ysscores.com (11:05 New York), Saudi time"
     },
     {
      "id": "m33545",

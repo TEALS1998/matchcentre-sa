@@ -4091,8 +4091,11 @@ window.LEAGUE_DATA = {
      "home": "الاتفاق",
      "away": "الهلال",
      "venue": "ملعب نادي الاتفاق (الدمام)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      1,
+      3
+     ],
      "roundExact": true,
      "weather": {
       "t": 25,

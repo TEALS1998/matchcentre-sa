@@ -230,8 +230,11 @@
    "away": "الهلال",
    "venue": "ملعب نادي الاتفاق (الدمام)",
    "venueEn": "Al Ettifaq Club Stadium (EGO Stadium), Dammam",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    1,
+    3
+   ],
    "changes": [
     {
      "field": "date",

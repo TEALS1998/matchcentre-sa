@@ -4114,10 +4114,10 @@ window.LEAGUE_DATA = {
       1
      ],
      "weather": {
-      "t": 27,
-      "c": "partly",
-      "src": "forecast",
-      "at": "2026-11-24"
+      "t": 26,
+      "c": "sun",
+      "src": "observed",
+      "at": "2026-11-30"
      },
      "roundExact": true
     },

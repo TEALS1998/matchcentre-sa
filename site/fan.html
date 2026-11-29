@@ -2,65 +2,207 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- Match Centre fan site · Author and rights holder: Tareem Alsaggaf · © 2026 -->
 <!-- لوحة مركز المباريات · موقع الجمهور · المؤلفة وصاحبة الحقوق: تريم إياد السقاف · © 2026 -->
 <title>لوحة مركز المباريات</title>
+<meta name="theme-color" content="#27333e" id="tc">
 <link rel="stylesheet" href="fonts.css">
 <link rel="icon" href="favicon.png">
 <style>
-:root{--m:#27333e;--s:#4a9a90;--ink:#16202a;--soft:#5d6873;--line:#e3e6ea;--bg:#f5f6f8;--card:#fff}
+:root{--m:#27333e;--s:#4a9a90;--ink:#141b22;--soft:#66717c;--line:#e6e2da;--bg:#f4f1eb;--card:#fffdf9;
+  --dinc:"AlUla DIN Condensed","DIN Next LT Pro Condensed","Noto Kufi Arabic",sans-serif;--din:"AlUla DIN","IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;
+  --md:color-mix(in srgb,var(--m) 72%,#000);--mt:color-mix(in srgb,var(--m) 10%,#fff);--st:color-mix(in srgb,var(--s) 16%,#fff)}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif}
-[dir=ltr] body,html[dir=ltr] body{font-family:"Segoe UI",system-ui,sans-serif}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--din);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.35;background-image:radial-gradient(rgba(0,0,0,.05) 1px,transparent 1px);background-size:4px 4px}
 a{color:inherit}
-.hero{background:linear-gradient(135deg,var(--m),color-mix(in srgb,var(--m) 70%,#000));color:#fff;padding:22px 18px 70px;position:relative;overflow:hidden}
-.hero::after{content:"";position:absolute;inset:auto -10% -60% -10%;height:120%;background:radial-gradient(closest-side,color-mix(in srgb,var(--s) 55%,transparent),transparent);opacity:.55}
-.bar{max-width:1040px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative;z-index:1}
-.lang{border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.1);color:#fff;border-radius:999px;padding:6px 14px;font:inherit;font-size:13px;cursor:pointer}
-.id{max-width:1040px;margin:26px auto 0;display:flex;align-items:center;gap:18px;position:relative;z-index:1}
-.id img{width:84px;height:84px;object-fit:contain;background:#fff;border-radius:22px;padding:8px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
-.id h1{margin:0;font-size:clamp(28px,5vw,44px);line-height:1.2}
-.id p{margin:2px 0 0;opacity:.85}
-main{max-width:1040px;margin:-48px auto 40px;padding:0 14px;display:grid;gap:16px;position:relative;z-index:2}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 8px 24px rgba(20,30,40,.06)}
-.card h2{margin:0 0 12px;font-size:18px}
-.next{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;text-align:center}
-.team img{width:64px;height:64px;object-fit:contain}
-.team b{display:block;margin-top:6px}
-.vs{font-size:13px;color:var(--soft)}
-.when{font-size:22px;font-weight:700;color:var(--m)}
-.cd{display:flex;justify-content:center;gap:10px;margin-top:10px;direction:ltr}
-.cd span{background:var(--bg);border-radius:10px;padding:6px 10px;min-width:58px}
-.cd b{display:block;font-size:20px;color:var(--m)}.cd small{font-size:11px;color:var(--soft)}
-.meta{margin-top:12px;color:var(--soft);font-size:14px;text-align:center}
-.btns{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:14px}
-.btn{border:0;border-radius:999px;padding:9px 16px;background:var(--m);color:#fff;text-decoration:none;font-size:14px;font-weight:600}
-.btn.o{background:transparent;color:var(--m);border:1px solid var(--m)}
-.alert{border-inline-start:5px solid #d9822b;background:#fff7ee}
-.alert b{color:#a85a12}
-.row{display:grid;grid-template-columns:96px 1fr auto;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
-.row:first-of-type{border-top:0}
-.row .d{font-size:13px;color:var(--soft)}
-.row .t{font-weight:600}
-.row .v{font-size:12px;color:var(--soft)}
-.pill{font-size:12px;border-radius:999px;padding:3px 10px;background:var(--bg);white-space:nowrap}
-.W{background:#e3f4ea;color:#1d6b3f}.D{background:#eef0f3;color:#4a5563}.L{background:#fbe6e6;color:#9b2c2c}.P{background:#fff1e0;color:#a85a12}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-table{width:100%;border-collapse:collapse;font-size:14px}
-th{color:var(--soft);font-weight:500;font-size:12px;text-align:center;padding:6px 4px;border-bottom:1px solid var(--line)}
-td{text-align:center;padding:7px 4px;border-bottom:1px solid var(--line)}
+.c{font-family:var(--dinc);letter-spacing:.02em}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px;position:relative;z-index:1}
+
+/* ── hero: the stand at night, in club colours ── */
+.hero{position:relative;color:#fff;overflow:hidden;background:var(--md);padding:14px 0 0;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:
+  repeating-linear-gradient(-58deg,transparent 0 46px,rgba(255,255,255,.045) 46px 92px),
+  linear-gradient(160deg,var(--m) 0%,var(--md) 70%)}
+.hero .lights{position:absolute;inset:0;z-index:-1;pointer-events:none;background:
+  radial-gradient(40% 55% at 8% -8%,rgba(255,255,255,.28),transparent 70%),
+  radial-gradient(40% 55% at 92% -8%,rgba(255,255,255,.22),transparent 70%),
+  radial-gradient(70% 60% at 50% 120%,color-mix(in srgb,var(--s) 60%,transparent),transparent 70%)}
+.hero .lights::before,.hero .lights::after{content:"";position:absolute;top:-6%;width:46%;height:120%;background:linear-gradient(180deg,rgba(255,255,255,.16),transparent 65%);clip-path:polygon(45% 0,55% 0,100% 100%,0 100%);filter:blur(6px)}
+.hero .lights::before{inset-inline-start:-14%;transform:rotate(-24deg)}.hero .lights::after{inset-inline-end:-14%;transform:rotate(24deg)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{display:flex;flex-direction:column;line-height:1.1}
+.brand b{font-family:var(--dinc);font-size:15px;letter-spacing:.14em;text-transform:uppercase;opacity:.92}
+.brand small{font-size:11.5px;opacity:.7}
+.tb{display:flex;gap:8px}
+.chip{border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;border-radius:999px;padding:7px 14px;font:600 13px var(--din);cursor:pointer;text-decoration:none;backdrop-filter:blur(6px);display:inline-flex;align-items:center;gap:6px}
+.chip:hover{background:rgba(255,255,255,.2)}
+.id{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;padding:34px 0 30px}
+.crest{width:132px;height:132px;border-radius:34px;background:#fff;display:grid;place-items:center;box-shadow:0 0 0 6px rgba(255,255,255,.12),0 24px 60px rgba(0,0,0,.4),0 0 80px color-mix(in srgb,var(--s) 60%,transparent);position:relative}
+.crest img{width:78%;height:78%;object-fit:contain}
+.crest::after{content:"";position:absolute;inset:-14px;border-radius:44px;border:1.5px dashed rgba(255,255,255,.28);animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.kick{font-family:var(--dinc);font-size:13px;letter-spacing:.24em;text-transform:uppercase;opacity:.8;display:flex;align-items:center;gap:10px}
+.kick::before{content:"";width:26px;height:3px;border-radius:2px;background:var(--s)}
+h1{margin:4px 0 6px;font-family:var(--dinc);font-weight:700;font-size:clamp(44px,8.5vw,92px);line-height:.95;letter-spacing:.01em;text-shadow:0 6px 30px rgba(0,0,0,.35)}
+.sub{opacity:.85;font-size:15px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:20px;max-width:620px}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:10px 14px;backdrop-filter:blur(6px)}
+.stat b{display:block;font-family:var(--dinc);font-size:34px;line-height:1}
+.stat small{font-size:12px;opacity:.75}
+.stat.form b{display:flex;gap:4px;font-size:0;margin-top:3px;direction:ltr;justify-content:flex-start}
+[dir=rtl] .stat.form b{justify-content:flex-end}
+.fj{width:22px;height:24px;display:inline-grid;place-items:center;font:700 11px var(--dinc);color:#fff;
+  clip-path:polygon(28% 0,72% 0,100% 18%,88% 38%,80% 32%,80% 100%,20% 100%,20% 32%,12% 38%,0 18%)}
+.fj.W{background:#3fae6e}.fj.D{background:#b8b2a6}.fj.L{background:#d0574f}.fj.x{background:rgba(255,255,255,.18)}
+
+/* knitted scarf band */
+.scarf{position:relative;height:54px;overflow:hidden;background:var(--s);border-block:6px solid var(--m);display:flex;align-items:center}
+.scarf::before,.scarf::after{content:"";position:absolute;inset-inline:0;height:9px;background:
+  linear-gradient(135deg,var(--m) 25%,transparent 25%) -6px 0/12px 12px,linear-gradient(225deg,var(--m) 25%,transparent 25%) -6px 0/12px 12px}
+.scarf::before{top:0}.scarf::after{bottom:0;transform:scaleY(-1)}
+.scarf .run{display:flex;flex:none;white-space:nowrap;animation:run 38s linear infinite;font-family:var(--dinc);font-size:21px;font-weight:700;color:var(--m);text-transform:uppercase}
+[lang=en] .scarf .run{letter-spacing:.14em}
+[dir=rtl] .scarf .run{animation-name:runr}
+.scarf .run span{flex:none;padding-inline:22px;display:inline-flex;align-items:center;gap:44px}.scarf .run span::after{content:"✦";opacity:.55;font-size:14px}
+@keyframes run{to{transform:translateX(-50%)}}@keyframes runr{to{transform:translateX(50%)}}
+
+main{position:relative;z-index:1;padding:36px 16px 40px;display:grid;gap:22px}
+.sec-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 12px;margin:0 0 12px}.sec-h h2{white-space:nowrap}
+.sec-h h2{margin:0;font-family:var(--dinc);font-size:28px;line-height:1;letter-spacing:.02em;display:flex;align-items:center;gap:10px}
+.sec-h h2 i{font-style:normal;display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--m);color:#fff;font-size:15px}
+.sec-h span{color:var(--soft);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;box-shadow:0 1px 0 rgba(0,0,0,.02),0 14px 34px rgba(40,30,10,.06)}
+.alert{display:flex;gap:12px;align-items:flex-start;border-inline-start:6px solid #e08a2c;background:#fff6ea}
+.alert .ic{font-size:22px;line-height:1}
+.alert b{color:#9a530f}
+
+/* next match: a fan ticket */
+.ticket{display:grid;grid-template-columns:minmax(0,1fr) 170px;background:var(--card);border-radius:24px;box-shadow:0 22px 50px rgba(30,25,15,.13);position:relative;overflow:hidden;border:1px solid var(--line)}
+.ticket::before{content:"";position:absolute;inset:0 0 auto;height:8px;background:repeating-linear-gradient(90deg,var(--m) 0 28px,var(--s) 28px 56px)}
+.tmain{padding:30px 26px 22px}
+.tcomp{display:inline-flex;align-items:center;gap:8px;background:var(--mt);color:var(--m);border-radius:999px;padding:4px 12px;font-size:12.5px;font-weight:700}
+.vsr{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;margin:18px 0 10px;text-align:center}
+.side img{width:86px;height:86px;object-fit:contain;filter:drop-shadow(0 8px 14px rgba(0,0,0,.14))}
+.side b{display:block;font-family:var(--dinc);font-size:24px;line-height:1.1;margin-top:8px}
+.side small{color:var(--soft);font-size:12px}
+.side.us b{color:var(--m)}
+.vsb{display:flex;flex-direction:column;align-items:center;gap:6px}
+.vsb .x{font-family:var(--dinc);font-size:20px;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--m);color:#fff;box-shadow:0 0 0 6px var(--mt)}
+.vsb .k{font-family:var(--dinc);font-size:30px;line-height:1;color:var(--ink)}
+.when{text-align:center;font-weight:700;font-size:16px}
+.venue{text-align:center;color:var(--soft);font-size:14px;margin-top:2px}
+.cd{display:flex;justify-content:center;gap:8px;margin:18px 0 6px;direction:ltr}
+.cd span{width:74px;background:var(--ink);color:#fff;border-radius:14px;padding:8px 0 6px;text-align:center;position:relative;overflow:hidden}
+.cd span::after{content:"";position:absolute;inset:50% 0 auto;height:1px;background:rgba(0,0,0,.5)}
+.cd b{display:block;font-family:var(--dinc);font-size:34px;line-height:1}
+.cd small{font-size:10.5px;opacity:.7}
+.cd span.tk b{animation:flip .45s ease}
+@keyframes flip{0%{transform:translateY(-35%);opacity:.2}100%{transform:none;opacity:1}}
+.btns{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}
+.btn{border:0;border-radius:999px;padding:10px 18px;background:var(--m);color:#fff;text-decoration:none;font:700 14px var(--din);cursor:pointer;display:inline-flex;align-items:center;gap:7px;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 8px 18px color-mix(in srgb,var(--m) 35%,transparent)}
+.btn.o{background:transparent;color:var(--m);box-shadow:inset 0 0 0 1.5px var(--m)}
+.stub{border-inline-start:2px dashed var(--line);padding:30px 16px 18px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:12px;text-align:center;background:linear-gradient(180deg,var(--mt),var(--card));position:relative}
+.stub::before,.stub::after{content:"";position:absolute;inset-inline-start:-13px;width:24px;height:24px;border-radius:50%;background:var(--bg);border:1px solid var(--line)}
+.stub::before{top:-12px}.stub::after{bottom:-12px}
+.stub .lab{font-family:var(--dinc);font-size:13px;letter-spacing:.2em;color:var(--m)}
+.stub .big{font-family:var(--dinc);font-size:58px;line-height:.9;color:var(--m)}
+.stub .mo{font-family:var(--dinc);font-size:18px;letter-spacing:.1em}
+.stub .ha{font-weight:700;font-size:13px;background:var(--m);color:#fff;border-radius:8px;padding:3px 10px}
+.bars{height:46px;width:100%;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 4px,var(--ink) 4px 5px,transparent 5px 8px,var(--ink) 8px 11px,transparent 11px 12px);border-radius:3px;opacity:.85}
+
+/* season path */
+.path{display:flex;gap:8px;overflow-x:auto;padding:6px 2px 10px;scrollbar-width:thin}
+.pj{flex:none;width:66px;text-align:center}
+.pj .fj{width:50px;height:54px;font-size:18px;margin:0 auto}
+.pj small{display:block;font-size:11px;color:var(--soft);line-height:1.3;margin-top:4px}
+.pj em{font-style:normal;font-family:var(--dinc);font-size:15px;display:block}
+
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+/* fixtures: ticket stubs */
+.fx{display:grid;grid-template-columns:62px 1fr auto;gap:14px;align-items:center;padding:12px 0;border-top:1px dashed var(--line)}
+.fx:first-of-type{border-top:0}
+.db{background:var(--mt);border-radius:14px;text-align:center;padding:6px 0;line-height:1}
+.db b{display:block;font-family:var(--dinc);font-size:28px;color:var(--m)}
+.db small{font-size:11px;color:var(--soft)}
+.op{display:flex;align-items:center;gap:10px}
+.op img{width:34px;height:34px;object-fit:contain}
+.op b{display:block;font-size:15px;line-height:1.25}
+.op small{display:block;color:var(--soft);font-size:12px;line-height:1.35}
+.tag{font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px;white-space:nowrap;background:var(--st);color:var(--md)}
+.tag.a{background:#efece6;color:#5b544a}.tag.p{background:#fff0dc;color:#9a530f}
+/* results: scoreboard */
+.rs{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;padding:11px 0;border-top:1px dashed var(--line)}
+.rs:first-of-type{border-top:0}
+.rs .t{display:flex;align-items:center;gap:8px;font-weight:600;font-size:14px;line-height:1.25}
+.rs .t img{width:28px;height:28px;object-fit:contain;flex:none}
+.rs .t.r{flex-direction:row-reverse;text-align:end}
+.rs .t.us{color:var(--m);font-weight:800}
+.sb{display:flex;flex-direction:column;align-items:center;gap:2px}
+.sb .n{font-family:var(--dinc);font-size:22px;background:var(--ink);color:#fff;border-radius:10px;padding:2px 12px;letter-spacing:.06em;border-bottom:4px solid #999}
+.sb .n.W{border-color:#3fae6e}.sb .n.L{border-color:#d0574f}.sb .n.D{border-color:#b8b2a6}
+.sb small{font-size:10.5px;color:var(--soft);text-align:center;line-height:1.25}
+.more{display:block;margin:12px auto 0;background:none;border:0;color:var(--m);font:700 13px var(--din);cursor:pointer}
+/* table */
+table{width:100%;border-collapse:separate;border-spacing:0;font-size:14px}
+th{color:var(--soft);font-weight:600;font-size:12px;text-align:center;padding:6px 4px;border-bottom:1px solid var(--line)}
+td{text-align:center;padding:8px 4px;border-bottom:1px solid var(--line)}
 td.n{text-align:start;font-weight:600}
-tr.us td{background:color-mix(in srgb,var(--s) 18%,#fff)}
-footer{max-width:1040px;margin:0 auto 30px;padding:0 18px;color:var(--soft);font-size:12px;text-align:center}
+td.n span{display:inline-flex;align-items:center;gap:8px}
+td.n img{width:22px;height:22px;object-fit:contain}
+td.ps{font-family:var(--dinc);font-size:17px;width:34px}
+tr.us td{background:var(--st);font-weight:800}
+tr.us td:first-child{box-shadow:inset 4px 0 0 var(--m)}
+[dir=rtl] tr.us td:first-child{box-shadow:inset -4px 0 0 var(--m)}
+tr.hide{display:none}
+.tbl.all tr.hide{display:table-row}
+footer{position:relative;z-index:1;text-align:center;color:var(--soft);font-size:12px;padding:10px 16px 34px}
+footer b{color:var(--ink)}
 .empty{color:var(--soft);font-size:14px}
-@media(max-width:760px){.two{grid-template-columns:1fr}.row{grid-template-columns:74px 1fr}.row .pill{grid-column:2;justify-self:start}.id img{width:64px;height:64px}}
+/* club picker */
+.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px}
+.pick a{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 10px;text-align:center;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.pick a:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(0,0,0,.08)}
+.pick img{width:56px;height:56px;object-fit:contain}
+.pick b{display:block;margin-top:8px;font-size:14px}
+.lgs{display:flex;gap:8px;margin-bottom:14px}
+.lgs a{text-decoration:none}
+.lgs a.on{background:var(--m);color:#fff}
+/* motion */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .7s cubic-bezier(.2,.9,.25,1)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.scarf .run,.crest::after,.cd span.tk b{animation:none}}
+@media(max-width:760px){
+  .two{grid-template-columns:1fr}
+  .id{grid-template-columns:1fr;justify-items:center;text-align:center;padding:26px 0 24px;gap:16px}
+  .kick{justify-content:center}
+  .crest{width:104px;height:104px;border-radius:28px}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr));margin-inline:auto}
+  .stat.form b{justify-content:center!important}
+  .ticket{grid-template-columns:1fr}
+  .stub{border-inline-start:0;border-top:2px dashed var(--line);flex-direction:row;padding:16px 18px}
+  .stub::before,.stub::after{inset-inline-start:auto;top:-13px}.stub::before{left:-12px}.stub::after{right:-12px;bottom:auto}
+  .stub .big{font-size:40px}.bars{width:90px;height:38px}
+  .tmain{padding:26px 16px 18px}
+  .side img{width:64px;height:64px}.side b{font-size:19px}
+  .cd span{width:64px}.cd b{font-size:28px}
+  .sec-h h2{font-size:24px}
+  td.hm{display:none}
+}
+@media print{.scarf,.chip,.btns,body::before{display:none}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<header class="hero"><div class="bar"><b id="brand"></b><button class="lang" id="lang" type="button">English</button></div>
-<div class="id"><img id="crest" alt=""><div><h1 id="name"></h1><p id="sub"></p></div></div></header>
-<main id="main"></main>
+<header class="hero"><div class="lights"></div><div class="wrap">
+ <div class="top"><div class="brand"><b id="brand">Match Centre</b><small id="brand2">لوحة مركز المباريات</small></div>
+  <div class="tb"><button class="chip" id="share" type="button">↗ <span id="shareL">مشاركة</span></button><button class="chip" id="lang" type="button">English</button></div></div>
+ <div class="id" id="id"></div>
+</div></header>
+<div class="scarf" id="scarf" aria-hidden="true"></div>
+<main class="wrap" id="main"></main>
 <footer id="foot"></footer>
 <script>const CLUB_COLOURS={/* [main colour, second colour] from each club's crest */
  "الجبلين":["#7a1f1a","#c0392b"],"الوحدة":["#9e1b22","#cfb069"],"النجمة":["#146734","#4dbc71"],"ضمك":["#0a1e53","#a30a02"],
@@ -79,56 +221,116 @@ footer{max-width:1040px;margin:0 auto 30px;padding:0 18px;color:var(--soft);font
 const q=new URLSearchParams(location.search),LG=q.get("league")==="spl"?"spl":"fdl";
 const sc=document.createElement("script");sc.src=(LG==="spl"?"data-spl.js":"data.js")+"?v="+Math.floor(Date.now()/3e5);
 sc.onload=()=>draw(q.get("club"));document.head.appendChild(sc);
-let EN=q.get("lang")==="en";
+let EN=q.get("lang")==="en",ALLT=false;
 const DA=["الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"],MA=["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"];
 const DE=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],ME=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 const E=x=>String(x??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const at=m=>Date.parse(m.date+"T"+(m.time||"12:00")+":00+03:00");
+const L=(en,ar)=>EN?en:ar;
 function draw(T){
   const D=window.LEAGUE_DATA;if(!D)return;const S=D.seasons[D.current];
-  if(!T||!D.clubs[T]){document.getElementById("main").innerHTML=`<section class="card"><h2>${EN?"Choose a club":"اختر النادي"}</h2>${Object.keys(D.clubs).map(t=>`<a class="btn o" style="display:inline-block;margin:4px" href="?league=${LG}&club=${encodeURIComponent(t)}">${E(EN?D.teams[t]||t:t)}</a>`).join("")}</section>`;return;}
   const tn=t=>EN?(D.teams[t]||t).replace(/ FC$| SC$/,""):t,vn=v=>EN?((D.venues[v]||[])[0]||v):v;
-  const LN=EN?(LG==="spl"?"Saudi Pro League":"First Division League"):(LG==="spl"?"دوري روشن":"دوري الأولى");
-  const fd=(d,t)=>{if(!d)return EN?"Date not set":"لم يُحدد";const [y,m,dd]=d.split("-").map(Number),w=new Date(Date.UTC(y,m-1,dd)).getUTCDay();return EN?`${DE[w]} ${dd} ${ME[m-1]}${t?" · "+t:""}`:`${DA[w]} ${dd} ${MA[m-1]}${t?" · "+t:""}`;};
-  const col=CLUB_COLOURS[T]||["#27333e","#4a9a90"];document.documentElement.style.setProperty("--m",col[0]);document.documentElement.style.setProperty("--s",col[1]);
-  document.documentElement.lang=EN?"en":"ar";document.documentElement.dir=EN?"ltr":"rtl";
   const logo=t=>D.logos&&D.logos[t]?D.logos[t]:"favicon.png";
-  document.title=`${tn(T)} · ${EN?"Match Centre":"لوحة مركز المباريات"}`;
-  document.getElementById("brand").textContent=EN?"Official fixtures":"المباريات الرسمية";
+  const LN=EN?(LG==="spl"?"Saudi Pro League":"First Division League"):(LG==="spl"?"دوري روشن":"دوري الأولى");
+  document.documentElement.lang=EN?"en":"ar";document.documentElement.dir=EN?"ltr":"rtl";
+  document.getElementById("brand").textContent="Match Centre";document.getElementById("brand2").textContent=L("Fan site","موقع الجمهور");
   document.getElementById("lang").textContent=EN?"العربية":"English";
   document.getElementById("lang").onclick=()=>{EN=!EN;q.set("lang",EN?"en":"ar");history.replaceState(null,"","?"+q);draw(T);};
-  const cr=document.getElementById("crest");cr.src=logo(T);cr.alt=tn(T);
-  document.getElementById("name").textContent=tn(T);
+  document.getElementById("shareL").textContent=L("Share","مشاركة");
+  document.getElementById("share").onclick=async()=>{const u=location.href;try{if(navigator.share){await navigator.share({title:document.title,url:u});return;}await navigator.clipboard.writeText(u);document.getElementById("shareL").textContent=L("Link copied","تم نسخ الرابط");}catch(e){}};
+  const fdShort=d=>{const [y,m,dd]=d.split("-").map(Number);return {d:dd,m:EN?ME[m-1]:MA[m-1],w:(EN?DE:DA)[new Date(Date.UTC(y,m-1,dd)).getUTCDay()]};};
+  const fd=(d,t)=>{if(!d)return L("Date not set","لم يُحدد");const x=fdShort(d);return `${x.w} ${x.d} ${x.m}${t?" · "+t:""}`;};
+
+  /* no club chosen: pick one */
+  if(!T||!D.clubs[T]){
+    document.getElementById("id").innerHTML=`<div class="crest"><img src="favicon.png" alt=""></div><div><div class="kick">${L("Fan site","موقع الجمهور")}</div><h1>${L("Pick your club","اختر ناديك")}</h1><div class="sub">${E(LN)} · ${E(D.current)}</div></div>`;
+    document.getElementById("scarf").innerHTML="";
+    const rows=S.table.rows.slice().sort((a,b)=>a[1]-b[1]);
+    document.getElementById("main").innerHTML=`<section><div class="lgs"><a class="btn ${LG==="spl"?"":"o"}" href="?league=spl${EN?"&lang=en":""}">${L("Saudi Pro League","دوري روشن")}</a><a class="btn ${LG==="fdl"?"":"o"}" href="?${EN?"lang=en":""}">${L("First Division","دوري الأولى")}</a></div>
+      <div class="pick">${rows.filter(r=>D.clubs[r[0]]).map(r=>`<a href="?${LG==="spl"?"league=spl&":""}club=${encodeURIComponent(r[0])}${EN?"&lang=en":""}"><img src="${E(logo(r[0]))}" alt=""><b>${E(tn(r[0]))}</b></a>`).join("")}</div></section>`;
+    document.getElementById("foot").innerHTML=footer(D);return;}
+
+  const col=CLUB_COLOURS[T]||["#27333e","#4a9a90"],R=document.documentElement.style;R.setProperty("--m",col[0]);R.setProperty("--s",col[1]);
+  document.getElementById("tc").setAttribute("content",col[0]);
+  document.title=`${tn(T)} · ${L("Match Centre","لوحة مركز المباريات")}`;
   const row=S.table.rows.find(r=>r[0]===T);
-  document.getElementById("sub").textContent=`${LN} · ${D.current}${row?(EN?` · ${row[1]}${["th","st","nd","rd"][(row[1]%100>10&&row[1]%100<14)?0:Math.min(row[1]%10,4)%4]||"th"} · ${row[2]} pts`:` · المركز ${row[1]} · ${row[2]} نقطة`):""}`;
   const ms=S.matches.filter(m=>m.home===T||m.away===T).sort((a,b)=>at(a)-at(b)),now=Date.now();
-  const up=ms.filter(m=>m.status==="upcoming"&&at(m)>now-2*36e5),pp=ms.filter(m=>m.status==="postponed"),pl=ms.filter(m=>m.status==="played").reverse();
-  const ics=new URL(`feeds/${LG}/${D.clubs[T].saffId}.ics`,location.href).href,web="webcal://"+ics.replace(/^https?:\/\//,"");
-  const comp=m=>m.comp==="cup"?(EN?"King's Cup":"كأس خادم الحرمين الشريفين"):`${LN}${m.round?(EN?" · Round "+m.round:" · الجولة "+m.round):""}`;
+  const up=ms.filter(m=>m.status==="upcoming"&&at(m)>now-2*36e5),pp=ms.filter(m=>m.status==="postponed"),pl=ms.filter(m=>m.status==="played");
+  const res=m=>{if(!m.score)return null;const s=m.pens&&m.score[0]===m.score[1]?m.pens:m.score,f=m.home===T?s[0]:s[1],g=m.home===T?s[1]:s[0];return f>g?"W":f<g?"L":"D";};
+  const comp=m=>m.comp==="cup"?L("King's Cup","كأس خادم الحرمين الشريفين")+(m.round?` · ${({r32:L("Round of 32","دور الـ32"),r16:L("Round of 16","دور الـ16"),qf:L("Quarter-final","ربع النهائي"),sf:L("Semi-final","نصف النهائي"),f:L("Final","النهائي")})[m.round]||""}`:""):`${LN}${m.round?L(" · Round "+m.round," · الجولة "+m.round):""}`;
+  const ord=n=>n+(["th","st","nd","rd"][(n%100>10&&n%100<14)?0:n%10]||"th");
+
+  /* hero */
+  const last5=pl.slice(-5);
+  const form=[...Array(5-last5.length).fill(null),...last5].map(m=>m?`<span class="fj ${res(m)}" title="${E(tn(m.home))} ${m.score.join("-")} ${E(tn(m.away))}">${EN?res(m):{W:"ف",D:"ت",L:"خ"}[res(m)]}</span>`:`<span class="fj x"></span>`).join("");
+  document.getElementById("id").innerHTML=`<div class="crest"><img src="${E(logo(T))}" alt="${E(tn(T))}"></div>
+   <div><div class="kick">${E(LN)} · ${E(D.current)}</div><h1>${E(tn(T))}</h1>
+   <div class="sub">${E(EN?T:(D.teams[T]||"").replace(/ FC$| SC$/,""))}${(D.teamCities||{})[T]?" · "+E(EN?((D.cities[D.teamCities[T]]||{}).en||D.teamCities[T]):D.teamCities[T]):""}</div>
+   ${row?`<div class="stats"><div class="stat"><b>${EN?ord(row[1]):row[1]}</b><small>${L("Position","المركز")}</small></div><div class="stat"><b>${row[2]}</b><small>${L("Points","النقاط")}</small></div><div class="stat"><b>${row[7]}<span style="opacity:.5;font-size:20px"> : ${row[8]}</span></b><small>${L("Goals for : against","له : عليه")}</small></div><div class="stat form"><b>${form}</b><small>${L("Last five","آخر خمس")}</small></div></div>`:""}</div>`;
+  const nm=E(EN?tn(T).toUpperCase():tn(T)),line=[nm,E(LN),nm,E(L("Matchday","يوم المباراة"))];
+  document.getElementById("scarf").innerHTML=`<div class="run">${[...line,...line,...line,...line].map(x=>`<span>${x}</span>`).join("")}</div>`;
+
   let h="";
-  /* the latest schedule change, if it is recent */
   const recent=ms.flatMap(m=>(m.changes||[]).map(c=>({m,c}))).filter(x=>x.c.at&&now-Date.parse(x.c.at)<14*864e5&&x.m.status!=="played").sort((a,b)=>Date.parse(b.c.at)-Date.parse(a.c.at))[0];
-  if(recent){const {m,c}=recent;h+=`<section class="card alert"><b>${EN?"Schedule change":"تعديل في الجدول"}</b><p style="margin:6px 0 0">${E(tn(m.home))} × ${E(tn(m.away))}: ${E(EN?c.from[0]:c.from[1])} ← ${E(EN?c.to[0]:c.to[1])}</p></section>`;}
-  const nx=up[0];
-  if(nx){h+=`<section class="card"><h2>${EN?"Next match":"المباراة القادمة"}</h2><div class="next">
-    <div class="team"><img src="${E(logo(nx.home))}" alt=""><b>${E(tn(nx.home))}</b></div>
-    <div><div class="vs">${E(comp(nx))}</div><div class="when">${E(fd(nx.date,nx.time))}</div></div>
-    <div class="team"><img src="${E(logo(nx.away))}" alt=""><b>${E(tn(nx.away))}</b></div></div>
-    <div class="cd" id="cd"></div><div class="meta">${E(vn(nx.venue))}</div>
-    <div class="btns"><a class="btn" href="${E(web)}">${EN?"Add all matches to my calendar":"أضف كل المباريات لتقويمي"}</a><a class="btn o" href="${E(ics)}">${EN?"Download calendar file":"تنزيل ملف التقويم"}</a></div></section>`;}
-  const li=(m,res)=>{const r=m.score?(m.home===T?Math.sign(m.score[0]-m.score[1]):Math.sign(m.score[1]-m.score[0])):null;
-    const pill=res?`<span class="pill ${r>0?"W":r<0?"L":"D"}">${m.score[0]}–${m.score[1]}</span>`:m.status==="postponed"?`<span class="pill P">${EN?"Postponed":"مؤجلة"}</span>`:`<span class="pill">${m.home===T?(EN?"Home":"على أرضنا"):(EN?"Away":"خارج أرضنا")}</span>`;
-    return `<div class="row"><div class="d">${E(m.status==="postponed"?(EN?"Date not set":"لم يُحدد"):fd(m.date,res?null:m.time))}</div><div><div class="t">${E(tn(m.home))} × ${E(tn(m.away))}</div><div class="v">${E(comp(m))}${res?"":" · "+E(vn(m.venue))}</div></div>${pill}</div>`;};
-  h+=`<div class="two"><section class="card"><h2>${EN?"Fixtures":"المباريات القادمة"}</h2>${[...pp,...up.slice(nx?1:0,9)].map(m=>li(m,false)).join("")||`<p class="empty">${EN?"The federation has not published more fixtures yet.":"لم ينشر الاتحاد مواعيد أخرى بعد."}</p>`}</section>
-  <section class="card"><h2>${EN?"Results":"النتائج"}</h2>${pl.slice(0,8).map(m=>li(m,true)).join("")||`<p class="empty">${EN?"No results yet.":"لا نتائج بعد."}</p>`}</section></div>`;
-  const rows=S.table.rows.slice().sort((a,b)=>a[1]-b[1]);
-  h+=`<section class="card"><h2>${EN?"League table":"الترتيب"}</h2><div style="overflow-x:auto"><table><thead><tr><th>#</th><th style="text-align:start">${EN?"Club":"النادي"}</th><th>${EN?"P":"لعب"}</th><th>${EN?"W":"فوز"}</th><th>${EN?"D":"تعادل"}</th><th>${EN?"L":"خسارة"}</th><th>${EN?"GD":"الفارق"}</th><th>${EN?"Pts":"النقاط"}</th></tr></thead><tbody>
-  ${rows.map(r=>`<tr class="${r[0]===T?"us":""}"><td>${r[1]}</td><td class="n">${E(tn(r[0]))}</td><td>${r[3]}</td><td>${r[4]}</td><td>${r[5]}</td><td>${r[6]}</td><td dir="ltr">${r[7]-r[8]>0?"+":""}${r[7]-r[8]}</td><td><b>${r[2]}</b></td></tr>`).join("")}</tbody></table></div></section>`;
-  document.getElementById("main").innerHTML=h;
-  document.getElementById("foot").textContent=EN?`Fixtures from the Saudi Arabian Football Federation, updated automatically · checked ${D.lastChecked}`:`المواعيد من الاتحاد السعودي لكرة القدم وتتحدّث تلقائيًا · آخر تحقق ${D.lastChecked}`;
-  if(nx){const el=document.getElementById("cd"),t0=at(nx);const tick=()=>{let s=Math.max(0,Math.round((t0-Date.now())/1e3));const d=Math.floor(s/86400),hh=Math.floor(s%86400/3600),mm=Math.floor(s%3600/60);
-    el.innerHTML=[[d,EN?"days":"يوم"],[hh,EN?"hours":"ساعة"],[mm,EN?"min":"دقيقة"]].map(([v,l])=>`<span><b>${v}</b><small>${l}</small></span>`).join("");};tick();clearInterval(window.__cd);window.__cd=setInterval(tick,3e4);}
+  if(recent){const {m,c}=recent;h+=`<section class="card alert rv"><span class="ic">⚠</span><div><b>${L("Schedule change","تعديل في الجدول")}</b><div>${E(tn(m.home))} × ${E(tn(m.away))}: ${E(EN?c.from[0]:c.from[1])} ${L("→","←")} ${E(EN?c.to[0]:c.to[1])}</div></div></section>`;}
+
+  /* next match ticket */
+  const nx=up[0],ics=new URL(`feeds/${LG}/${D.clubs[T].saffId}.ics`,location.href).href,web="webcal://"+ics.replace(/^https?:\/\//,"");
+  if(nx){const home=nx.home===T,x=fdShort(nx.date),v=D.venues[nx.venue],map=v&&v[1]?`https://www.google.com/maps/search/?api=1&query=${v[1]},${v[2]}`:null;
+    h+=`<section class="rv"><div class="sec-h"><h2><i>01</i>${L("Next match","المباراة القادمة")}</h2><span>${home?L("At home, see you in the stands","على أرضنا، نشوفكم في المدرجات"):L("Away, support from wherever you are","خارج أرضنا، ادعمنا من مكانك")}</span></div>
+    <div class="ticket"><div class="tmain"><span class="tcomp">🏆 ${E(comp(nx))}</span>
+      <div class="vsr"><div class="side ${nx.home===T?"us":""}"><img src="${E(logo(nx.home))}" alt=""><b>${E(tn(nx.home))}</b><small>${L("Home","المستضيف")}</small></div>
+       <div class="vsb"><span class="x">VS</span><span class="k">${E(nx.time||"--:--")}</span></div>
+       <div class="side ${nx.away===T?"us":""}"><img src="${E(logo(nx.away))}" alt=""><b>${E(tn(nx.away))}</b><small>${L("Away","الضيف")}</small></div></div>
+      <div class="when">${E(fd(nx.date))}</div><div class="venue">📍 ${E(vn(nx.venue))}</div>
+      <div class="cd" id="cd"></div>
+      <div class="btns"><a class="btn" href="${E(web)}">📅 ${L("Add all matches to my calendar","أضف كل المباريات لتقويمي")}</a>${map?`<a class="btn o" href="${E(map)}" target="_blank" rel="noopener">🧭 ${L("Directions to the stadium","الطريق للملعب")}</a>`:""}<a class="btn o" href="${E(ics)}">⬇ ${L("Calendar file","ملف التقويم")}</a></div></div>
+     <div class="stub"><span class="lab">${L("MATCH TICKET","تذكرة المباراة")}</span><div><div class="big">${x.d}</div><div class="mo">${E(x.m)}</div><small>${E(x.w)}</small></div><span class="ha">${home?L("HOME","على أرضنا"):L("AWAY","خارج أرضنا")}</span><div class="bars"></div></div></div></section>`;}
+  else h+=`<section class="card rv"><b>${L("No upcoming match published yet","لا توجد مباراة قادمة منشورة بعد")}</b><p class="empty">${L("The federation will publish the next date soon.","سينشر الاتحاد الموعد القادم قريبًا.")}</p></section>`;
+
+  /* season path */
+  if(pl.length)h+=`<section class="card rv"><div class="sec-h"><h2><i>02</i>${L("Our season so far","مشوار الموسم")}</h2><span>${row?L(`${row[4]} win${row[4]==1?"":"s"} · ${row[5]} draw${row[5]==1?"":"s"} · ${row[6]} loss${row[6]==1?"":"es"} in the league`,`${row[4]} فوز · ${row[5]} تعادل · ${row[6]} خسارة في الدوري`):""}</span></div>
+    <div class="path">${pl.map(m=>{const r=res(m),op=m.home===T?m.away:m.home;return `<div class="pj" title="${E(comp(m))}"><span class="fj ${r}">${EN?r:{W:"ف",D:"ت",L:"خ"}[r]}</span><em dir="ltr">${m.home===T?m.score[0]+"-"+m.score[1]:m.score[1]+"-"+m.score[0]}</em><small>${m.comp==="cup"?"🏆 ":""}${E(tn(op))}</small></div>`;}).join("")}</div></section>`;
+
+  /* fixtures + results */
+  const fx=m=>{const op=m.home===T?m.away:m.home,x=m.date?fdShort(m.date):null;
+    return `<div class="fx"><div class="db">${x?`<b>${x.d}</b><small>${E(x.m)}</small>`:`<b>–</b><small>${L("TBC","لاحقًا")}</small>`}</div>
+      <div class="op"><img src="${E(logo(op))}" alt=""><div><b>${m.home===T?"":L("at ","عند ")}${E(tn(op))}</b><small>${E(comp(m))}${m.time&&m.status!=="postponed"?" · "+E(x.w)+" "+E(m.time):""}</small></div></div>
+      <span class="tag ${m.status==="postponed"?"p":m.home===T?"":"a"}">${m.status==="postponed"?L("Postponed","مؤجلة"):m.home===T?L("Home","على أرضنا"):L("Away","خارج أرضنا")}</span></div>`;};
+  const rs=m=>{const r=res(m);return `<div class="rs"><div class="t ${m.home===T?"us":""}"><img src="${E(logo(m.home))}" alt=""><span>${E(tn(m.home))}</span></div>
+      <div class="sb"><span class="n ${r}"><span>${m.score[0]}</span> - <span>${m.score[1]}</span></span><small>${E(fd(m.date))}${m.pens?"<br>"+L("pens ","ترجيح ")+m.pens.join("-"):m.aet?"<br>"+L("after extra time","بعد التمديد"):""}${m.comp==="cup"?"<br>🏆":""}</small></div>
+      <div class="t r ${m.away===T?"us":""}"><img src="${E(logo(m.away))}" alt=""><span>${E(tn(m.away))}</span></div></div>`;};
+  const fxs=[...pp,...up.slice(nx?1:0)],rss=pl.slice().reverse();
+  h+=`<div class="two"><section class="card rv"><div class="sec-h"><h2><i>03</i>${L("Coming up","المباريات القادمة")}</h2><span>${fxs.length} ${L("matches","مباراة")}</span></div>
+    <div class="lst" data-n="6">${fxs.map(fx).join("")||`<p class="empty">${L("The federation has not published more fixtures yet.","لم ينشر الاتحاد مواعيد أخرى بعد.")}</p>`}</div>${fxs.length>6?`<button class="more" type="button">${L("Show all","عرض الكل")} ▾</button>`:""}</section>
+   <section class="card rv"><div class="sec-h"><h2><i>04</i>${L("Results","النتائج")}</h2><span>${pl.length} ${L("played","ملعوبة")}</span></div>
+    <div class="lst" data-n="6">${rss.map(rs).join("")||`<p class="empty">${L("No results yet.","لا نتائج بعد.")}</p>`}</div>${rss.length>6?`<button class="more" type="button">${L("Show all","عرض الكل")} ▾</button>`:""}</section></div>`;
+
+  /* table: the club and its neighbours, full table on demand */
+  const rows=S.table.rows.slice().sort((a,b)=>a[1]-b[1]),ui=rows.findIndex(r=>r[0]===T),lo=Math.max(0,Math.min(ui-3,rows.length-7)),hi=lo+7;
+  h+=`<section class="card rv"><div class="sec-h"><h2><i>05</i>${L("League table","الترتيب")}</h2><span>${S.asOfRound?L("After round ","بعد الجولة ")+S.asOfRound:L(`${D.lastChecked} update`,`تحديث ${D.lastChecked}`)}</span></div>
+   <div class="tbl ${ALLT?"all":""}" style="overflow-x:auto"><table><thead><tr><th>#</th><th style="text-align:start">${L("Club","النادي")}</th><th>${L("P","لعب")}</th><th class="hm">${L("W","فوز")}</th><th class="hm">${L("D","تعادل")}</th><th class="hm">${L("L","خسارة")}</th><th>${L("GD","الفارق")}</th><th>${L("Pts","النقاط")}</th></tr></thead><tbody>
+   ${rows.map((r,i)=>`<tr class="${r[0]===T?"us":""} ${i<lo||i>=hi?"hide":""}"><td class="ps">${r[1]}</td><td class="n"><span><img src="${E(logo(r[0]))}" alt="">${E(tn(r[0]))}</span></td><td>${r[3]}</td><td class="hm">${r[4]}</td><td class="hm">${r[5]}</td><td class="hm">${r[6]}</td><td dir="ltr">${r[7]-r[8]>0?"+":""}${r[7]-r[8]}</td><td><b>${r[2]}</b></td></tr>`).join("")}</tbody></table></div>
+   <button class="more" type="button" id="tg">${ALLT?L("Show less","عرض أقل")+" ▴":L("Full table","الترتيب كاملًا")+" ▾"}</button></section>`;
+
+  const M=document.getElementById("main");M.innerHTML=h;
+  M.querySelectorAll(".lst").forEach(l=>{const n=+l.dataset.n,it=[...l.children];it.forEach((e,i)=>{if(i>=n)e.style.display="none";});
+    const b=l.nextElementSibling;if(b&&b.classList.contains("more"))b.onclick=()=>{const open=b.dataset.o!=="1";it.forEach((e,i)=>{if(i>=n)e.style.display=open?"":"none";});b.dataset.o=open?"1":"";b.textContent=open?L("Show less","عرض أقل")+" ▴":L("Show all","عرض الكل")+" ▾";};});
+  document.getElementById("tg").onclick=()=>{ALLT=!ALLT;M.querySelector(".tbl").classList.toggle("all",ALLT);document.getElementById("tg").textContent=ALLT?L("Show less","عرض أقل")+" ▴":L("Full table","الترتيب كاملًا")+" ▾";};
+  const p=M.querySelector(".path");if(p)p.scrollLeft=EN?p.scrollWidth:-p.scrollWidth;
+  document.getElementById("foot").innerHTML=footer(D);
+  /* reveal on scroll */
+  const rv=[...M.querySelectorAll(".rv")];
+  if("IntersectionObserver" in window&&!matchMedia("(prefers-reduced-motion: reduce)").matches){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}}),{threshold:.12});rv.forEach(e=>io.observe(e));}
+  else rv.forEach(e=>e.classList.add("in"));
+  /* countdown */
+  if(nx){const el=document.getElementById("cd"),t0=at(nx);let prev=[];
+    const tick=()=>{let s=Math.max(0,Math.round((t0-Date.now())/1e3));const v=[Math.floor(s/86400),Math.floor(s%86400/3600),Math.floor(s%3600/60),s%60];
+      const lab=[L("days","يوم"),L("hours","ساعة"),L("min","دقيقة"),L("sec","ثانية")];
+      el.innerHTML=v.map((n,i)=>`<span class="${prev[i]!==undefined&&prev[i]!==n?"tk":""}"><b>${String(n).padStart(2,"0")}</b><small>${lab[i]}</small></span>`).join("");prev=v;};
+    tick();clearInterval(window.__cd);window.__cd=setInterval(tick,1e3);}
 }
+function footer(D){return EN?`Fixtures from the Saudi Arabian Football Federation, updated automatically · checked ${E(D.lastChecked)}<br><b>Match Centre</b> · © 2026 Tareem Alsaggaf`:`المواعيد من الاتحاد السعودي لكرة القدم وتتحدّث تلقائيًا · آخر تحقق ${E(D.lastChecked)}<br><b>لوحة مركز المباريات</b> · © 2026 تريم إياد السقاف`;}
 setTimeout(()=>location.reload(),15*60e3); /* stays current on a screen left open */
 })();
 </script>

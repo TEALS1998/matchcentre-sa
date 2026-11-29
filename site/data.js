@@ -1390,7 +1390,13 @@ window.LEAGUE_DATA = {
       2,
       3
      ],
-     "src": "Goal.com King's Cup 2026-27 fixture list (Saudi time, venues) and Global Sports Archive / Wikipedia results; checked 29 Nov 2026"
+     "src": "Goal.com King's Cup 2026-27 fixture list (Saudi time, venues) and Global Sports Archive / Wikipedia results; checked 29 Nov 2026",
+     "weather": {
+      "t": 42,
+      "c": "partly",
+      "src": "observed",
+      "at": "2026-11-29"
+     }
     },
     {
      "id": "cup32-08-16-167",
@@ -1411,7 +1417,13 @@ window.LEAGUE_DATA = {
       2
      ],
      "aet": true,
-     "src": "Goal.com King's Cup 2026-27 fixture list (Saudi time, venues) and Global Sports Archive / Wikipedia results; checked 29 Nov 2026"
+     "src": "Goal.com King's Cup 2026-27 fixture list (Saudi time, venues) and Global Sports Archive / Wikipedia results; checked 29 Nov 2026",
+     "weather": {
+      "t": 39,
+      "c": "clear",
+      "src": "observed",
+      "at": "2026-11-29"
+     }
     },
     {
      "id": "cup32-08-16-168",
@@ -1428,7 +1440,13 @@ window.LEAGUE_DATA = {
       2
      ],
      "aet": true,
-     "src": "Goal.com King's Cup 2026-27 fixture list (Saudi time, venues) and Global Sports Archive / Wikipedia results; checked 29 Nov 2026"
+     "src": "Goal.com King's Cup 2026-27 fixture list (Saudi time, venues) and Global Sports Archive / Wikipedia results; checked 29 Nov 2026",
+     "weather": {
+      "t": 34,
+      "c": "partly",
+      "src": "observed",
+      "at": "2026-11-29"
+     }
     },
     {
      "id": "cup32-08-17-169",
@@ -1444,7 +1462,13 @@ window.LEAGUE_DATA = {
       1,
       2
      ],
-     "src": "Goal.com King's Cup 2026-27 fixture list (Saudi time, venues) and Global Sports Archive / Wikipedia results; checked 29 Nov 2026"
+     "src": "Goal.com King's Cup 2026-27 fixture list (Saudi time, venues) and Global Sports Archive / Wikipedia results; checked 29 Nov 2026",
+     "weather": {
+      "t": 42,
+      "c": "partly",
+      "src": "observed",
+      "at": "2026-11-29"
+     }
     },
     {
      "id": "cup32-08-17-170",
@@ -1460,7 +1484,13 @@ window.LEAGUE_DATA = {
       0,
       2
      ],
-     "src": "Goal.com King's Cup 2026-27 fixture list (Saudi time, venues) and Global Sports Archive / Wikipedia results; checked 29 Nov 2026"
+     "src": "Goal.com King's Cup 2026-27 fixture list (Saudi time, venues) and Global Sports Archive / Wikipedia results; checked 29 Nov 2026",
+     "weather": {
+      "t": 41,
+      "c": "clear",
+      "src": "observed",
+      "at": "2026-11-29"
+     }
     },
     {
      "id": "cup32-08-17-171",
@@ -1476,7 +1506,13 @@ window.LEAGUE_DATA = {
       0,
       5
      ],
-     "src": "Goal.com King's Cup 2026-27 fixture list (Saudi time, venues) and Global Sports Archive / Wikipedia results; checked 29 Nov 2026"
+     "src": "Goal.com King's Cup 2026-27 fixture list (Saudi time, venues) and Global Sports Archive / Wikipedia results; checked 29 Nov 2026",
+     "weather": {
+      "t": 36,
+      "c": "clear",
+      "src": "observed",
+      "at": "2026-11-29"
+     }
     },
     {
      "id": "cup32-08-17-172",
@@ -1492,7 +1528,13 @@ window.LEAGUE_DATA = {
       0,
       2
      ],
-     "src": "Goal.com King's Cup 2026-27 fixture list (Saudi time, venues) and Global Sports Archive / Wikipedia results; checked 29 Nov 2026"
+     "src": "Goal.com King's Cup 2026-27 fixture list (Saudi time, venues) and Global Sports Archive / Wikipedia results; checked 29 Nov 2026",
+     "weather": {
+      "t": 41,
+      "c": "clear",
+      "src": "observed",
+      "at": "2026-11-29"
+     }
     },
     {
      "id": "cup32-08-17-173",
@@ -1508,7 +1550,13 @@ window.LEAGUE_DATA = {
       0,
       2
      ],
-     "src": "Goal.com King's Cup 2026-27 fixture list (Saudi time, venues) and Global Sports Archive / Wikipedia results; checked 29 Nov 2026"
+     "src": "Goal.com King's Cup 2026-27 fixture list (Saudi time, venues) and Global Sports Archive / Wikipedia results; checked 29 Nov 2026",
+     "weather": {
+      "t": 39,
+      "c": "clear",
+      "src": "observed",
+      "at": "2026-11-29"
+     }
     },
     {
      "id": "cup32-08-18-174",
@@ -1525,7 +1573,13 @@ window.LEAGUE_DATA = {
       0
      ],
      "venueNote": "Sources differ: Abha or Najran",
-     "src": "Goal.com King's Cup 2026-27 fixture list (Saudi time, venues) and Global Sports Archive / Wikipedia results; checked 29 Nov 2026"
+     "src": "Goal.com King's Cup 2026-27 fixture list (Saudi time, venues) and Global Sports Archive / Wikipedia results; checked 29 Nov 2026",
+     "weather": {
+      "t": 25,
+      "c": "partly",
+      "src": "observed",
+      "at": "2026-11-29"
+     }
     },
     {
      "id": "cup32-08-18-175",
@@ -1541,7 +1595,13 @@ window.LEAGUE_DATA = {
       1,
       0
      ],
-     "src": "Goal.com King's Cup 2026-27 fixture list (Saudi time, venues) and Global Sports Archive / Wikipedia results; checked 29 Nov 2026"
+     "src": "Goal.com King's Cup 2026-27 fixture list (Saudi time, venues) and Global Sports Archive / Wikipedia results; checked 29 Nov 2026",
+     "weather": {
+      "t": 37,
+      "c": "clear",
+      "src": "observed",
+      "at": "2026-11-29"
+     }
     },
     {
      "id": "cup32-08-18-176",
@@ -1557,7 +1617,57 @@ window.LEAGUE_DATA = {
       0,
       3
      ],
-     "src": "Goal.com King's Cup 2026-27 fixture list (Saudi time, venues) and Global Sports Archive / Wikipedia results; checked 29 Nov 2026"
+     "src": "Goal.com King's Cup 2026-27 fixture list (Saudi time, venues) and Global Sports Archive / Wikipedia results; checked 29 Nov 2026",
+     "weather": {
+      "t": 42,
+      "c": "clear",
+      "src": "observed",
+      "at": "2026-11-29"
+     }
+    },
+    {
+     "id": "cup32-08-19-177",
+     "comp": "cup",
+     "round": "r32",
+     "date": "2026-08-19",
+     "time": "19:15",
+     "home": "ضمك",
+     "away": "التعاون",
+     "venue": "ملعب نادي ضمك (خميس مشيط)",
+     "status": "played",
+     "score": [
+      0,
+      3
+     ],
+     "src": "Goal.com King's Cup 2026-27 fixture list (Saudi time, venues) and Global Sports Archive / Wikipedia results; checked 29 Nov 2026",
+     "weather": {
+      "t": 30,
+      "c": "partly",
+      "src": "observed",
+      "at": "2026-11-29"
+     }
+    },
+    {
+     "id": "cup32-08-19-178",
+     "comp": "cup",
+     "round": "r32",
+     "date": "2026-08-19",
+     "time": "19:30",
+     "home": "جدة",
+     "away": "الخلود",
+     "venue": "ملعب نادي جدة (جدة)",
+     "status": "played",
+     "score": [
+      0,
+      5
+     ],
+     "src": "Goal.com King's Cup 2026-27 fixture list (Saudi time, venues) and Global Sports Archive / Wikipedia results; checked 29 Nov 2026",
+     "weather": {
+      "t": 34,
+      "c": "clear",
+      "src": "observed",
+      "at": "2026-11-29"
+     }
     },
     {
      "id": "cup-r32",
@@ -1582,38 +1692,6 @@ window.LEAGUE_DATA = {
      "result": "W",
      "saffId": null,
      "timeSrc": "Goal.com and arrajol.com fixture lists, Saudi time"
-    },
-    {
-     "id": "cup32-08-19-177",
-     "comp": "cup",
-     "round": "r32",
-     "date": "2026-08-19",
-     "time": "19:15",
-     "home": "ضمك",
-     "away": "التعاون",
-     "venue": "ملعب نادي ضمك (خميس مشيط)",
-     "status": "played",
-     "score": [
-      0,
-      3
-     ],
-     "src": "Goal.com King's Cup 2026-27 fixture list (Saudi time, venues) and Global Sports Archive / Wikipedia results; checked 29 Nov 2026"
-    },
-    {
-     "id": "cup32-08-19-178",
-     "comp": "cup",
-     "round": "r32",
-     "date": "2026-08-19",
-     "time": "19:30",
-     "home": "جدة",
-     "away": "الخلود",
-     "venue": "ملعب نادي جدة (جدة)",
-     "status": "played",
-     "score": [
-      0,
-      5
-     ],
-     "src": "Goal.com King's Cup 2026-27 fixture list (Saudi time, venues) and Global Sports Archive / Wikipedia results; checked 29 Nov 2026"
     },
     {
      "id": "m33481",
@@ -4180,16 +4258,30 @@ window.LEAGUE_DATA = {
      "time": "15:30",
      "home": "ضمك",
      "away": "الجيل",
-     "venue": "مدينة الأمير سلطان بن عبدالعزيز الرياضية (أبها)",
+     "venue": "ملعب نادي ضمك (خميس مشيط)",
      "status": "upcoming",
      "score": null,
+     "roundExact": true,
+     "changes": [
+      {
+       "field": "venue",
+       "from": [
+        "مدينة الأمير سلطان بن عبدالعزيز الرياضية (أبها)",
+        "مدينة الأمير سلطان بن عبدالعزيز الرياضية (أبها)"
+       ],
+       "to": [
+        "ملعب نادي ضمك (خميس مشيط)",
+        "ملعب نادي ضمك (خميس مشيط)"
+       ],
+       "at": "2026-11-29"
+      }
+     ],
      "weather": {
-      "t": 19,
-      "c": "rain",
+      "t": 22,
+      "c": "sun",
       "src": "forecast",
       "at": "2026-11-29"
-     },
-     "roundExact": true
+     }
     },
     {
      "id": "m33590",
@@ -5734,7 +5826,13 @@ window.LEAGUE_DATA = {
        ]
       }
      ],
-     "src": "Global Sports Archive fixture list (converted to Saudi time); SAFF schedule moved the round to 11-12 Jan 2027"
+     "src": "Global Sports Archive fixture list (converted to Saudi time); SAFF schedule moved the round to 11-12 Jan 2027",
+     "weather": {
+      "t": 14,
+      "c": "clear",
+      "src": "typical",
+      "at": "2026-11-29"
+     }
     },
     {
      "id": "cup16-jab",
@@ -5761,7 +5859,13 @@ window.LEAGUE_DATA = {
        ]
       }
      ],
-     "src": "Global Sports Archive fixture list (converted to Saudi time); SAFF schedule moved the round to 11-12 Jan 2027"
+     "src": "Global Sports Archive fixture list (converted to Saudi time); SAFF schedule moved the round to 11-12 Jan 2027",
+     "weather": {
+      "t": 22,
+      "c": "cloud",
+      "src": "typical",
+      "at": "2026-11-29"
+     }
     }
    ]
   }

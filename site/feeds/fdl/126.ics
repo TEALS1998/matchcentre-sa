@@ -173,14 +173,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:m33589-fdl@match-centre
 DTSTAMP:20261129T000000Z
-SEQUENCE:0
+SEQUENCE:1
 DTSTART:20261129T123000Z
 DTEND:20261129T143000Z
 SUMMARY:ضمك × الجيل
-LOCATION:مدينة الأمير سلطان بن عبدالعزيز ال
- رياضية (أبها)
+LOCATION:ملعب نادي ضمك (خميس مشيط)
 DESCRIPTION:دوري الأولى · الجولة 13\nضد الجيل · 
- على أرضنا
+ على أرضنا\nتعديل 2026-11-29: مدينة الأمير سلط
+ ان بن عبدالعزيز الرياضية (أبها) ← ملعب ن
+ ادي ضمك (خميس مشيط)
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

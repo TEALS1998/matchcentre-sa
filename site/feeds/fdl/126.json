@@ -248,11 +248,18 @@
    "time": "15:30",
    "home": "ضمك",
    "away": "الجيل",
-   "venue": "مدينة الأمير سلطان بن عبدالعزيز الرياضية (أبها)",
-   "venueEn": "Prince Sultan bin Abdulaziz Sports City, Abha",
+   "venue": "ملعب نادي ضمك (خميس مشيط)",
+   "venueEn": "Damac Club Stadium, Khamis Mushait",
    "status": "upcoming",
    "score": null,
-   "changes": []
+   "changes": [
+    {
+     "field": "venue",
+     "from": "مدينة الأمير سلطان بن عبدالعزيز الرياضية (أبها)",
+     "to": "ملعب نادي ضمك (خميس مشيط)",
+     "at": "2026-11-29"
+    }
+   ]
   },
   {
    "id": "m33603",

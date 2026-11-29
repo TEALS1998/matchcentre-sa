@@ -4296,8 +4296,11 @@ window.LEAGUE_DATA = {
      "home": "الصقر",
      "away": "العروبة",
      "venue": "ملعب نادي البكيرية (البكيرية)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      0,
+      1
+     ],
      "weather": {
       "t": 28,
       "c": "cloud",

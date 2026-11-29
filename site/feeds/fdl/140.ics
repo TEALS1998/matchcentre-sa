@@ -214,13 +214,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:m33631-fdl@match-centre
 DTSTAMP:20261129T000000Z
-SEQUENCE:0
+SEQUENCE:1
 DTSTART:20261230T122000Z
 DTEND:20261230T142000Z
 SUMMARY:الصقر × هجر
-LOCATION:ملعب نادي الرائد (بريدة)
+LOCATION:استاد مدينة الملك عبدالله الرياضية
+  (بريدة)
 DESCRIPTION:دوري الأولى · الجولة 17\nضد الصقر · 
- خارج أرضنا
+ خارج أرضنا\nتعديل 2026-11-29: ملعب نادي الرائ
+ د (بريدة) ← استاد مدينة الملك عبدالله ال
+ رياضية (بريدة)
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

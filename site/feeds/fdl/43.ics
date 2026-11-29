@@ -193,13 +193,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:m33615-fdl@match-centre
 DTSTAMP:20261129T000000Z
-SEQUENCE:0
+SEQUENCE:1
 DTSTART:20261214T145000Z
 DTEND:20261214T165000Z
 SUMMARY:الصقر × الزلفي
-LOCATION:ملعب نادي الرائد (بريدة)
+LOCATION:استاد مدينة الملك عبدالله الرياضية
+  (بريدة)
 DESCRIPTION:دوري الأولى · الجولة 15\nضد الصقر · 
- خارج أرضنا
+ خارج أرضنا\nتعديل 2026-11-29: ملعب نادي الرائ
+ د (بريدة) ← استاد مدينة الملك عبدالله ال
+ رياضية (بريدة)
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

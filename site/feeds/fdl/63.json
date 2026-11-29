@@ -259,11 +259,18 @@
    "time": "17:50",
    "home": "الصقر",
    "away": "الزلفي",
-   "venue": "ملعب نادي الرائد (بريدة)",
-   "venueEn": "Al Raed Club Stadium, Buraydah",
+   "venue": "استاد مدينة الملك عبدالله الرياضية (بريدة)",
+   "venueEn": "King Abdullah Sports City Stadium, Buraydah",
    "status": "upcoming",
    "score": null,
-   "changes": []
+   "changes": [
+    {
+     "field": "venue",
+     "from": "ملعب نادي الرائد (بريدة)",
+     "to": "استاد مدينة الملك عبدالله الرياضية (بريدة)",
+     "at": "2026-11-29"
+    }
+   ]
   },
   {
    "id": "m33621",
@@ -287,11 +294,18 @@
    "time": "15:20",
    "home": "الصقر",
    "away": "هجر",
-   "venue": "ملعب نادي الرائد (بريدة)",
-   "venueEn": "Al Raed Club Stadium, Buraydah",
+   "venue": "استاد مدينة الملك عبدالله الرياضية (بريدة)",
+   "venueEn": "King Abdullah Sports City Stadium, Buraydah",
    "status": "upcoming",
    "score": null,
-   "changes": []
+   "changes": [
+    {
+     "field": "venue",
+     "from": "ملعب نادي الرائد (بريدة)",
+     "to": "استاد مدينة الملك عبدالله الرياضية (بريدة)",
+     "at": "2026-11-29"
+    }
+   ]
   },
   {
    "id": "m33641",
@@ -301,11 +315,18 @@
    "time": "15:45",
    "home": "ضمك",
    "away": "الصقر",
-   "venue": "مدينة الأمير سلطان بن عبدالعزيز الرياضية (أبها)",
-   "venueEn": "Prince Sultan bin Abdulaziz Sports City, Abha",
+   "venue": "ملعب نادي ضمك (خميس مشيط)",
+   "venueEn": "Damac Club Stadium, Khamis Mushait",
    "status": "upcoming",
    "score": null,
-   "changes": []
+   "changes": [
+    {
+     "field": "venue",
+     "from": "مدينة الأمير سلطان بن عبدالعزيز الرياضية (أبها)",
+     "to": "ملعب نادي ضمك (خميس مشيط)",
+     "at": "2026-11-29"
+    }
+   ]
   }
  ]
 }

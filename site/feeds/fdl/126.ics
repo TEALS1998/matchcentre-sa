@@ -199,14 +199,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:m33613-fdl@match-centre
 DTSTAMP:20261129T000000Z
-SEQUENCE:0
+SEQUENCE:1
 DTSTART:20261215T123000Z
 DTEND:20261215T143000Z
 SUMMARY:ضمك × الرائد
-LOCATION:مدينة الأمير سلطان بن عبدالعزيز ال
- رياضية (أبها)
+LOCATION:ملعب نادي ضمك (خميس مشيط)
 DESCRIPTION:دوري الأولى · الجولة 15\nضد الرائد 
- · على أرضنا
+ · على أرضنا\nتعديل 2026-11-29: مدينة الأمير س
+ لطان بن عبدالعزيز الرياضية (أبها) ← ملع
+ ب نادي ضمك (خميس مشيط)
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -225,27 +226,29 @@ END:VEVENT
 BEGIN:VEVENT
 UID:m33632-fdl@match-centre
 DTSTAMP:20261129T000000Z
-SEQUENCE:0
+SEQUENCE:1
 DTSTART:20261230T124000Z
 DTEND:20261230T144000Z
 SUMMARY:ضمك × الجبلين
-LOCATION:مدينة الأمير سلطان بن عبدالعزيز ال
- رياضية (أبها)
+LOCATION:ملعب نادي ضمك (خميس مشيط)
 DESCRIPTION:دوري الأولى · الجولة 17\nضد الجبلين
-  · على أرضنا
+  · على أرضنا\nتعديل 2026-11-29: مدينة الأمير س
+ لطان بن عبدالعزيز الرياضية (أبها) ← ملع
+ ب نادي ضمك (خميس مشيط)
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:m33641-fdl@match-centre
 DTSTAMP:20261129T000000Z
-SEQUENCE:0
+SEQUENCE:1
 DTSTART:20270106T124500Z
 DTEND:20270106T144500Z
 SUMMARY:ضمك × الصقر
-LOCATION:مدينة الأمير سلطان بن عبدالعزيز ال
- رياضية (أبها)
+LOCATION:ملعب نادي ضمك (خميس مشيط)
 DESCRIPTION:دوري الأولى · الجولة 18\nضد الصقر · 
- على أرضنا
+ على أرضنا\nتعديل 2026-11-29: مدينة الأمير سلط
+ ان بن عبدالعزيز الرياضية (أبها) ← ملعب ن
+ ادي ضمك (خميس مشيط)
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

@@ -307,11 +307,18 @@
    "time": "15:20",
    "home": "الصقر",
    "away": "هجر",
-   "venue": "ملعب نادي الرائد (بريدة)",
-   "venueEn": "Al Raed Club Stadium, Buraydah",
+   "venue": "استاد مدينة الملك عبدالله الرياضية (بريدة)",
+   "venueEn": "King Abdullah Sports City Stadium, Buraydah",
    "status": "upcoming",
    "score": null,
-   "changes": []
+   "changes": [
+    {
+     "field": "venue",
+     "from": "ملعب نادي الرائد (بريدة)",
+     "to": "استاد مدينة الملك عبدالله الرياضية (بريدة)",
+     "at": "2026-11-29"
+    }
+   ]
   },
   {
    "id": "m33642",

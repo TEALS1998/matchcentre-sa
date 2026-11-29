@@ -183,13 +183,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:m33604-fdl@match-centre
 DTSTAMP:20261129T000000Z
-SEQUENCE:0
+SEQUENCE:1
 DTSTART:20261208T121500Z
 DTEND:20261208T141500Z
 SUMMARY:الرائد × البكيرية
-LOCATION:ملعب نادي الرائد (بريدة)
+LOCATION:استاد مدينة الملك عبدالله الرياضية
+  (بريدة)
 DESCRIPTION:دوري الأولى · الجولة 14\nضد الرائد 
- · خارج أرضنا
+ · خارج أرضنا\nتعديل 2026-11-29: ملعب نادي الر
+ ائد (بريدة) ← استاد مدينة الملك عبدالله 
+ الرياضية (بريدة)
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

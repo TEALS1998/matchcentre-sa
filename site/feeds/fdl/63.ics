@@ -181,13 +181,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:m33615-fdl@match-centre
 DTSTAMP:20261129T000000Z
-SEQUENCE:0
+SEQUENCE:1
 DTSTART:20261214T145000Z
 DTEND:20261214T165000Z
 SUMMARY:الصقر × الزلفي
-LOCATION:ملعب نادي الرائد (بريدة)
+LOCATION:استاد مدينة الملك عبدالله الرياضية
+  (بريدة)
 DESCRIPTION:دوري الأولى · الجولة 15\nضد الزلفي 
- · على أرضنا
+ · على أرضنا\nتعديل 2026-11-29: ملعب نادي الرا
+ ئد (بريدة) ← استاد مدينة الملك عبدالله ا
+ لرياضية (بريدة)
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -205,26 +208,30 @@ END:VEVENT
 BEGIN:VEVENT
 UID:m33631-fdl@match-centre
 DTSTAMP:20261129T000000Z
-SEQUENCE:0
+SEQUENCE:1
 DTSTART:20261230T122000Z
 DTEND:20261230T142000Z
 SUMMARY:الصقر × هجر
-LOCATION:ملعب نادي الرائد (بريدة)
+LOCATION:استاد مدينة الملك عبدالله الرياضية
+  (بريدة)
 DESCRIPTION:دوري الأولى · الجولة 17\nضد هجر · عل
- ى أرضنا
+ ى أرضنا\nتعديل 2026-11-29: ملعب نادي الرائد (ب
+ ريدة) ← استاد مدينة الملك عبدالله الريا
+ ضية (بريدة)
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:m33641-fdl@match-centre
 DTSTAMP:20261129T000000Z
-SEQUENCE:0
+SEQUENCE:1
 DTSTART:20270106T124500Z
 DTEND:20270106T144500Z
 SUMMARY:ضمك × الصقر
-LOCATION:مدينة الأمير سلطان بن عبدالعزيز ال
- رياضية (أبها)
+LOCATION:ملعب نادي ضمك (خميس مشيط)
 DESCRIPTION:دوري الأولى · الجولة 18\nضد ضمك · خا
- رج أرضنا
+ رج أرضنا\nتعديل 2026-11-29: مدينة الأمير سلطا
+ ن بن عبدالعزيز الرياضية (أبها) ← ملعب نا
+ دي ضمك (خميس مشيط)
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

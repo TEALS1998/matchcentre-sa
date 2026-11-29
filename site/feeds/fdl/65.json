@@ -273,11 +273,18 @@
    "time": "15:15",
    "home": "الرائد",
    "away": "البكيرية",
-   "venue": "ملعب نادي الرائد (بريدة)",
-   "venueEn": "Al Raed Club Stadium, Buraydah",
+   "venue": "استاد مدينة الملك عبدالله الرياضية (بريدة)",
+   "venueEn": "King Abdullah Sports City Stadium, Buraydah",
    "status": "upcoming",
    "score": null,
-   "changes": []
+   "changes": [
+    {
+     "field": "venue",
+     "from": "ملعب نادي الرائد (بريدة)",
+     "to": "استاد مدينة الملك عبدالله الرياضية (بريدة)",
+     "at": "2026-11-29"
+    }
+   ]
   },
   {
    "id": "m33611",

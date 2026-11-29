@@ -3,7 +3,7 @@
 window.DISCIPLINE = {
  "source": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4",
  "parser": 5,
- "checked": "2026-11-28",
+ "checked": "2026-11-29",
  "batches": {
   "2026-11-24": 4,
   "2026-11-22": 8,
@@ -36,9 +36,27 @@ window.DISCIPLINE = {
   "2026-08-24": 2,
   "2026-08-20": 4,
   "2026-08-17": 2,
-  "2026-11-28": 6
+  "2026-11-28": 7
  },
  "decisions": [
+  {
+   "no": "112/ل ض/2026",
+   "date": "2026-11-28",
+   "match": {
+    "home": "الأهلي",
+    "away": "النصر",
+    "date": "2026-11-20"
+   },
+   "person": "نادي الأهلي",
+   "role": "نادي",
+   "club": "الأهلي",
+   "reason": "حصول 6 من لاعبي فريق النادي الأهلي على إنذارات أثناء المباراة",
+   "ban": 0,
+   "fine": 10000,
+   "url": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4&mdate=2026-11-28",
+   "kind": "league",
+   "appeal": false
+  },
   {
    "no": "63/ل ض/2026",
    "date": "2026-10-28",

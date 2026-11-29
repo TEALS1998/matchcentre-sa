@@ -37,6 +37,23 @@
    "changes": []
   },
   {
+   "id": "cup32-08-19-325",
+   "comp": "cup",
+   "round": "r32",
+   "date": "2026-08-19",
+   "time": "21:00",
+   "home": "العلا",
+   "away": "الفتح",
+   "venue": "استاد الأمير محمد بن عبدالعزيز (المدينة المنورة)",
+   "venueEn": "Prince Mohammed bin Abdulaziz Stadium, Madinah",
+   "status": "played",
+   "score": [
+    3,
+    0
+   ],
+   "changes": []
+  },
+  {
    "id": "m33018",
    "comp": "league",
    "round": 2,

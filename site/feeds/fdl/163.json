@@ -20,6 +20,23 @@
  },
  "matches": [
   {
+   "id": "cup32-08-18-174",
+   "comp": "cup",
+   "round": "r32",
+   "date": "2026-08-18",
+   "time": "19:05",
+   "home": "الأخدود",
+   "away": "الخليج",
+   "venue": "مدينة الأمير سلطان بن عبدالعزيز الرياضية (أبها)",
+   "venueEn": "Prince Sultan bin Abdulaziz Sports City, Abha",
+   "status": "played",
+   "score": [
+    2,
+    0
+   ],
+   "changes": []
+  },
+  {
    "id": "m33485",
    "comp": "league",
    "round": 1,
@@ -359,7 +376,7 @@
   {
    "id": "c37569",
    "comp": "cup",
-   "round": null,
+   "round": "r16",
    "date": "2027-01-11",
    "time": "16:50",
    "home": "العروبة",

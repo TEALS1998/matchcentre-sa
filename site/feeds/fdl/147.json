@@ -20,6 +20,23 @@
  },
  "matches": [
   {
+   "id": "cup32-08-17-172",
+   "comp": "cup",
+   "round": "r32",
+   "date": "2026-08-17",
+   "time": "21:00",
+   "home": "العدالة",
+   "away": "الفيحاء",
+   "venue": "ملعب مدينة الأمير عبدالله بن جلوي الرياضية (الأحساء)",
+   "venueEn": "Prince Abdullah bin Jalawi Sports City Stadium, Al Ahsa",
+   "status": "played",
+   "score": [
+    0,
+    2
+   ],
+   "changes": []
+  },
+  {
    "id": "m33483",
    "comp": "league",
    "round": 1,

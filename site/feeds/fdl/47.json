@@ -20,6 +20,23 @@
  },
  "matches": [
   {
+   "id": "cup32-08-17-171",
+   "comp": "cup",
+   "round": "r32",
+   "date": "2026-08-17",
+   "time": "19:15",
+   "home": "الطائي",
+   "away": "القادسية",
+   "venue": "استاد الأمير عبدالعزيز بن مساعد بن جلوي (حائل)",
+   "venueEn": "Prince Abdulaziz bin Musaed Stadium, Hail",
+   "status": "played",
+   "score": [
+    0,
+    5
+   ],
+   "changes": []
+  },
+  {
    "id": "m33485",
    "comp": "league",
    "round": 1,

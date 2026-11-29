@@ -37,6 +37,23 @@
    "changes": []
   },
   {
+   "id": "cup32-08-16-310",
+   "comp": "cup",
+   "round": "r32",
+   "date": "2026-08-16",
+   "time": "19:15",
+   "home": "البكيرية",
+   "away": "الحزم",
+   "venue": "ملعب نادي البكيرية (البكيرية)",
+   "venueEn": "Al Bukiryah Club Stadium",
+   "status": "played",
+   "score": [
+    2,
+    3
+   ],
+   "changes": []
+  },
+  {
    "id": "m33015",
    "comp": "league",
    "round": 2,
@@ -347,7 +364,7 @@
   {
    "id": "c37572",
    "comp": "cup",
-   "round": null,
+   "round": "r16",
    "date": "2027-01-12",
    "time": "20:00",
    "home": "الهلال",

@@ -20,6 +20,18 @@ DESCRIPTION:دوري روشن · الجولة 1\nضد الدرعية ·
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:cup32-08-17-313-spl@match-centre
+DTSTAMP:20261129T000000Z
+SEQUENCE:0
+DTSTART:20260817T160000Z
+DTEND:20260817T180000Z
+SUMMARY:الأنوار 1–2 الأهلي
+LOCATION:ملعب نادي الأنوار (حوطة بني تميم)
+DESCRIPTION:كأس خادم الحرمين الشريفين\nضد الأ
+ نوار · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:m33021-spl@match-centre
 DTSTAMP:20261129T000000Z
 SEQUENCE:0
@@ -244,6 +256,22 @@ LOCATION:مدينة الأمير عبدالله الفيصل الرياض
  ية (جدة)
 DESCRIPTION:دوري روشن · الجولة 18\nضد الدرعية · 
  على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c37574-spl@match-centre
+DTSTAMP:20261129T000000Z
+SEQUENCE:4
+DTSTART:20270111T140500Z
+DTEND:20270111T160500Z
+SUMMARY:العلا × الأهلي
+LOCATION:استاد الأمير محمد بن عبدالعزيز (الم
+ دينة المنورة)
+DESCRIPTION:كأس خادم الحرمين الشريفين\nضد الع
+ لا · خارج أرضنا\nتعديل undefined: لم يُحدد ← 1
+ 7:05\nتعديل undefined: الأهلي على أرضه ← العلا 
+ على أرضه\nتعديل undefined: لم يُحدد ← المدين
+ ة المنورة
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

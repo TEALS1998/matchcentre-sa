@@ -37,6 +37,23 @@
    "changes": []
   },
   {
+   "id": "cup32-08-18-321",
+   "comp": "cup",
+   "round": "r32",
+   "date": "2026-08-18",
+   "time": "21:00",
+   "home": "الفيصلي",
+   "away": "نيوم",
+   "venue": "مدينة المجمعة الرياضية (المجمعة)",
+   "venueEn": "Al Majmaah Sports City Stadium",
+   "status": "played",
+   "score": [
+    1,
+    3
+   ],
+   "changes": []
+  },
+  {
    "id": "m33016",
    "comp": "league",
    "round": 2,
@@ -341,7 +358,7 @@
   {
    "id": "c37576",
    "comp": "cup",
-   "round": null,
+   "round": "r16",
    "date": "2027-01-12",
    "time": "20:00",
    "home": "القادسية",

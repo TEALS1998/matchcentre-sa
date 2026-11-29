@@ -20,6 +20,19 @@ DESCRIPTION:دوري روشن · الجولة 1\nضد النصر · خا
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:cup32-08-19-325-spl@match-centre
+DTSTAMP:20261129T000000Z
+SEQUENCE:0
+DTSTART:20260819T180000Z
+DTEND:20260819T200000Z
+SUMMARY:العلا 3–0 الفتح
+LOCATION:استاد الأمير محمد بن عبدالعزيز (الم
+ دينة المنورة)
+DESCRIPTION:كأس خادم الحرمين الشريفين\nضد الع
+ لا · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:m33018-spl@match-centre
 DTSTAMP:20261129T000000Z
 SEQUENCE:0

@@ -20,6 +20,19 @@ DESCRIPTION:دوري روشن · الجولة 1\nضد القادسية ·
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:cup32-08-16-312-spl@match-centre
+DTSTAMP:20261129T000000Z
+SEQUENCE:0
+DTSTART:20260816T180000Z
+DTEND:20260816T200000Z
+SUMMARY:الوحدة 3–2 الشباب
+LOCATION:استاد مدينة الملك عبدالعزيز الرياض
+ ية (مكة المكرمة)
+DESCRIPTION:كأس خادم الحرمين الشريفين\nضد الو
+ حدة · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:m33020-spl@match-centre
 DTSTAMP:20261129T000000Z
 SEQUENCE:0

@@ -37,6 +37,23 @@
    "changes": []
   },
   {
+   "id": "cup32-08-18-318",
+   "comp": "cup",
+   "round": "r32",
+   "date": "2026-08-18",
+   "time": "19:05",
+   "home": "الأخدود",
+   "away": "الخليج",
+   "venue": "مدينة الأمير سلطان بن عبدالعزيز الرياضية (أبها)",
+   "venueEn": "Prince Sultan bin Abdulaziz Sports City, Abha",
+   "status": "played",
+   "score": [
+    2,
+    0
+   ],
+   "changes": []
+  },
+  {
    "id": "m33020",
    "comp": "league",
    "round": 2,

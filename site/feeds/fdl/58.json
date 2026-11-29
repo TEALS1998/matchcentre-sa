@@ -20,6 +20,23 @@
  },
  "matches": [
   {
+   "id": "cup32-08-18-176",
+   "comp": "cup",
+   "round": "r32",
+   "date": "2026-08-18",
+   "time": "19:15",
+   "home": "النجمة",
+   "away": "الاتحاد",
+   "venue": "استاد مدينة الملك عبدالله الرياضية (بريدة)",
+   "venueEn": "King Abdullah Sports City Stadium, Buraydah",
+   "status": "played",
+   "score": [
+    0,
+    3
+   ],
+   "changes": []
+  },
+  {
    "id": "m33484",
    "comp": "league",
    "round": 1,

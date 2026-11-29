@@ -21,6 +21,19 @@ DESCRIPTION:دوري روشن · الجولة 1\nضد الخلود · ع
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:cup32-08-18-320-spl@match-centre
+DTSTAMP:20261129T000000Z
+SEQUENCE:0
+DTSTART:20260818T161500Z
+DTEND:20260818T181500Z
+SUMMARY:النجمة 0–3 الاتحاد
+LOCATION:استاد مدينة الملك عبدالله الرياضية
+  (بريدة)
+DESCRIPTION:كأس خادم الحرمين الشريفين\nضد الن
+ جمة · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:m33017-spl@match-centre
 DTSTAMP:20261129T000000Z
 SEQUENCE:0
@@ -243,6 +256,21 @@ SUMMARY:الخلود × الاتحاد
 LOCATION:ملعب نادي الحزم (الرس)
 DESCRIPTION:دوري روشن · الجولة 18\nضد الخلود · خ
  ارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cup16-jab-spl@match-centre
+DTSTAMP:20261129T000000Z
+SEQUENCE:1
+DTSTART:20270112T135000Z
+DTEND:20270112T155000Z
+SUMMARY:الجبلين × الاتحاد
+LOCATION:استاد الأمير عبدالعزيز بن مساعد بن 
+ جلوي (حائل)
+DESCRIPTION:كأس خادم الحرمين الشريفين\nضد الج
+ بلين · خارج أرضنا\nتعديل undefined: دور الـ16،
+  من الاثنين 30 نوفمبر إلى الثلاثاء 1 ديسم
+ بر ← الثلاثاء 12 يناير 16:50
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

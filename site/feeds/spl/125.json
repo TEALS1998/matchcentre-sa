@@ -37,6 +37,23 @@
    "changes": []
   },
   {
+   "id": "cup32-08-16-311",
+   "comp": "cup",
+   "round": "r32",
+   "date": "2026-08-16",
+   "time": "19:40",
+   "home": "العروبة",
+   "away": "أبها",
+   "venue": "ملعب نادي العروبة (الجوف)",
+   "venueEn": "Al Orubah Club Stadium, Sakaka",
+   "status": "played",
+   "score": [
+    0,
+    0
+   ],
+   "changes": []
+  },
+  {
    "id": "m33021",
    "comp": "league",
    "round": 2,

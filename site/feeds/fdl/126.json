@@ -20,6 +20,23 @@
  },
  "matches": [
   {
+   "id": "cup32-08-19-177",
+   "comp": "cup",
+   "round": "r32",
+   "date": "2026-08-19",
+   "time": "19:15",
+   "home": "ضمك",
+   "away": "التعاون",
+   "venue": "ملعب نادي ضمك (خميس مشيط)",
+   "venueEn": "Damac Club Stadium, Khamis Mushait",
+   "status": "played",
+   "score": [
+    0,
+    3
+   ],
+   "changes": []
+  },
+  {
    "id": "m33488",
    "comp": "league",
    "round": 1,

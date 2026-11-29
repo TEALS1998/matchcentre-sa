@@ -37,6 +37,23 @@
    "changes": []
   },
   {
+   "id": "cup32-08-18-320",
+   "comp": "cup",
+   "round": "r32",
+   "date": "2026-08-18",
+   "time": "19:15",
+   "home": "النجمة",
+   "away": "الاتحاد",
+   "venue": "استاد مدينة الملك عبدالله الرياضية (بريدة)",
+   "venueEn": "King Abdullah Sports City Stadium, Buraydah",
+   "status": "played",
+   "score": [
+    0,
+    3
+   ],
+   "changes": []
+  },
+  {
    "id": "m33017",
    "comp": "league",
    "round": 2,
@@ -346,6 +363,26 @@
    "status": "upcoming",
    "score": null,
    "changes": []
+  },
+  {
+   "id": "cup16-jab",
+   "comp": "cup",
+   "round": "r16",
+   "date": "2027-01-12",
+   "time": "16:50",
+   "home": "الجبلين",
+   "away": "الاتحاد",
+   "venue": "استاد الأمير عبدالعزيز بن مساعد بن جلوي (حائل)",
+   "venueEn": "Prince Abdulaziz bin Musaed Stadium, Hail",
+   "status": "upcoming",
+   "score": null,
+   "changes": [
+    {
+     "field": "date",
+     "from": "دور الـ16، من الاثنين 30 نوفمبر إلى الثلاثاء 1 ديسمبر",
+     "to": "الثلاثاء 12 يناير 16:50"
+    }
+   ]
   },
   {
    "id": "m33169",

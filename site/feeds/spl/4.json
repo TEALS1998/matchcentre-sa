@@ -37,6 +37,23 @@
    "changes": []
   },
   {
+   "id": "cup32-08-16-312",
+   "comp": "cup",
+   "round": "r32",
+   "date": "2026-08-16",
+   "time": "21:00",
+   "home": "الوحدة",
+   "away": "الشباب",
+   "venue": "استاد مدينة الملك عبدالعزيز الرياضية (مكة المكرمة)",
+   "venueEn": "King Abdulaziz Sports City, Makkah",
+   "status": "played",
+   "score": [
+    3,
+    2
+   ],
+   "changes": []
+  },
+  {
    "id": "m33020",
    "comp": "league",
    "round": 2,

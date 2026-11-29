@@ -37,6 +37,23 @@
    "changes": []
   },
   {
+   "id": "cup32-08-18-322",
+   "comp": "cup",
+   "round": "r32",
+   "date": "2026-08-18",
+   "time": "21:00",
+   "home": "الدرعية",
+   "away": "النصر",
+   "venue": "مدينة الأمير فيصل بن فهد الرياضية (الرياض)",
+   "venueEn": "Prince Faisal bin Fahd Sports City, Riyadh",
+   "status": "played",
+   "score": [
+    1,
+    4
+   ],
+   "changes": []
+  },
+  {
    "id": "m33014",
    "comp": "league",
    "round": 2,
@@ -359,7 +376,7 @@
   {
    "id": "c37575",
    "comp": "cup",
-   "round": null,
+   "round": "r16",
    "date": "2027-01-11",
    "time": "20:00",
    "home": "النصر",

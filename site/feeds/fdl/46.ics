@@ -8,6 +8,19 @@ X-WR-TIMEZONE:Asia/Riyadh
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
+UID:cup32-08-18-175-fdl@match-centre
+DTSTAMP:20261129T000000Z
+SEQUENCE:0
+DTSTART:20260818T161500Z
+DTEND:20260818T181500Z
+SUMMARY:الجبلين 1–0 الاتفاق
+LOCATION:استاد الأمير عبدالعزيز بن مساعد بن 
+ جلوي (حائل)
+DESCRIPTION:كأس خادم الحرمين الشريفين\nضد الا
+ تفاق · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:l1-fdl@match-centre
 DTSTAMP:20261129T000000Z
 SEQUENCE:0
@@ -236,6 +249,21 @@ DESCRIPTION:دوري الأولى · الجولة 18\nضد العلا ·
  على أرضنا\nتعديل undefined: الأربعاء 30 ديسمب
  ر ← الأربعاء 6 يناير\nتعديل undefined: 15:30 ← 15
  :35
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cup16-jab-fdl@match-centre
+DTSTAMP:20261129T000000Z
+SEQUENCE:1
+DTSTART:20270112T135000Z
+DTEND:20270112T155000Z
+SUMMARY:الجبلين × الاتحاد
+LOCATION:استاد الأمير عبدالعزيز بن مساعد بن 
+ جلوي (حائل)
+DESCRIPTION:كأس خادم الحرمين الشريفين\nضد الا
+ تحاد · على أرضنا\nتعديل undefined: دور الـ16، 
+ من الاثنين 30 نوفمبر إلى الثلاثاء 1 ديسمب
+ ر ← الثلاثاء 12 يناير 16:50
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

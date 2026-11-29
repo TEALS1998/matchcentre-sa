@@ -37,6 +37,23 @@
    "changes": []
   },
   {
+   "id": "cup32-08-19-323",
+   "comp": "cup",
+   "round": "r32",
+   "date": "2026-08-19",
+   "time": "19:15",
+   "home": "ضمك",
+   "away": "التعاون",
+   "venue": "ملعب نادي ضمك (خميس مشيط)",
+   "venueEn": "Damac Club Stadium, Khamis Mushait",
+   "status": "played",
+   "score": [
+    0,
+    3
+   ],
+   "changes": []
+  },
+  {
    "id": "m33019",
    "comp": "league",
    "round": 2,
@@ -337,6 +354,26 @@
    "status": "upcoming",
    "score": null,
    "changes": []
+  },
+  {
+   "id": "cup16-taw",
+   "comp": "cup",
+   "round": "r16",
+   "date": "2027-01-11",
+   "time": "20:00",
+   "home": "التعاون",
+   "away": "الوحدة",
+   "venue": "ملعب نادي التعاون (بريدة)",
+   "venueEn": "Al Taawoun Club Stadium, Buraydah",
+   "status": "upcoming",
+   "score": null,
+   "changes": [
+    {
+     "field": "date",
+     "from": "دور الـ16، من الاثنين 30 نوفمبر إلى الثلاثاء 1 ديسمبر",
+     "to": "الاثنين 11 يناير 20:00"
+    }
+   ]
   },
   {
    "id": "m33172",

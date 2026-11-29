@@ -20,6 +20,19 @@ DESCRIPTION:دوري روشن · الجولة 1\nضد الفيصلي ·
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:cup32-08-17-317-spl@match-centre
+DTSTAMP:20261129T000000Z
+SEQUENCE:0
+DTSTART:20260817T180000Z
+DTEND:20260817T200000Z
+SUMMARY:الرائد 0–2 الهلال
+LOCATION:استاد مدينة الملك عبدالله الرياضية
+  (بريدة)
+DESCRIPTION:كأس خادم الحرمين الشريفين\nضد الر
+ ائد · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:m33013-spl@match-centre
 DTSTAMP:20261129T000000Z
 SEQUENCE:0

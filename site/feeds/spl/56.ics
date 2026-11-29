@@ -20,6 +20,18 @@ DESCRIPTION:دوري روشن · الجولة 1\nضد الخليج · ع
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:cup32-08-19-323-spl@match-centre
+DTSTAMP:20261129T000000Z
+SEQUENCE:0
+DTSTART:20260819T161500Z
+DTEND:20260819T181500Z
+SUMMARY:ضمك 0–3 التعاون
+LOCATION:ملعب نادي ضمك (خميس مشيط)
+DESCRIPTION:كأس خادم الحرمين الشريفين\nضد ضمك 
+ · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:m33019-spl@match-centre
 DTSTAMP:20261129T000000Z
 SEQUENCE:0
@@ -233,6 +245,20 @@ SUMMARY:الخليج × التعاون
 LOCATION:استاد الأمير محمد بن فهد (الدمام)
 DESCRIPTION:دوري روشن · الجولة 18\nضد الخليج · خ
  ارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cup16-taw-spl@match-centre
+DTSTAMP:20261129T000000Z
+SEQUENCE:1
+DTSTART:20270111T170000Z
+DTEND:20270111T190000Z
+SUMMARY:التعاون × الوحدة
+LOCATION:ملعب نادي التعاون (بريدة)
+DESCRIPTION:كأس خادم الحرمين الشريفين\nضد الو
+ حدة · على أرضنا\nتعديل undefined: دور الـ16، م
+ ن الاثنين 30 نوفمبر إلى الثلاثاء 1 ديسمبر
+  ← الاثنين 11 يناير 20:00
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

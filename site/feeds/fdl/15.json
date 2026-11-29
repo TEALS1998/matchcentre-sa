@@ -20,6 +20,23 @@
  },
  "matches": [
   {
+   "id": "cup32-08-17-169",
+   "comp": "cup",
+   "round": "r32",
+   "date": "2026-08-17",
+   "time": "19:00",
+   "home": "الأنوار",
+   "away": "الأهلي",
+   "venue": "ملعب نادي الأنوار (حوطة بني تميم)",
+   "venueEn": "Al Anwar Club Stadium, Hotat Bani Tamim",
+   "status": "played",
+   "score": [
+    1,
+    2
+   ],
+   "changes": []
+  },
+  {
    "id": "m33482",
    "comp": "league",
    "round": 1,

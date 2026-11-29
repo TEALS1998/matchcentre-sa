@@ -37,6 +37,23 @@
    "changes": []
   },
   {
+   "id": "cup32-08-19-324",
+   "comp": "cup",
+   "round": "r32",
+   "date": "2026-08-19",
+   "time": "19:30",
+   "home": "جدة",
+   "away": "الخلود",
+   "venue": "ملعب نادي جدة (جدة)",
+   "venueEn": "Jeddah Club Stadium, Jeddah",
+   "status": "played",
+   "score": [
+    0,
+    5
+   ],
+   "changes": []
+  },
+  {
    "id": "m33019",
    "comp": "league",
    "round": 2,
@@ -350,7 +367,7 @@
   {
    "id": "c37575",
    "comp": "cup",
-   "round": null,
+   "round": "r16",
    "date": "2027-01-11",
    "time": "20:00",
    "home": "النصر",

@@ -37,6 +37,23 @@
    "changes": []
   },
   {
+   "id": "cup32-08-17-313",
+   "comp": "cup",
+   "round": "r32",
+   "date": "2026-08-17",
+   "time": "19:00",
+   "home": "الأنوار",
+   "away": "الأهلي",
+   "venue": "ملعب نادي الأنوار (حوطة بني تميم)",
+   "venueEn": "Al Anwar Club Stadium, Hotat Bani Tamim",
+   "status": "played",
+   "score": [
+    1,
+    2
+   ],
+   "changes": []
+  },
+  {
    "id": "m33021",
    "comp": "league",
    "round": 2,
@@ -356,6 +373,41 @@
    "status": "upcoming",
    "score": null,
    "changes": []
+  },
+  {
+   "id": "c37574",
+   "comp": "cup",
+   "round": "r16",
+   "date": "2027-01-11",
+   "time": "17:05",
+   "home": "العلا",
+   "away": "الأهلي",
+   "venue": "استاد الأمير محمد بن عبدالعزيز (المدينة المنورة)",
+   "venueEn": "Prince Mohammed bin Abdulaziz Stadium, Madinah",
+   "status": "upcoming",
+   "score": null,
+   "changes": [
+    {
+     "field": "date",
+     "from": "19 أو 20 أكتوبر",
+     "to": "الاثنين 11 يناير"
+    },
+    {
+     "field": "time",
+     "from": "لم يُحدد",
+     "to": "17:05"
+    },
+    {
+     "field": "home",
+     "from": "الأهلي على أرضه",
+     "to": "العلا على أرضه"
+    },
+    {
+     "field": "venue",
+     "from": "لم يُحدد",
+     "to": "المدينة المنورة"
+    }
+   ]
   },
   {
    "id": "m33166",

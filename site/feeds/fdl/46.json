@@ -20,6 +20,23 @@
  },
  "matches": [
   {
+   "id": "cup32-08-18-175",
+   "comp": "cup",
+   "round": "r32",
+   "date": "2026-08-18",
+   "time": "19:15",
+   "home": "الجبلين",
+   "away": "الاتفاق",
+   "venue": "استاد الأمير عبدالعزيز بن مساعد بن جلوي (حائل)",
+   "venueEn": "Prince Abdulaziz bin Musaed Stadium, Hail",
+   "status": "played",
+   "score": [
+    1,
+    0
+   ],
+   "changes": []
+  },
+  {
    "id": "l1",
    "comp": "league",
    "round": 1,
@@ -315,6 +332,26 @@
      "field": "time",
      "from": "15:30",
      "to": "15:35"
+    }
+   ]
+  },
+  {
+   "id": "cup16-jab",
+   "comp": "cup",
+   "round": "r16",
+   "date": "2027-01-12",
+   "time": "16:50",
+   "home": "الجبلين",
+   "away": "الاتحاد",
+   "venue": "استاد الأمير عبدالعزيز بن مساعد بن جلوي (حائل)",
+   "venueEn": "Prince Abdulaziz bin Musaed Stadium, Hail",
+   "status": "upcoming",
+   "score": null,
+   "changes": [
+    {
+     "field": "date",
+     "from": "دور الـ16، من الاثنين 30 نوفمبر إلى الثلاثاء 1 ديسمبر",
+     "to": "الثلاثاء 12 يناير 16:50"
     }
    ]
   }

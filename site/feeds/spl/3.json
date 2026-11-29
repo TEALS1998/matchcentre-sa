@@ -37,6 +37,23 @@
    "changes": []
   },
   {
+   "id": "cup32-08-17-314",
+   "comp": "cup",
+   "round": "r32",
+   "date": "2026-08-17",
+   "time": "19:15",
+   "home": "الزلفي",
+   "away": "الرياض",
+   "venue": "ملعب نادي الزلفي (الزلفي)",
+   "venueEn": "Al Zulfi Club Stadium",
+   "status": "played",
+   "score": [
+    0,
+    2
+   ],
+   "changes": []
+  },
+  {
    "id": "m33014",
    "comp": "league",
    "round": 2,
@@ -350,7 +367,7 @@
   {
    "id": "c37571",
    "comp": "cup",
-   "round": null,
+   "round": "r16",
    "date": "2027-01-12",
    "time": "16:30",
    "home": "الرياض",

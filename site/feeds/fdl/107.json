@@ -20,6 +20,23 @@
  },
  "matches": [
   {
+   "id": "cup32-08-16-168",
+   "comp": "cup",
+   "round": "r32",
+   "date": "2026-08-16",
+   "time": "21:00",
+   "home": "الوحدة",
+   "away": "الشباب",
+   "venue": "استاد مدينة الملك عبدالعزيز الرياضية (مكة المكرمة)",
+   "venueEn": "King Abdulaziz Sports City, Makkah",
+   "status": "played",
+   "score": [
+    3,
+    2
+   ],
+   "changes": []
+  },
+  {
    "id": "m33483",
    "comp": "league",
    "round": 1,
@@ -312,6 +329,26 @@
    "status": "upcoming",
    "score": null,
    "changes": []
+  },
+  {
+   "id": "cup16-taw",
+   "comp": "cup",
+   "round": "r16",
+   "date": "2027-01-11",
+   "time": "20:00",
+   "home": "التعاون",
+   "away": "الوحدة",
+   "venue": "ملعب نادي التعاون (بريدة)",
+   "venueEn": "Al Taawoun Club Stadium, Buraydah",
+   "status": "upcoming",
+   "score": null,
+   "changes": [
+    {
+     "field": "date",
+     "from": "دور الـ16، من الاثنين 30 نوفمبر إلى الثلاثاء 1 ديسمبر",
+     "to": "الاثنين 11 يناير 20:00"
+    }
+   ]
   }
  ]
 }

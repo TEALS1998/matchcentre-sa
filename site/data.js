@@ -4259,8 +4259,11 @@ window.LEAGUE_DATA = {
      "home": "ضمك",
      "away": "الجيل",
      "venue": "ملعب نادي ضمك (خميس مشيط)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      2,
+      2
+     ],
      "roundExact": true,
      "changes": [
       {

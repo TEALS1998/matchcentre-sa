@@ -216,8 +216,11 @@
    "away": "هجر",
    "venue": "استاد مدينة الملك فهد الرياضية (الطائف)",
    "venueEn": "King Fahd Sports City Stadium, Taif",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    3,
+    2
+   ],
    "changes": []
   },
   {

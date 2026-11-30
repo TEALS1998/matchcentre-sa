@@ -4342,8 +4342,11 @@ window.LEAGUE_DATA = {
      "home": "الأخدود",
      "away": "هجر",
      "venue": "استاد مدينة الملك فهد الرياضية (الطائف)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      3,
+      2
+     ],
      "weather": {
       "t": 23,
       "c": "rain",

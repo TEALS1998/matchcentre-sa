@@ -4365,8 +4365,11 @@ window.LEAGUE_DATA = {
      "home": "الوحدة",
      "away": "النجمة",
      "venue": "استاد مدينة الملك عبدالعزيز الرياضية (مكة المكرمة)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      1,
+      1
+     ],
      "weather": {
       "t": 30,
       "c": "partly",

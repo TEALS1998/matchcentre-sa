@@ -250,8 +250,11 @@
    "away": "الزلفي",
    "venue": "ملعب نادي الأنوار (حوطة بني تميم)",
    "venueEn": "Al Anwar Club Stadium, Hotat Bani Tamim",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    0,
+    1
+   ],
    "changes": []
   },
   {

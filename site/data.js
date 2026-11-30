@@ -4319,8 +4319,11 @@ window.LEAGUE_DATA = {
      "home": "الأنوار",
      "away": "الزلفي",
      "venue": "ملعب نادي الأنوار (حوطة بني تميم)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      0,
+      1
+     ],
      "weather": {
       "t": 27,
       "c": "partly",

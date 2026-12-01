@@ -250,8 +250,11 @@
    "away": "جدة",
    "venue": "استاد جامعة الجوف (الجوف)",
    "venueEn": "Al Jouf University Stadium, Sakaka",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    0,
+    0
+   ],
    "changes": []
   },
   {

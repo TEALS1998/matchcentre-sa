@@ -4434,8 +4434,11 @@ window.LEAGUE_DATA = {
      "home": "الجندل",
      "away": "جدة",
      "venue": "استاد جامعة الجوف (الجوف)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      0,
+      0
+     ],
      "weather": {
       "t": 22,
       "c": "partly",

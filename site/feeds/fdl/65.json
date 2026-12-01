@@ -261,8 +261,11 @@
    "away": "العلا",
    "venue": "ملعب نادي البكيرية (البكيرية)",
    "venueEn": "Al Bukiryah Club Stadium",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    0,
+    1
+   ],
    "changes": []
   },
   {

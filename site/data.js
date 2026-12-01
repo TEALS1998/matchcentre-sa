@@ -4393,9 +4393,13 @@ window.LEAGUE_DATA = {
      "home": "البكيرية",
      "away": "العلا",
      "venue": "ملعب نادي البكيرية (البكيرية)",
-     "status": "upcoming",
+     "status": "played",
      "saffId": "33595",
-     "roundExact": true
+     "roundExact": true,
+     "score": [
+      0,
+      1
+     ]
     },
     {
      "id": "m33596",
@@ -4407,8 +4411,11 @@ window.LEAGUE_DATA = {
      "home": "الطائي",
      "away": "الجبلين",
      "venue": "استاد الأمير عبدالعزيز بن مساعد بن جلوي (حائل)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      1,
+      2
+     ],
      "weather": {
       "t": 24,
       "c": "cloud",

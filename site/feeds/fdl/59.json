@@ -9,14 +9,14 @@
  "city": "بريدة",
  "table": {
   "team": "الرائد",
-  "pos": 10,
-  "pts": 14,
-  "p": 12,
+  "pos": 9,
+  "pts": 15,
+  "p": 13,
   "w": 4,
-  "d": 2,
+  "d": 3,
   "l": 6,
-  "gf": 12,
-  "ga": 15
+  "gf": 14,
+  "ga": 17
  },
  "matches": [
   {
@@ -250,8 +250,11 @@
    "away": "الرائد",
    "venue": "ملعب مدينة الأمير عبدالله بن جلوي الرياضية (الأحساء)",
    "venueEn": "Prince Abdullah bin Jalawi Sports City Stadium, Al Ahsa",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    2,
+    2
+   ],
    "changes": []
   },
   {

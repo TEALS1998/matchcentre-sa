@@ -9,14 +9,14 @@
  "city": "الأحساء",
  "table": {
   "team": "العدالة",
-  "pos": 9,
-  "pts": 14,
-  "p": 12,
+  "pos": 8,
+  "pts": 15,
+  "p": 13,
   "w": 3,
-  "d": 5,
+  "d": 6,
   "l": 4,
-  "gf": 18,
-  "ga": 20
+  "gf": 20,
+  "ga": 22
  },
  "matches": [
   {
@@ -282,8 +282,11 @@
    "away": "الرائد",
    "venue": "ملعب مدينة الأمير عبدالله بن جلوي الرياضية (الأحساء)",
    "venueEn": "Prince Abdullah bin Jalawi Sports City Stadium, Al Ahsa",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    2,
+    2
+   ],
    "changes": []
   },
   {

@@ -89,6 +89,9 @@ ${P.flip ? `.dc:hover .dc-in,.dc:focus .dc-in,.dc.dc-on .dc-in{transform:rotate(
 .dc-f .dc-bl{font-size:11.5px;opacity:.9}
 .dc-f .dc-no{position:absolute;top:14px;left:14px;font-size:10.5px;opacity:.8}
 .dc-b{background:#fff;color:#1d232b;transform:rotateY(180deg);gap:6px;font-size:12.5px;line-height:1.45;border-top:6px solid var(--red)}
+/* the back of a card grows downward when the decision text is longer than the card, so nothing is cut */
+.dc-b{bottom:auto;min-height:100%;overflow:visible;height:auto}
+.dc:hover,.dc:focus,.dc.dc-on{z-index:6}
 .dc.dc-yellow .dc-b{border-top-color:var(--yel)}
 .dc.dc-white .dc-b{border-top-color:#9aa3ad}
 .dc-b .dc-why{font-weight:600}
@@ -104,7 +107,7 @@ ${P.flip ? `.dc:hover .dc-in,.dc:focus .dc-in,.dc.dc-on .dc-in{transform:rotate(
 .ds-opp small{display:block;font-size:11.5px;opacity:.65}
 @media(max-width:600px){#discipline{padding:14px}.ds-grid{grid-template-columns:repeat(2,1fr);gap:18px 14px}.ds-stats{gap:12px}
 .dc-f,.dc-b{padding:10px}.dc-f .dc-big{font-size:32px}.dc-f .dc-nm{font-size:13.5px}.dc-f img{width:30px;height:30px}.dc-f .dc-no{top:10px;left:10px;font-size:9.5px}
-.dc-b{font-size:10.5px;overflow:auto}.dc-b .dc-mt,.dc-b .dc-out{font-size:10px}}
+.dc-b{font-size:10.5px}.dc-b .dc-mt,.dc-b .dc-out{font-size:10px}}
 .dc.dc-pend .dc-f{background:repeating-linear-gradient(135deg,var(--red) 0 14px,#c2342c 14px 28px)}
 .dc.dc-pend .dc-b{border-top-color:var(--red)}
 .dc-f .dc-st{display:inline-block;align-self:flex-start;background:#fff;color:#b3261e;font-size:10.5px;font-weight:800;border-radius:20px;padding:2px 8px;margin-top:8px}

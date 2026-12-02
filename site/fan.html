@@ -191,6 +191,7 @@ footer b{color:var(--ink)}
 <div class="stripe"></div>
 <main class="wrap" id="main"></main>
 <footer id="foot"></footer>
+<script src="comps.js?v=1"></script>
 <script>
 /* [main colour, second colour] from each club's crest, the same list the board uses */
 const CLUB_COLOURS={
@@ -229,12 +230,12 @@ const AR=s=>`<span class="ar" dir="rtl">${s}</span>`;
 const JER=c=>`<svg viewBox="0 0 54 56"><path d="M17 3h20l15 9-6 11-6-3v33H14V20l-6 3-6-11z" fill="${c}"/><path d="M21 3c1.5 4 4 6 6 6s4.5-2 6-6" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="2"/></svg>`;
 function draw(T){
   const D=window.LEAGUE_DATA;if(!D)return;const S=D.seasons[D.current];
-  const en=t=>(D.teams[t]||t).replace(/ FC$| SC$/,""),logo=t=>D.logos&&D.logos[t]?D.logos[t]:"favicon.png";
+  const en=t=>(D.teams[t]||t).replace(/ FC$| SC$/,""),logo=t=>D.logos&&D.logos[t]?D.logos[t]:D.clubs[t]?"favicon.png":BADGE(t,D.teams[t]);
   const LNe=LG==="spl"?"Saudi Pro League":"First Division League",LNa=LG==="spl"?"دوري روشن السعودي":"دوري الأولى";
   const dd=d=>{const [y,m,x]=d.split("-").map(Number),w=new Date(Date.UTC(y,m-1,x)).getUTCDay();return {d:x,me:ME[m-1],ma:MA[m-1],we:DE[w],wa:DA[w]};};
   const ven=v=>({e:(D.venues[v]||[])[0]||v,a:v});
   const RND={r32:["Round of 32","دور الـ32"],r16:["Round of 16","دور الـ16"],qf:["Quarter-final","ربع النهائي"],sf:["Semi-final","نصف النهائي"],f:["Final","النهائي"]};
-  const comp=m=>m.comp==="cup"?["King's Cup"+(RND[m.round]?" · "+RND[m.round][0]:""),"كأس الملك"+(RND[m.round]?" · "+RND[m.round][1]:"")]:[LNe+(m.round?" · Round "+m.round:""),LNa+(m.round?" · الجولة "+m.round:"")];
+  const comp=m=>m.comp!=="league"&&m.comp!=="cup"?CMP(m).full:m.comp==="cup"?["King's Cup"+(RND[m.round]?" · "+RND[m.round][0]:""),"كأس الملك"+(RND[m.round]?" · "+RND[m.round][1]:"")]:[LNe+(m.round?" · Round "+m.round:""),LNa+(m.round?" · الجولة "+m.round:"")];
   const sec=(n,te,ta,se,sa)=>`<div class="sec rv"><span class="jer">${JER("var(--d)")}<b>${n}</b></span><div class="t"><b>${te}</b>${AR(ta)}</div><span class="rule"></span><small>${se}${AR(sa)}</small></div>`;
 
   if(!T||!D.clubs[T]){
@@ -271,7 +272,7 @@ function draw(T){
   h+=sec("01","Next match","المباراة القادمة","Kick off, ground and countdown","الموعد والملعب والعد التنازلي");
   if(nx){const x=dd(nx.date),v=ven(nx.venue),vv=D.venues[nx.venue],map=vv&&vv[1]?`https://www.google.com/maps/search/?api=1&query=${vv[1]},${vv[2]}`:null,c=comp(nx),home=nx.home===T;
     const tm=(t,lab,labA)=>`<div class="tm ${t===T?"us":""}"><small>${lab} · ${AR(labA)}</small><img src="${E(logo(t))}" alt=""><b>${E(en(t))}</b><span class="ar nm2" dir="rtl">${E(t)}</span></div>`;
-    h+=`<div class="nm rv"><div class="pitch"><div class="ph"><div><b>${home?"Home game":"Away game"}</b><small>${E(c[0])}</small></div><div style="text-align:right"><span class="ar" dir="rtl">${home?"على أرضنا":"خارج أرضنا"}</span><small class="ar" dir="rtl">${E(c[1])}</small></div></div>
+    h+=`<div class="nm rv"><div class="pitch"><div class="ph"><div><b>${nx.neutral?"Neutral ground":home?"Home game":"Away game"}</b><small>${E(c[0])}</small></div><div style="text-align:right"><span class="ar" dir="rtl">${nx.neutral?"ملعب محايد":home?"على أرضنا":"خارج أرضنا"}</span><small class="ar" dir="rtl">${E(c[1])}</small></div></div>
       <div class="field"><div class="vs">${tm(nx.home,"HOME","المستضيف")}<div class="ko"><small>KICK OFF</small><b>${E(nx.time||"--:--")}</b><small class="ar" dir="rtl" style="letter-spacing:0">ضربة البداية</small></div>${tm(nx.away,"AWAY","الضيف")}</div>
       <div class="cd" id="cd"></div></div></div>
      <div class="facts">
@@ -286,18 +287,18 @@ function draw(T){
   /* 02 season run */
   if(pl.length){h+=sec("02","Season run","مشوار الموسم","Every match played, oldest first","كل المباريات الملعوبة من الأقدم");
     h+=`<div class="card run rv"><div class="runs">${pl.map(m=>{const r=res(m),op=m.home===T?m.away:m.home,s=m.home===T?m.score:[m.score[1],m.score[0]];
-      return `<div class="rj" title="${E(comp(m)[0])} · ${E(comp(m)[1])}"><span class="shirt ${r}">${r}</span><em>${s[0]}-${s[1]}</em><small>${m.comp==="cup"?"🏆 ":""}${m.home===T?"v":"@"} ${E(en(op))}${AR(E(op))}</small></div>`;}).join("")}</div>
+      return `<div class="rj" title="${E(comp(m)[0])} · ${E(comp(m)[1])}"><span class="shirt ${r}">${r}</span><em>${s[0]}-${s[1]}</em><small>${m.comp!=="league"?"🏆 ":""}${m.home===T?"v":"@"} ${E(en(op))}${AR(E(op))}</small></div>`;}).join("")}</div>
       <div class="legend"><span><i class="W"></i>W Won · فوز</span><span><i class="D"></i>D Drew · تعادل</span><span><i class="L"></i>L Lost · خسارة</span><span>v Home · على أرضنا</span><span>@ Away · خارج أرضنا</span><span>🏆 King's Cup · كأس الملك</span></div></div>`;}
 
   /* 03 fixtures and results */
   h+=sec("03","Fixtures and results","المباريات والنتائج","Published by the Saudi Arabian Football Federation","كما ينشرها الاتحاد السعودي لكرة القدم");
   const fx=m=>{const op=m.home===T?m.away:m.home,x=m.date?dd(m.date):null,c=comp(m),tt=m.time&&x&&m.status!=="postponed";
     return `<div class="it"><div class="db">${x?`<b>${x.d}</b><small>${x.me}</small><small class="ar" dir="rtl">${x.ma}</small>`:`<b>–</b><small>TBC</small><small class="ar" dir="rtl">لاحقًا</small>`}</div>
-      <div class="op"><img src="${E(logo(op))}" alt=""><div><b>${m.home===T?"v":"@"} ${E(en(op))}</b><span class="ar" dir="rtl">${m.home===T?"ضد":"عند"} ${E(op)}</span><small>${E(c[0])}${tt?" · "+x.we+" "+m.time:""}</small><small class="ar" dir="rtl">${E(c[1])}${tt?" · "+x.wa+" "+m.time:""}</small></div></div>
-      <span class="ha ${m.status==="postponed"?"p":m.home===T?"h":""}">${m.status==="postponed"?"Postponed"+AR("مؤجلة"):m.home===T?"Home"+AR("على أرضنا"):"Away"+AR("خارج أرضنا")}</span></div>`;};
+      <div class="op"><img src="${E(logo(op))}" alt=""><div><b>${m.home===T&&!m.neutral?"v":"@"} ${E(en(op))}</b><span class="ar" dir="rtl">${m.home===T&&!m.neutral?"ضد":"عند"} ${E(op)}</span><small>${E(c[0])}${tt?" · "+x.we+" "+m.time:""}</small><small class="ar" dir="rtl">${E(c[1])}${tt?" · "+x.wa+" "+m.time:""}</small></div></div>
+      <span class="ha ${m.status==="postponed"?"p":m.home===T?"h":""}">${m.status==="postponed"?"Postponed"+AR("مؤجلة"):m.neutral?"Neutral"+AR("ملعب محايد"):m.home===T?"Home"+AR("على أرضنا"):"Away"+AR("خارج أرضنا")}</span></div>`;};
   const rs=m=>{const op=m.home===T?m.away:m.home,x=dd(m.date),r=res(m),s=m.home===T?m.score:[m.score[1],m.score[0]],c=comp(m);
     return `<div class="it"><div class="db"><b>${x.d}</b><small>${x.me}</small><small class="ar" dir="rtl">${x.ma}</small></div>
-      <div class="op"><img src="${E(logo(op))}" alt=""><div><b>${m.home===T?"v":"@"} ${E(en(op))}</b><span class="ar" dir="rtl">${m.home===T?"ضد":"عند"} ${E(op)}</span><small>${E(c[0])}</small><small class="ar" dir="rtl">${E(c[1])}</small></div></div>
+      <div class="op"><img src="${E(logo(op))}" alt=""><div><b>${m.home===T&&!m.neutral?"v":"@"} ${E(en(op))}</b><span class="ar" dir="rtl">${m.home===T&&!m.neutral?"ضد":"عند"} ${E(op)}</span><small>${E(c[0])}</small><small class="ar" dir="rtl">${E(c[1])}</small></div></div>
       <div class="sc"><span class="n ${r}">${s[0]} - ${s[1]}</span><small>${RW[r][0]} · ${AR(RW[r][1])}${m.pens?`<br>Pens ${m.home===T?m.pens.join("-"):m.pens[1]+"-"+m.pens[0]} · ${AR("ترجيح")}`:m.aet?"<br>a.e.t. · "+AR("بعد التمديد"):""}</small></div></div>`;};
   const fxs=[...pp,...up.slice(nx?1:0)],rss=pl.slice().reverse();
   h+=`<div class="card half rv"><div class="ch"><b>Coming up · ${fxs.length}</b><span class="ar" dir="rtl">المباريات القادمة</span></div><div class="lst">${fxs.map(fx).join("")||`<p>No more fixtures published yet · ${AR("لم تُنشر مواعيد أخرى بعد")}</p>`}</div>${fxs.length>6?`<button class="more" type="button">Show all · عرض الكل</button>`:""}</div>

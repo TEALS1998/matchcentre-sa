@@ -59,8 +59,10 @@ function ics(D, L, club, ms) {
     `X-WR-CALNAME:${icsText(club + " · " + L.ar)}`, "X-WR-TIMEZONE:Asia/Riyadh", "REFRESH-INTERVAL;VALUE=DURATION:PT1H", "X-PUBLISHED-TTL:PT1H"];
   for (const m of ms) {
     if (!m.date) continue;
-    const vs = m.home === club ? m.away : m.home, where = m.home === club ? "على أرضنا" : "خارج أرضنا";
-    const comp = m.comp === "cup" ? "كأس خادم الحرمين الشريفين" : `${L.ar}${m.round ? " · الجولة " + m.round : ""}`;
+    const vs = m.home === club ? m.away : m.home, where = m.neutral ? "ملعب محايد" : m.home === club ? "على أرضنا" : "خارج أرضنا";
+    const RN = { r64: "دور الـ64", r32: "دور الـ32", r16: "دور الـ16", qf: "ربع النهائي", sf: "نصف النهائي", f: "النهائي" };
+    const CN = { cup: "كأس خادم الحرمين الشريفين", acle: "دوري أبطال آسيا للنخبة", acl2: "دوري أبطال آسيا 2", super: "كأس السوبر السعودي" };
+    const comp = CN[m.comp] ? CN[m.comp] + (m.round ? " · " + (RN[m.round] || (m.comp === "cup" ? "" : "الجولة " + m.round)) : "").replace(/ · $/, "") : `${L.ar}${m.round ? " · الجولة " + m.round : ""}`;
     let title = `${m.home} × ${m.away}`;
     if (m.status === "played" && m.score) title = `${m.home} ${m.score[0]}–${m.score[1]} ${m.away}`;
     if (m.status === "postponed") title = "مؤجلة: " + title;

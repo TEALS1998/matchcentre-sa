@@ -12,7 +12,7 @@ const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..")
 // LEAGUE=spl reads the Saudi Pro League (دوري روشن, SAFF championship 415) into site/data-spl.js;
 // anything else reads the First Division League (championship 416) into site/data.js.
 const LG = process.env.LEAGUE === "spl"
-  ? { id: 415, file: "data-spl.js", section: "دوري روشن السعودي #415", sections: ["روشن", "كأس خادم الحرمين"] }
+  ? { id: 415, file: "data-spl.js", section: "دوري روشن السعودي #415", sections: ["روشن", "كأس خادم الحرمين", "آسيا", "السوبر"] }
   : { id: 416, file: "data.js", section: "دوري الدرجة الأولى #416", sections: ["الدرجة الأولى", "كأس خادم الحرمين"] };
 const DATA = path.join(ROOT, "site", LG.file);
 const LEAGUE_URL = `https://www.saff.com.sa/championship.php?id=${LG.id}`;
@@ -118,7 +118,8 @@ export function parseFixtures(html, teamOf, defaultSection = "") {
   return out;
 }
 export const firstTeam = (sec) => sec.endsWith(" #" + LG.id) || (FIRST_TEAM_SECTIONS.some((s) => sec.includes(s)) && !OTHER_SECTIONS.some((s) => sec.includes(s)));
-const isCup = (sec) => sec.includes("كأس");
+// competition of a SAFF section: AFC Champions League Two, AFC Champions League Elite, Saudi Super Cup, King's Cup, else the league
+export const compOf = (sec) => /آسيا\s*(2|الثاني)/.test(sec) ? "acl2" : sec.includes("آسيا") ? "acle" : sec.includes("السوبر") ? "super" : sec.includes("كأس") ? "cup" : "league";
 
 // Match SAFF's venue text to a venue key in data.js (keys look like "ملعب نادي هجر (الأحساء)").
 const CORE_DROP = /^(استاد|ملعب|مدينة|نادي|الرياضية|الرياضي|جامعة|إدارة|ادارة)$/;
@@ -146,7 +147,7 @@ const LABEL = (() => {
 
 // Merge one SAFF fixture into the season. Returns a text line when something changed.
 export function applyFixture(S, D, f, venueOf, round, changes) {
-  const comp = isCup(f.section) ? "cup" : "league";
+  const comp = compOf(f.section);
   const today = riyadhToday();
   /* a score counts as final only once the match is surely over: kick off + 2h20 (Riyadh time).
      Before that SAFF may be showing a score from during the match. */
@@ -162,9 +163,10 @@ export function applyFixture(S, D, f, venueOf, round, changes) {
   }
   const venue = venueOf(f.venueText) || (x && x.venue) || D.clubs?.[f.home]?.home || null;
   if (!x) {
-    const id = (comp === "cup" ? "c" : "m") + f.saffId;
+    const id = ({ cup: "c", acle: "a", acl2: "b", super: "s" }[comp] || "m") + f.saffId;
     x = { id, saffId: f.saffId, comp, round: comp === "league" ? round || null : null, date: f.date, time: f.time, home: f.home, away: f.away,
       venue, status: f.score && over(f) ? "played" : "upcoming", score: f.score && over(f) ? f.score : null };
+    if (comp === "super") x.neutral = true; // the Super Cup is played at one neutral ground
     S.matches.push(x);
     changes.push(`new ${f.home} v ${f.away} ${f.date}`);
     return x;

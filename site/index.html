@@ -3067,13 +3067,13 @@ const RSG=(()=>{const L=42.2,R0=49.3;
     extra:a=>{a.rect(-a.XS,a.XS,a.ZS-10,a.ZS,[72,75,82]);a.rect(-a.XS,a.XS,-a.ZS-60,-a.ZS-6,[86,150,70]);towers(60,a,-1,6,3);
       blocks(a,[[-a.XS+4,-a.XS+44,a.ZS-34,a.ZS-14,8,[226,222,214]],[a.XS-50,a.XS-6,a.ZS-30,a.ZS-14,6,[214,210,200]]]);}},
   /* Al-Awwal Park, Riyadh (Al Nassr): two tiers of yellow seats on all four sides, blue lettering across the main stand and a blue block in one corner,
-     a gold steel roof over every seat, a dark bronze facade with coloured fins, car parks and desert round it */
-  awwal:{m:6,rc:10,site:[196,176,140],apron:[62,138,60],grass:GRASS,aisle:11,aisleCol:[210,170,40],front:[30,70,150],
+     a dark grey steel roof over every seat with rounded corners, a dark bronze facade with tall yellow, orange, magenta and teal banners, cream buildings and car parks round it */
+  awwal:{m:6,rc:20,site:[188,166,128],apron:[62,138,60],grass:GRASS,aisle:11,aisleCol:[210,170,40],front:[30,70,150],
     tiers:[{d0:.6,y0:1.4,rows:16,rd:.82,rh:.48,col:q=>q.side==="end"&&q.x<0?[34,80,170]:ALT([244,196,30],[236,186,24])(q,0),backH:.4},
       {d0:14.4,y0:12.4,yf:9.1,rows:18,rd:.85,rh:.6,col:ALT([244,198,32],[236,188,26]),suite:[9.1,[36,44,62]],backH:1.6,lip:[34,80,170]}],
-    letters:[{side:"main",tier:1,text:"ALNASSR",row0:3,sx:1,sy:2,col:[30,76,170]}],
-    facade:q=>[[92,70,48],[92,70,48],[214,170,40],[92,70,48],[150,60,130],[92,70,48],[220,120,40]][Math.floor(q.s/9)%7],cap:[120,92,60],
-    roofs:[{dIn:6,dOut:32,yIn:27,yOut:25,col:[206,166,64],under:[176,140,60],edge:[226,188,80],rib:2,ribCol:[150,118,50],ribH:2.2,lights:2}],
+    letters:[{side:"main",tier:1,text:"AL NASSR FC",row0:3,sx:1,sy:2,col:[30,76,170]}],
+    facade:q=>q.s%22<5?[[226,180,40],[224,108,40],[182,40,132],[34,166,168]][Math.floor(q.s/22)%4]:[58,48,42],cap:[64,56,50],
+    roofs:[{dIn:6,dOut:32,yIn:27,yOut:25,col:[78,78,84],under:[56,56,62],edge:[112,112,120],rib:2,ribCol:[64,64,70],ribH:2.2,lights:2}],
     screens:[[-80,0,16,7,18],[80,0,16,7,18]],
     extra:a=>{for(let x=-a.XS+10;x<a.XS-20;x+=46)a.rect(x,x+40,a.ZS-26,a.ZS-6,[110,112,118]);a.rect(-a.XS,a.XS,-a.ZS-90,-a.ZS-6,[206,188,150]);
       blocks(a,[[-40,40,-a.ZS-30,-a.ZS-12,9,[226,220,208]],[a.XS-40,a.XS-4,-a.ZS+4,-a.ZS+26,6,[216,210,196]]]);towers(90,{...a,ZS:a.ZS+180},-1,5,4);}},
@@ -3213,7 +3213,7 @@ const FACTS={
  "المملكه ارينا":{cap:"26,090",track:false,roof:"full",model:{cap:26090,roof:"full",custom:"rs",rs:Object.assign({track:false},RSG.kingdom)},
    basis:"ref",note:["Built from photos of the arena: two tiers of navy seats flecked with grey right up to the touchline, suites between them, a blue LED band, a giant screen at one end. The real roof is closed over the pitch; here it is left open so you can see inside.","مبني من صور الملعب: طابقان من المقاعد الكحلية المنقطة بالرمادي ملاصقة للملعب، وبينهما الأجنحة، وشريط إضاءة أزرق، وشاشة عملاقة في أحد الطرفين. السقف الحقيقي مغلق، ورسمناه مفتوحًا فوق الملعب عشان يبان الداخل."],refs:[]},
  "الاول بارك":{cap:"26,004",track:false,roof:"full",model:{cap:26004,roof:"full",custom:"rs",rs:Object.assign({track:false},RSG.awwal)},
-   basis:"ref",note:["Built from photos of the ground: two tiers of yellow seats on all four sides with ALNASSR in blue across the main stand, a gold steel roof over every seat, a bronze facade with coloured fins.","مبني من صور الملعب: طابقان من المقاعد الصفراء على الجهات الأربع وكلمة ALNASSR بالأزرق على المدرج الرئيسي، وسقف معدني ذهبي يغطي كل المقاعد، وواجهة برونزية بشرائح ملونة."],refs:[]},
+   basis:"ref",note:["Built from photos of the ground: two tiers of yellow seats on all four sides with ALNASSR in blue across the main stand, a dark grey steel roof with rounded corners over every seat, a dark bronze facade with tall yellow, orange, magenta and teal banners.","مبني من صور الملعب: طابقان من المقاعد الصفراء على الجهات الأربع وكلمة ALNASSR بالأزرق على المدرج الرئيسي، وسقف معدني ذهبي يغطي كل المقاعد، وواجهة برونزية بشرائح ملونة."],refs:[]},
  "اس اتش جي ارينا":{cap:"13,537",track:false,roof:"full",model:{cap:13537,roof:"full",custom:"rs",rs:Object.assign({track:false},RSG.shg)},
    basis:"ref",note:["Built from photos of the ground: four stands close to the pitch with black, white and grey seats in a pixel pattern, a white tensile roof all round, lamp bank masts at the corners and city towers beside it.","مبني من صور الملعب: أربعة مدرجات قريبة من الملعب بمقاعد سوداء وبيضاء ورمادية بنقشة بكسل، ومظلة بيضاء تغطي الجهات كلها، وأبراج إنارة في الزوايا، وأبراج المدينة جنبه."],refs:[]},
  "الامير فيصل بن فهد":{cap:"22,188",track:true,roof:"partial",model:{cap:22188,roof:"partial",custom:"rs",rs:Object.assign({track:true},RSG.pfbf)},
@@ -3256,13 +3256,13 @@ const SMAP=new Map();
 const oppOf0=m=>m.home===US?m.away:m.home;
 MATCHES.forEach(m=>{if(!isConfirmed(m.venue))return;const k=normAr(m.venue);
   if(!SMAP.has(k)){const ven=VEN[m.venue]||[];const cAr=cityOfV(m.venue);
-    SMAP.set(k,{key:k,ar:m.venue.replace(/\s*\([^)]*\)\s*$/,""),en:String(ven[0]||m.venue).replace(/,\s*[^,]+$/,""),cityAr:cAr,cityEn:CITY_EN[cAr]||"",fx:[],facts:factsFor(k)});}
+    SMAP.set(k,{key:k,ar:m.venue.replace(/\s*\([^)]*\)\s*$/,""),en:String(ven[0]||m.venue).replace(/,\s*[^,]+$/,""),cityAr:cAr,cityEn:CITY_EN[cAr]||((DATA.cities||{})[cAr]||{}).en||"",fx:[],facts:factsFor(k)});}
   SMAP.get(k).fx.push(m);});
 /* second round grounds not yet on the SAFF schedule */
 const EXPN=SEA.expectedNote||["Not yet published","لم تُنشر بعد"];
 (SEA.expected||[]).forEach(e=>{if(!isConfirmed(e.venue))return;if(MATCHES.some(m=>oppOf0(m)===e.opp&&(m.home===US)===e.home&&m.comp!=="cup"&&m.round>17))return;const k=normAr(e.venue);
   if(!SMAP.has(k)){const ven=VEN[e.venue]||[];const cAr=cityOfV(e.venue);
-    SMAP.set(k,{key:k,ar:e.venue.replace(/\s*\([^)]*\)\s*$/,""),en:String(ven[0]||e.venue).replace(/,\s*[^,]+$/,""),cityAr:cAr,cityEn:CITY_EN[cAr]||"",fx:[],facts:factsFor(k)});}
+    SMAP.set(k,{key:k,ar:e.venue.replace(/\s*\([^)]*\)\s*$/,""),en:String(ven[0]||e.venue).replace(/,\s*[^,]+$/,""),cityAr:cAr,cityEn:CITY_EN[cAr]||((DATA.cities||{})[cAr]||{}).en||"",fx:[],facts:factsFor(k)});}
   const s=SMAP.get(k);let rd=null;try{Object.values(EXPECTED).forEach(x=>{const o=x.home===US?x.away:x.home;if(o===e.opp&&(x.home===US)===e.home)rd=x.round;});}catch(_){}
   (s.ex=s.ex||[]).push({...e,round:rd});});
 SMAP.forEach(s=>{if(s.ex)s.ex.sort((a,b)=>(a.round||99)-(b.round||99));});

@@ -2071,6 +2071,7 @@ window.AUTHOR={en:"Tareem Alsaggaf",ar:"تريم إياد السقاف"};</scrip
 window.LG=new URLSearchParams(location.search).get("league")==="spl"?"spl":"fdl";window.LGN=window.LG==="spl"?{en:"Saudi Pro League",ar:"دوري روشن"}:{en:"First Division League",ar:"دوري الأولى"};window.LGF=window.LG==="spl"?"-spl":"";window.LGQ=window.LG==="spl"?"league=spl&":"";
 /* Live data: always load the newest data file (one fresh copy a minute, never a stale cache). */
 document.write('<script src="data'+LGF+'.js?v='+Math.floor(Date.now()/60000)+'"><\/script>');</script>
+<script src="comps.js?v=1"></script>
 <script src="predict.js?v=1"></script>
 <script>/* Auto update: every 30 seconds read data.js again; when a result, table or fixture changes, reload in place (same club, same scroll). */
 (()=>{const fp=o=>{const s=JSON.stringify(o);let h=0;for(let i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))|0;return s.length+":"+h;};
@@ -2328,7 +2329,7 @@ function bindTip(root){root.querySelectorAll("[data-tip]").forEach(el=>{
   el.addEventListener("mouseenter",e=>{TIP.innerHTML=el.dataset.tip;TIP.style.opacity=1;});
   el.addEventListener("mousemove",e=>{TIP.style.left=e.clientX+"px";TIP.style.top=e.clientY+"px";});
   el.addEventListener("mouseleave",()=>TIP.style.opacity=0);});}
-const tipFor=m=>{const r=resultOf(m),opp=m.home===US?m.away:m.home,c=m.comp==="cup"?["King's Cup","كأس الملك"]:[`Round ${m.round}`,`الجولة ${m.round}`];
+const tipFor=m=>{const r=resultOf(m),opp=m.home===US?m.away:m.home,c=m.comp!=="league"?CMP(m).full:[`Round ${m.round}`,`الجولة ${m.round}`];
   const s=m.status==="played"?`${(m.score||m.scoreText).join(" : ")}${m.pens?` (pens ${m.pens.join("-")})`:m.aet?" a.e.t.":""} ${RES[r][0]}`:m.status==="postponed"?"Postponed":`${dEn(m)}${m.time?" at "+m.time:""}`;
   const sa=m.status==="played"?RES[r][1]:m.status==="postponed"?"مؤجلة":dAr(m);
   return esc(`<b>${c[0]} · ${tEn(m.home)} v ${tEn(m.away)}</b><br>${s}`).replace(/&lt;(\/?b|br)&gt;/g,"<$1>")+`<span class='ar'>${c[1]} · ${m.home} × ${m.away} · ${sa}</span>`;};
@@ -2458,7 +2459,7 @@ const UNB=(()=>{let n=0,last=null;for(let i=played.length-1;i>=0;i--){if(resultO
 let NX=null;
 (()=>{NX=MATCHES.filter(m=>m.status==="upcoming"&&kickoff(m)>NOW).sort((a,b)=>kickoff(a)-kickoff(b))[0];
   const el=document.getElementById("nextIn");if(!NX){el.innerHTML="No fixture published yet";return;}
-  const m=NX,t=D(m.date),c=m.comp==="cup"?["King's Cup","كأس الملك"]:[`League round ${m.round}`,`الدوري · الجولة ${m.round}`],rest=restBefore[m.id];
+  const m=NX,t=D(m.date),c=CMP(m).full,rest=restBefore[m.id];
   const tm=(n,r,ra)=>`<div class="tm ${n===US?"":"opp"}"><div class="rl">${r} · ${ra}</div>${n===US?`<img src="${CREST}" alt="">`:LOGOS[n]?`<img class="tml" src="${LOGOS[n]}" alt="">`:`<div class="mono">${n.replace(/^ال/,"").charAt(0)}</div>`}<b>${tEn(n)}</b><span class="ar">${n}</span></div>`;
   el.innerHTML=`<div class="ch" style="margin:0"><div><h3>Next match</h3><small>${c[0]}</small></div><div class="r"><span class="ar">المباراة القادمة</span><small class="ar">${c[1]}</small></div></div>
    <div class="pitch"><svg viewBox="0 0 105 68" aria-hidden="true">${Array.from({length:10},(_,i)=>`<rect x="${i*10.5}" y="0" width="10.5" height="68" fill="${i%2?"#4f6582":"#56708f"}"/>`).join("")}
@@ -2485,7 +2486,7 @@ function tick(){if(!NX)return;const ms=Math.max(0,kickoff(NX)-new Date());
   const fmt=m=>{const t=D(m.date);return [`${t.getUTCDate()} ${MON_EN[t.getUTCMonth()]}`,`${t.getUTCDate()} ${MON_AR[t.getUTCMonth()]}`];};
   const tight=best.n?up.filter(m=>D(m.date)>=D(best.from.date)&&D(m.date)<=D(best.to.date)&&restBefore[m.id]!=null&&restBefore[m.id]<=4).length:0;
   const TRV=v=>{const g=VEN[v];return g&&g.length>=7?{en:g[3],ar:g[4],sEn:g[5],sAr:g[6],fly:/^Flight/.test(g[3])}:null;};
-  const trips=up.filter(m=>m.away===US&&TRV(m.venue));
+  const trips=up.filter(m=>(m.away===US||(m.neutral&&m.home===US))&&TRV(m.venue));
   const recov=trips.map(m=>{const k=live.findIndex(x=>x.id===m.id),nx=live[k+1];return nx?{m,nx,d:days(m.date,nx.date)-1}:null;}).filter(Boolean).sort((a,b)=>a.d-b.d)[0];
   const dd=m=>{const t=D(m.date);return [`${t.getUTCDate()} ${MON_EN[t.getUTCMonth()]}`,`${t.getUTCDate()} ${MON_AR[t.getUTCMonth()]}`];};
   const pps=MATCHES.filter(m=>m.status==="postponed");
@@ -2554,7 +2555,7 @@ function tick(){if(!NX)return;const ms=Math.max(0,kickoff(NX)-new Date());
   MATCHES.filter(m=>m.orig).forEach(m=>{const x0=X(m.orig);if(live.some(l=>Math.abs(X(l.date)-x0)<16))pills.push({x:x0,y:base-52,w:38});});
   MATCHES.filter(m=>m.orig).sort((p,q)=>Math.abs(X(p.date)-X(p.orig))-Math.abs(X(q.date)-X(q.orig))).forEach((m,i)=>{
     const x0=X(m.orig),x1=X(m.date),busy=liveX.some(x=>Math.abs(x-x0)<16),y0=busy?base-52:base,dd=days(m.orig,m.date);
-    const pn=(m.comp==="cup"?"Cup ":"")+tEn(m.home===US?m.away:m.home).replace(/^Al /,""),pw=Math.round((pn.length+9)*5.7+14);
+    const pn=(m.comp!=="league"?CMP(m).tag+" ":"")+tEn(m.home===US?m.away:m.home).replace(/^Al /,""),pw=Math.round((pn.length+9)*5.7+14);
     let lvl=0,px=(x0+x1)/2,py;const span=Math.abs(x1-x0);
     for(;;){py=base-46-Math.min(60,span*.08)-lvl*18;if(!pills.some(p=>Math.abs(p.x-px)<((p.w||70)+pw)/2+4&&Math.abs(p.y-py)<18))break;lvl++;}
     pills.push({x:px,y:py,w:pw});
@@ -2572,13 +2573,13 @@ function tick(){if(!NX)return;const ms=Math.max(0,kickoff(NX)-new Date());
   g+=`<g data-tip="${tipFor(pp).replace(/"/g,"&quot;")}" class="m"><circle cx="${xp}" cy="${base}" r="9" fill="url(#hatch2)" stroke="#c96f68" stroke-width="1.5"/><path d="M${xp+4} ${base-11} L${xp+12} ${base-36}" stroke="#c96f68" stroke-dasharray="2 2"/><text x="${xp+14}" y="${base-52}" font-size="10.5" font-weight="700" fill="#c96f68">R${pp.round} POSTPONED · NO DATE YET</text><text x="${xp+14}" y="${base-39}" font-size="10" font-weight="600" fill="#c96f68">الجولة ${pp.round} مؤجلة دون موعد</text></g>`;});
   // matches
   let lastLX=-1e9,lastLo=0;
-  live.forEach(m=>{const x=X(m.date),r=resultOf(m),pl_=m.status==="played",cup=m.comp==="cup",home=m.home===US;
+  live.forEach(m=>{const x=X(m.date),r=resultOf(m),pl_=m.status==="played",cup=m.comp!=="league",home=m.home===US;
     const lo=(x-lastLX<46&&lastLo===0)?28:0;lastLX=x;lastLo=lo;
     if(lo)g+=`<line x1="${x}" y1="${base+12}" x2="${x}" y2="${base+30+lo-14}" stroke="#c6cbd1" stroke-width="1"/>`;
     const fill=pl_?hexR(r):"#f7f8f9",stroke=pl_?"#f7f8f9":home?"#27333e":"#949ba3";
-    const shape=cup?`<rect x="${x-9}" y="${base-9}" width="18" height="18" rx="3" transform="rotate(45 ${x} ${base})" fill="${fill}" stroke="${stroke}" stroke-width="2"/>`:`<circle cx="${x}" cy="${base}" r="9.5" fill="${fill}" stroke="${stroke}" stroke-width="2"/>`;
-    const lab=cup?"CUP":"R"+m.round;
-    g+=`<g class="m" data-tip="${tipFor(m).replace(/"/g,"&quot;")}">${shape}<text x="${x}" y="${base+3.5}" text-anchor="middle" font-size="8.5" font-weight="700" fill="${pl_?"#fff":"#262c36"}">${home?"H":"A"}</text>
+    const shape=CMPSHAPE(m,x,base,9.5,`fill="${fill}" stroke="${stroke}" stroke-width="2"`);
+    const lab=cup?CMP(m).tag:"R"+m.round;
+    g+=`<g class="m" data-tip="${tipFor(m).replace(/"/g,"&quot;")}">${shape}<text x="${x}" y="${base+3.5}" text-anchor="middle" font-size="8.5" font-weight="700" fill="${pl_?"#fff":"#262c36"}">${m.neutral?"N":home?"H":"A"}</text>
       <text x="${x}" y="${base+42+lo}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#27333e">${lab}</text>
       <text x="${x}" y="${base+55+lo}" text-anchor="middle" font-size="9.5" fill="#69717b">${tEn(m.home===US?m.away:m.home).replace(/^Al /,"")}</text>
       ${pl_&&m.score?`<text x="${x}" y="${base-16}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#262c36">${gfga(m).join(":")}</text>`:""}
@@ -2588,7 +2589,7 @@ function tick(){if(!NX)return;const ms=Math.max(0,kickoff(NX)-new Date());
    if(wide){const sc=rw.parentElement;requestAnimationFrame(()=>{const f=(xt-pl)/(W-pl-pr);sc.scrollLeft=Math.max(0,f*sc.scrollWidth-sc.clientWidth*.45);});
      sc.insertAdjacentHTML("beforebegin",`<div class="rhint">⟷ Swipe or scroll sideways for the whole season <span class="ar">اسحب يمينًا ويسارًا لرؤية الموسم كاملًا</span></div>`);}}
   bindTip(document.getElementById("runway"));
-  document.getElementById("rkeys").innerHTML=`<span><i style="background:var(--win)"></i>Win ${ar("فوز")}</span><span><i style="background:var(--draw)"></i>Draw ${ar("تعادل")}</span><span><i style="background:#fff;border:2px solid var(--navy)"></i>Upcoming, home ${ar("قادمة على أرضه")}</span><span><i style="background:#fff;border:2px solid var(--taupe)"></i>Upcoming, away ${ar("قادمة خارج أرضه")}</span><span><i style="background:var(--slate);border-radius:2px;transform:rotate(45deg)"></i>King's Cup ${ar("كأس الملك")}</span><span><i style="background:var(--khaki);height:4px;border-radius:2px;vertical-align:3px;width:18px"></i>4 rest days or fewer ${ar("راحة 4 أيام أو أقل")}</span><span>${US_EN}'s goals shown first ${ar("أهداف "+US+" أولاً")}</span>`;})();
+  document.getElementById("rkeys").innerHTML=`<span><i style="background:var(--win)"></i>Win ${ar("فوز")}</span><span><i style="background:var(--draw)"></i>Draw ${ar("تعادل")}</span><span><i style="background:#fff;border:2px solid var(--navy)"></i>Upcoming, home ${ar("قادمة على أرضه")}</span><span><i style="background:#fff;border:2px solid var(--taupe)"></i>Upcoming, away ${ar("قادمة خارج أرضه")}</span>${Object.entries(COMPS).filter(([k])=>MATCHES.some(m=>m.comp===k)).map(([k,c])=>`<span><svg width="14" height="14" viewBox="0 0 20 20" style="vertical-align:-2px;margin-inline-end:5px">${CMPSHAPE({comp:k},10,10,6.5,'fill="var(--slate)"')}</svg>${c.en} ${ar(c.ar)}</span>`).join("")}${MATCHES.some(m=>m.neutral)?`<span><b>N</b> Neutral ground ${ar("ملعب محايد")}</span>`:""}<span><i style="background:var(--khaki);height:4px;border-radius:2px;vertical-align:3px;width:18px"></i>4 rest days or fewer ${ar("راحة 4 أيام أو أقل")}</span><span>${US_EN}'s goals shown first ${ar("أهداف "+US+" أولاً")}</span>`;})();
 
 /* opponent heat map: two axes. Rows = the 17 league opponents (by table position).
    Columns = strength measures, each compared with the whole league (per game, so postponed games do not distort it). */
@@ -2702,7 +2703,7 @@ function tick(){if(!NX)return;const ms=Math.max(0,kickoff(NX)-new Date());
 
 /* matches table */
 let F="all";
-const FS=[["all","All","الكل",m=>m.status!=="postponed"],["played","Results","النتائج",m=>m.status==="played"],["upcoming","Upcoming","القادمة",m=>m.status==="upcoming"],["changed","Changed","تغيّرت",m=>!!m.changes],["away","Away","خارج الأرض",m=>m.away===US],["cup","King's Cup","كأس الملك",m=>m.comp==="cup"]];
+const FS=[["all","All","الكل",m=>m.status!=="postponed"],["played","Results","النتائج",m=>m.status==="played"],["upcoming","Upcoming","القادمة",m=>m.status==="upcoming"],["changed","Changed","تغيّرت",m=>!!m.changes],["away","Away","خارج الأرض",m=>m.away===US],...Object.entries(COMPS).filter(([k])=>MATCHES.some(m=>m.comp===k)).map(([k,c])=>[k,c.short==="Cup"?c.en:c.short,c.shortAr==="الكأس"?c.ar:c.shortAr,m=>m.comp===k])];
 function tabs(){document.getElementById("tabs").innerHTML=FS.map(([k,e,a,f])=>`<button class="tab" aria-pressed="${F===k}" data-k="${k}">${e} <span class="ar">${a}</span><em>${MATCHES.filter(f).length}</em></button>`).join("");
   document.querySelectorAll("#tabs .tab").forEach(b=>b.onclick=()=>{F=b.dataset.k;tabs();table();});}
 const TBC=`<span class="tbc">${svgI("time")}Not set<span class="ar">لم يُحدد</span></span>`;
@@ -2722,7 +2723,7 @@ function table(){const f=FS.find(x=>x[0]===F)[3],items=MATCHES.filter(f).sort((x
     const team=(t,side)=>`<div class="mt ${side}${t===US?" us":""}">${LOGO(t)}<div><b>${tEn(t)}</b><span class="ar">${t}</span></div></div>`;
     const isNew=fresh.has(m.id)&&!firstVisit;
     h+=`<div class="mr${m.id===nxId?" nx":""}${m.changes?" chg":""}" data-mid="${m.id}">
-      <div class="mrd${isNew?" dot":""}"><b>${m.comp==="cup"?"Cup":"R"+m.round}</b><span class="ar">${m.comp==="cup"?"الكأس":"الجولة "+m.round}</span></div>
+      <div class="mrd${isNew?" dot":""}"><b>${m.comp==="league"?"R"+m.round:CMP(m).short}</b><span class="ar">${m.comp==="league"?"الجولة "+m.round:CMP(m).shortAr}</span></div>
       <div class="mdt${d("date")}${d("time")}"><b${pp?' class="was"':""}>${dEn(m)} · ${m.time||"TBC"}</b><span class="ar">${dAr(m)}${m.time?" · "+m.time:""}</span></div>
       ${team(m.home,"r")}${sc}${team(m.away,"l")}
       <div class="mw${d("venue")}" title="${esc(m.venue?vEn(m.venue)+" · "+m.venue:"")}"><b>${conf?`<a class="vlink" href="#stadiums-h" data-venue="${esc(m.venue)}">${where[0]}</a>`:where[0]}</b><span class="ar">${where[1]}</span>${rest!=null&&!pp?`<small class="${rest<=4?"tight":""}"><span class="rE">${EN(rest,"rest day")}</span><span class="rS"> · </span><span class="rA" dir="rtl">راحة ${AN(rest,"day")}</span></small>`:""}${pp?"":WX(m,{noSrc:true})}</div>
@@ -2734,7 +2735,7 @@ tabs();table();
 (()=>{const el=document.getElementById("changes");if(!el)return;
   const code=n=>{if(n===US&&US==="العلا")return "ULA";const e=(TEN[n]||n).replace(/^Al\s+/i,"").replace(/[^A-Za-z]/g,"");return e.slice(0,3).toUpperCase();};
   const L=n=>n===US?CREST:(LOGOS[n]||"");
-  const rk=m=>m.comp==="cup"?0:+m.round||99;const ord=chgList.slice().sort((a,b)=>rk(a)-rk(b)||(a.date<b.date?-1:1));
+  const rk=m=>m.comp!=="league"?0:+m.round||99;const ord=chgList.slice().sort((a,b)=>rk(a)-rk(b)||(a.date<b.date?-1:1));
   const chain=new Set(ord.filter(m=>m.orig&&ord.some(o=>o!==m&&o.date===m.orig)).map(m=>m.id));
   const short=(f,t,o)=>{t=String(t||"");if(/not announced|لم يُعلن/i.test(t))return "TBA";if(/^not set/i.test(t))return "NOT SET";
     if(f==="venue"&&o!=null){const cy=x=>{const c=String(x).split(",");return c.length>1?c[c.length-1].trim():"";};if(cy(t)&&cy(o)&&cy(t)===cy(o))return t.split(",")[0].split(" ").filter(w=>!/^(Stadium|Club)$/i.test(w)).slice(0,2).join(" ").toUpperCase();}
@@ -2765,7 +2766,7 @@ tabs();table();
     if(!out.length&&m.changes.length){const x=m.changes[m.changes.length-1];out.push(x);}return out;};
   const rmk=(m,x)=>{if(m.status==="postponed")return ["POSTPONED","مؤجلة","pp"];if(x.field==="date"){const rg=x.from[0].match(/(\d{1,2}) to \w* ?\d{1,2} ([A-Za-z]{3}) (\d{4})/);if(rg){const a=Date.parse(rg[1]+" "+rg[2]+" "+rg[3]),b=Date.parse(x.to[0].replace(/^\w+ /,""));if(!isNaN(a)&&!isNaN(b)){const d=Math.round((b-a)/864e5);return ["DELAYED ~"+d+"D",`تأجلت حوالي ${AN(d,"day")}`,"del"];}}
     if(!/\d{1,2} [A-Za-z]{3}/.test(x.from[0])&&isReal(x.from[0]))return ["DATE SET","تحدد الموعد","new"];}return remark(m,x);};
-  const cards=ord.map(m=>{const rnd=m.comp==="cup"?"CUP "+String(m.round).toUpperCase():"ROUND "+m.round,rndA=m.comp==="cup"?"كأس الملك":"الجولة "+m.round;
+  const cards=ord.map(m=>{const rnd=m.comp==="league"?"ROUND "+m.round:CMP(m).full[0].toUpperCase(),rndA=m.comp==="league"?"الجولة "+m.round:CMP(m).full[1];
     const ch=merged(m);const st=m.status==="played"&&m.score?`<span class="sst ok">Played ${m.score[0]}–${m.score[1]} · لُعبت</span>`:m.status==="postponed"?`<span class="sst pp">Still postponed · ما زالت مؤجلة</span>`:`<span class="sst up">${dEn(m)} · ${m.time||"TBC"}</span>`;
     const r=rmk(m,ch[0]);
     const val=(f,t,o)=>{const v=short(f,t,o).replace(/^PRINCE MOHAMMED.*/i,"P. MOHAMMED");return `<b class="${v.length>12?"lg":v.length>9?"md":""}"><i>${esc(v)}</i></b>`;};
@@ -2793,7 +2794,7 @@ window.__TEN=TEN;window.__LOGOS=LOGOS;
   const dE=iso=>{const [y,m,d]=iso.split("-").map(Number);return `${d} ${MEN[m-1]}`;},dA=iso=>{const [y,m,d]=iso.split("-").map(Number);return `${d} ${MAR[m-1]}`;};
   const E=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const TN=n=>(window.__TEN||{})[n]||n,LG=n=>(window.__LOGOS||{})[n];
-  const AW=ALL.filter(m=>m.away===ME).map(m=>({...m}));
+  const AW=ALL.filter(m=>m.away===ME||(m.neutral&&m.home===ME)).map(m=>({...m}));
   ALL.filter(m=>m.comp==="league"&&m.home===ME&&m.round<=HALFR).forEach(m=>{
     if(!AW.some(a=>a.comp==="league"&&a.home===m.away))AW.push({id:"x-"+m.away,comp:"league",home:m.away,away:ME,status:"expected",venue:"",city:TC[m.away]||""});});
   const cityOf=m=>{if(m.city)return m.city;if(/مكة/.test(m.venue))return "مكة المكرمة";const x=(m.venue||"").match(/\(([^)]+)\)\s*$/);let c=x?x[1]:(m.venue||TC[m.home]||"");if(/الجوف/.test(c))c="الجوف";return c;};
@@ -3260,7 +3261,7 @@ MATCHES.forEach(m=>{if(!isConfirmed(m.venue))return;const k=normAr(m.venue);
   SMAP.get(k).fx.push(m);});
 /* second round grounds not yet on the SAFF schedule */
 const EXPN=SEA.expectedNote||["Not yet published","لم تُنشر بعد"];
-(SEA.expected||[]).forEach(e=>{if(!isConfirmed(e.venue))return;if(MATCHES.some(m=>oppOf0(m)===e.opp&&(m.home===US)===e.home&&m.comp!=="cup"&&m.round>17))return;const k=normAr(e.venue);
+(SEA.expected||[]).forEach(e=>{if(!isConfirmed(e.venue))return;if(MATCHES.some(m=>oppOf0(m)===e.opp&&(m.home===US)===e.home&&m.comp==="league"&&m.round>17))return;const k=normAr(e.venue);
   if(!SMAP.has(k)){const ven=VEN[e.venue]||[];const cAr=cityOfV(e.venue);
     SMAP.set(k,{key:k,ar:e.venue.replace(/\s*\([^)]*\)\s*$/,""),en:String(ven[0]||e.venue).replace(/,\s*[^,]+$/,""),cityAr:cAr,cityEn:CITY_EN[cAr]||((DATA.cities||{})[cAr]||{}).en||"",fx:[],facts:factsFor(k)});}
   const s=SMAP.get(k);let rd=null;try{Object.values(EXPECTED).forEach(x=>{const o=x.home===US?x.away:x.home;if(o===e.opp&&(x.home===US)===e.home)rd=x.round;});}catch(_){}
@@ -3270,7 +3271,7 @@ SMAP.forEach(s=>{s.ex=s.ex||[];});
 const LIST=[...SMAP.values()].map(s=>(s.fx.sort((a,b)=>a.date<b.date?-1:1),s)).sort((a,b)=>(b.fx.length+b.ex.length)-(a.fx.length+a.ex.length)||((a.fx[0]||{date:"9"}).date<(b.fx[0]||{date:"9"}).date?-1:1));
 window.__STADIUMS=LIST;window.__stKey=v=>isConfirmed(v)?normAr(v):null;window.__stConfirmed=isConfirmed;
 
-const compOf=m=>m.comp==="cup"?["King's Cup","كأس الملك"]:["League · R"+m.round,"الدوري · الجولة "+m.round];
+const compOf=m=>m.comp==="league"?["League · R"+m.round,"الدوري · الجولة "+m.round]:CMP(m).full;
 const haOf=m=>m.home===US?["Home","أرضه"]:["Away","خارج أرضه"];
 const oppOf=m=>m.home===US?m.away:m.home;
 const resOf=m=>{if(m.status==="played"&&m.score){const us=m.home===US?m.score[0]:m.score[1],th=m.home===US?m.score[1]:m.score[0];return `<span class="sres ${us>th?"w":us<th?"l":"d"}">${us}–${th}</span>`;}
@@ -3300,8 +3301,8 @@ const CARD=(s,ix)=>{const sf=SURF[s.key]||["u","Surface not confirmed","الأر
        <span class="sco">${opp.slice(0,5).map(o=>LOGO(o)).join("")}<em>${opp.length===1?"v "+esc(tEn(opp[0])):opp.length+" opponents"}</em></span></span>
      <span class="scf">${nx2?`<span class="nxt">NEXT</span>${dEn(nx2)}`:last&&last.score?`<span class="pld">PLAYED</span>${resOf(last)}`:(s.fx[0]?`<span class="pld">${dEn(s.fx[0])}</span>`:`<span class="nxt exp">2ND ROUND</span>Date TBC · لم يُحدد`)}<i>→</i></span>
    </button>`;};
-const R2START=(MATCHES.filter(m=>m.comp!=="cup"&&m.round>=18).map(m=>m.date).sort()[0])||"9999";
-const halfOf=m=>m.comp==="cup"?(m.date<R2START?1:2):(m.round>=18?2:1);
+const R2START=(MATCHES.filter(m=>m.comp==="league"&&m.round>=18).map(m=>m.date).sort()[0])||"9999";
+const halfOf=m=>m.comp!=="league"?(m.date<R2START?1:2):(m.round>=18?2:1);
 /* each ground listed once: in the first round if AlUla play there in the first round, otherwise in the second */
 const inR1=s=>s.fx.some(m=>halfOf(m)===1);
 const HOMEK=normAr(DATA.homeVenue||"");
@@ -5590,7 +5591,7 @@ function rMatch(){
   const route=(TRAVEL.routes||{})[next.venue]||null;
   const kmFromBase=dist(next.venue);
   const daysTo=Math.max(0,Math.round((dd(next.date)-dd(today))/864e5));
-  const round=next.comp==="cup"?["KING'S CUP","كأس الملك"]:["MATCHDAY "+next.round,"الجولة "+next.round];
+  const round=next.comp==="league"?["MATCHDAY "+next.round,"الجولة "+next.round]:[CMP(next).full[0].toUpperCase(),CMP(next).full[1]];
   const crestImg=(n,h)=>logo(n)?`<img src="${logo(n)}" style="height:${h}mm;width:${h}mm;object-fit:contain;filter:drop-shadow(0 2mm 3mm rgba(0,0,0,.35))">`:"";
   const ft=`<div class="rpF"><span>${window.LGN.en} Match Centre · لوحة مركز المباريات · ${window.LGN.ar}${author()?" · "+author():""}</span><span>Sources: saff.com.sa, club logistics plan · المصادر: موقع الاتحاد وخطة اللوجستيات</span><span>Printed ${fE(today)}</span></div>`;
 
@@ -5620,7 +5621,7 @@ function rMatch(){
      <div class="tkm"><div class="tkh">MATCH TICKET <span class="ar">تذكرة المباراة</span></div>
        <div class="tkg">
         <div><span>Fixture · المباراة</span><b>${tn(next.home)} v ${tn(next.away)}</b></div>
-        <div><span>Competition · البطولة</span><b>${next.comp==="cup"?"King's Cup":"League, round "+next.round}</b></div>
+        <div><span>Competition · البطولة</span><b>${next.comp==="league"?"League, round "+next.round:CMP(next).full[0]}</b></div>
         <div><span>Date · التاريخ</span><b>${fE(next.date)}</b></div>
         <div><span>Kick off · الموعد</span><b>${next.time||"To be confirmed"}</b></div>
         <div style="grid-column:span 2"><span>Stadium · الملعب</span><b>${venEn(next.venue)}</b><em class="ar">${next.venue}</em></div>
@@ -5725,7 +5726,7 @@ function predict(m){
 }
 function predictBlock(m){
   const P=predict(m);
-  if(!P)return `<div class="pdx"><b>Prediction not available · التوقع غير متاح</b><p>${m&&m.comp==="cup"?"One of the two clubs plays in another league, so there are no shared results to compare. · أحد الفريقين من دوري ثاني، فما فيه نتائج مشتركة للمقارنة.":"Not enough league data yet. · البيانات غير كافية بعد."}</p></div>`;
+  if(!P)return `<div class="pdx"><b>Prediction not available · التوقع غير متاح</b><p>${m&&m.comp!=="league"?"One of the two clubs plays in another league, so there are no shared results to compare. · أحد الفريقين من دوري ثاني، فما فيه نتائج مشتركة للمقارنة.":"Not enough league data yet. · البيانات غير كافية بعد."}</p></div>`;
   const E=x=>String(x??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const pct=x=>Math.round(x*100),H=m.home,A=m.away;
   /* the verdict first: who is more likely to win, in one line */

@@ -36,7 +36,18 @@ window.LEAGUE_DATA = {
   "النجمة": "Al Najma",
   "ضمك": "Damac",
   "جدة": "Jeddah",
-  "العلا": "AlUla"
+  "العلا": "AlUla",
+  "الشمال القطري": "Al-Shamal",
+  "باختاكور الأوزبكي": "Pakhtakor",
+  "الوصل الإماراتي": "Al Wasl",
+  "العين الاماراتي": "Al Ain",
+  "الغرافة القطري": "Al-Gharafa",
+  "نيفتشي الأوزبكي": "Neftchi Fergana",
+  "السد القطري": "Al Sadd",
+  "شباب الأهلي الإماراتي": "Shabab Al Ahli",
+  "النهضة العماني": "Al-Nahda",
+  "الريان القطري": "Al-Rayyan",
+  "الفيصلي الأردني": "Al-Faisaly (Jordan)"
  },
  "logos": {
   "الهلال": "logos/1.png",
@@ -555,6 +566,266 @@ window.LEAGUE_DATA = {
     39.7
    ],
    "code": "MED"
+  },
+  "الخور": {
+   "en": "Al Khor",
+   "region": [
+    "Qatar",
+    "قطر"
+   ],
+   "country": [
+    "Qatar",
+    "قطر"
+   ],
+   "airport": [
+    "Hamad International Airport, Doha (DOH)",
+    "مطار حمد الدولي، الدوحة"
+   ],
+   "inCity": false,
+   "ll": [
+    25.68,
+    51.5
+   ],
+   "gw": [
+    25.27,
+    51.61
+   ],
+   "code": "DOH",
+   "abroad": true
+  },
+  "الدوحة": {
+   "en": "Doha",
+   "region": [
+    "Qatar",
+    "قطر"
+   ],
+   "country": [
+    "Qatar",
+    "قطر"
+   ],
+   "airport": [
+    "Hamad International Airport (DOH)",
+    "مطار حمد الدولي"
+   ],
+   "inCity": true,
+   "ll": [
+    25.29,
+    51.53
+   ],
+   "gw": [
+    25.27,
+    51.61
+   ],
+   "code": "DOH",
+   "abroad": true
+  },
+  "الريان": {
+   "en": "Al Rayyan",
+   "region": [
+    "Qatar",
+    "قطر"
+   ],
+   "country": [
+    "Qatar",
+    "قطر"
+   ],
+   "airport": [
+    "Hamad International Airport, Doha (DOH)",
+    "مطار حمد الدولي، الدوحة"
+   ],
+   "inCity": false,
+   "ll": [
+    25.29,
+    51.42
+   ],
+   "gw": [
+    25.27,
+    51.61
+   ],
+   "code": "DOH",
+   "abroad": true
+  },
+  "العين": {
+   "en": "Al Ain",
+   "region": [
+    "UAE",
+    "الإمارات"
+   ],
+   "country": [
+    "UAE",
+    "الإمارات"
+   ],
+   "airport": [
+    "Al Ain International Airport (AAN)",
+    "مطار العين الدولي"
+   ],
+   "inCity": true,
+   "ll": [
+    24.21,
+    55.74
+   ],
+   "gw": [
+    24.26,
+    55.61
+   ],
+   "code": "AAN",
+   "abroad": true
+  },
+  "دبي": {
+   "en": "Dubai",
+   "region": [
+    "UAE",
+    "الإمارات"
+   ],
+   "country": [
+    "UAE",
+    "الإمارات"
+   ],
+   "airport": [
+    "Dubai International Airport (DXB)",
+    "مطار دبي الدولي"
+   ],
+   "inCity": true,
+   "ll": [
+    25.2,
+    55.27
+   ],
+   "gw": [
+    25.25,
+    55.36
+   ],
+   "code": "DXB",
+   "abroad": true
+  },
+  "طشقند": {
+   "en": "Tashkent",
+   "region": [
+    "Uzbekistan",
+    "أوزبكستان"
+   ],
+   "country": [
+    "Uzbekistan",
+    "أوزبكستان"
+   ],
+   "airport": [
+    "Tashkent International Airport (TAS)",
+    "مطار طشقند الدولي"
+   ],
+   "inCity": true,
+   "ll": [
+    41.31,
+    69.28
+   ],
+   "gw": [
+    41.26,
+    69.28
+   ],
+   "code": "TAS",
+   "abroad": true
+  },
+  "فيرجانا": {
+   "en": "Fergana",
+   "region": [
+    "Uzbekistan",
+    "أوزبكستان"
+   ],
+   "country": [
+    "Uzbekistan",
+    "أوزبكستان"
+   ],
+   "airport": [
+    "Fergana International Airport (FEG)",
+    "مطار فرغانة الدولي"
+   ],
+   "inCity": true,
+   "ll": [
+    40.39,
+    71.78
+   ],
+   "gw": [
+    40.36,
+    71.75
+   ],
+   "code": "FEG",
+   "abroad": true
+  },
+  "مسقط": {
+   "en": "Muscat",
+   "region": [
+    "Oman",
+    "عُمان"
+   ],
+   "country": [
+    "Oman",
+    "عُمان"
+   ],
+   "airport": [
+    "Muscat International Airport (MCT)",
+    "مطار مسقط الدولي"
+   ],
+   "inCity": true,
+   "ll": [
+    23.59,
+    58.41
+   ],
+   "gw": [
+    23.59,
+    58.28
+   ],
+   "code": "MCT",
+   "abroad": true
+  },
+  "عمان": {
+   "en": "Amman",
+   "region": [
+    "Jordan",
+    "الأردن"
+   ],
+   "country": [
+    "Jordan",
+    "الأردن"
+   ],
+   "airport": [
+    "Queen Alia International Airport (AMM)",
+    "مطار الملكة علياء الدولي"
+   ],
+   "inCity": false,
+   "ll": [
+    31.95,
+    35.91
+   ],
+   "gw": [
+    31.72,
+    35.99
+   ],
+   "code": "AMM",
+   "abroad": true
+  },
+  "الكويت": {
+   "en": "Kuwait City",
+   "region": [
+    "Kuwait",
+    "الكويت"
+   ],
+   "country": [
+    "Kuwait",
+    "الكويت"
+   ],
+   "airport": [
+    "Kuwait International Airport (KWI)",
+    "مطار الكويت الدولي"
+   ],
+   "inCity": true,
+   "ll": [
+    29.37,
+    47.98
+   ],
+   "gw": [
+    29.24,
+    47.97
+   ],
+   "code": "KWI",
+   "abroad": true
   }
  },
  "teamCities": {
@@ -850,6 +1121,114 @@ window.LEAGUE_DATA = {
    "Prince Mohammed bin Abdulaziz Stadium, Madinah",
    24.47,
    39.61
+  ],
+  "استاد البيت (الخور)": [
+   "Al Bayt Stadium, Al Khor",
+   25.652,
+   51.488,
+   "Flight to Al Khor (DOH)",
+   "طيران إلى الخور",
+   "Al Khor",
+   "الخور"
+  ],
+  "استاد هزاع بن زايد (العين)": [
+   "Hazza bin Zayed Stadium, Al Ain",
+   24.245,
+   55.718,
+   "Flight to Al Ain (AAN)",
+   "طيران إلى العين",
+   "Al Ain",
+   "العين"
+  ],
+  "استاد باختاكور المركزي (طشقند)": [
+   "Pakhtakor Central Stadium, Tashkent",
+   41.316,
+   69.27,
+   "Flight to Tashkent (TAS)",
+   "طيران إلى طشقند",
+   "Tashkent",
+   "طشقند"
+  ],
+  "استاد زعبيل (دبي)": [
+   "Zabeel Stadium, Dubai",
+   25.229,
+   55.305,
+   "Flight to Dubai (DXB)",
+   "طيران إلى دبي",
+   "Dubai",
+   "دبي"
+  ],
+  "استاد جاسم بن حمد (الدوحة)": [
+   "Jassim bin Hamad Stadium, Doha",
+   25.266,
+   51.484,
+   "Flight to Doha (DOH)",
+   "طيران إلى الدوحة",
+   "Doha",
+   "الدوحة"
+  ],
+  "استاد الاستقلال (فيرجانا)": [
+   "Istiqlol Stadium, Fergana",
+   40.381,
+   71.788,
+   "Flight to Fergana (FEG)",
+   "طيران إلى فيرجانا",
+   "Fergana",
+   "فيرجانا"
+  ],
+  "استاد ثاني بن جاسم (الدوحة)": [
+   "Thani bin Jassim Stadium, Doha",
+   25.304,
+   51.468,
+   "Flight to Doha (DOH)",
+   "طيران إلى الدوحة",
+   "Doha",
+   "الدوحة"
+  ],
+  "استاد راشد (دبي)": [
+   "Rashid Stadium, Dubai",
+   25.278,
+   55.384,
+   "Flight to Dubai (DXB)",
+   "طيران إلى دبي",
+   "Dubai",
+   "دبي"
+  ],
+  "مجمع السلطان قابوس الرياضي (مسقط)": [
+   "Sultan Qaboos Sports Complex, Muscat",
+   23.588,
+   58.406,
+   "Flight to Muscat (MCT)",
+   "طيران إلى مسقط",
+   "Muscat",
+   "مسقط"
+  ],
+  "استاد عمان الدولي (عمان)": [
+   "Amman International Stadium",
+   31.985,
+   35.899,
+   "Flight to Amman (AMM)",
+   "طيران إلى عمان",
+   "Amman",
+   "عمان"
+  ],
+  "استاد أحمد بن علي (الريان)": [
+   "Ahmad bin Ali Stadium, Al Rayyan",
+   25.329,
+   51.342,
+   "Flight to Al Rayyan (DOH)",
+   "طيران إلى الريان",
+   "Al Rayyan",
+   "الريان"
+  ],
+  "استاد جابر الدولي (الكويت)": [
+   "Jaber Al-Ahmad International Stadium, Kuwait",
+   29.264,
+   47.906,
+   "Flight to Kuwait City (KWI)",
+   "طيران إلى الكويت",
+   "Kuwait City",
+   "الكويت"
   ]
  },
  "stadiumsFormat": "key = normalised Arabic ground name; cap text or null; capNote null|approx|estimate; track true|false|null; trackTxt [en,ar] or null; roof partial|none|full|null; surface n natural|a artificial|h hybrid|null",
@@ -3024,6 +3403,102 @@ window.LEAGUE_DATA = {
      "roundExact": true
     },
     {
+     "id": "acle-2026-09-14-AlShamal",
+     "comp": "acle",
+     "round": 1,
+     "date": "2026-09-14",
+     "time": "19:00",
+     "home": "الشمال القطري",
+     "away": "الاتحاد",
+     "venue": "استاد البيت (الخور)",
+     "status": "played",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "score": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": "acle-2026-09-14-AlAhli",
+     "comp": "acle",
+     "round": 1,
+     "date": "2026-09-14",
+     "time": "21:15",
+     "home": "الأهلي",
+     "away": "باختاكور الأوزبكي",
+     "venue": "ملعب الإنماء بمدينة الملك عبدالله الرياضية (جدة)",
+     "status": "played",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "score": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": "acle-2026-09-14-AlQadsia",
+     "comp": "acle",
+     "round": 1,
+     "date": "2026-09-14",
+     "time": "21:15",
+     "home": "القادسية",
+     "away": "الوصل الإماراتي",
+     "venue": "استاد الأمير محمد بن فهد (الدمام)",
+     "status": "played",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "score": [
+      2,
+      1
+     ]
+    },
+    {
+     "id": "acle-2026-09-15-AlAin",
+     "comp": "acle",
+     "round": 1,
+     "date": "2026-09-15",
+     "time": "19:00",
+     "home": "العين الاماراتي",
+     "away": "النصر",
+     "venue": "استاد هزاع بن زايد (العين)",
+     "status": "played",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "score": [
+      4,
+      0
+     ]
+    },
+    {
+     "id": "acle-2026-09-15-AlHilal",
+     "comp": "acle",
+     "round": 1,
+     "date": "2026-09-15",
+     "time": "21:15",
+     "home": "الهلال",
+     "away": "الغرافة القطري",
+     "venue": "المملكة أرينا (الرياض)",
+     "status": "played",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "score": [
+      2,
+      1
+     ]
+    },
+    {
+     "id": "acl2-2026-09-16-AlNahda",
+     "comp": "acl2",
+     "round": 1,
+     "date": "2026-09-16",
+     "time": "19:00",
+     "home": "النهضة العماني",
+     "away": "التعاون",
+     "venue": "مجمع السلطان قابوس الرياضي (مسقط)",
+     "status": "played",
+     "src": "SAFF AFC Champions League Two 2026-27 page (saff.com.sa/championship.php?id=442), checked 2 Dec 2026",
+     "score": [
+      1,
+      1
+     ]
+    },
+    {
      "id": "m33073",
      "saffId": "33073",
      "comp": "league",
@@ -3333,6 +3808,102 @@ window.LEAGUE_DATA = {
        "src": "spl.com.sa/news/spl-reschedules-three-rounds-to-support-national-team-s-gulf-cup-preps (23 Aug 2026)",
        "tag": "spl-history"
       }
+     ]
+    },
+    {
+     "id": "acle-2026-10-12-Pakhtako",
+     "comp": "acle",
+     "round": 2,
+     "date": "2026-10-12",
+     "time": "16:45",
+     "home": "باختاكور الأوزبكي",
+     "away": "القادسية",
+     "venue": "استاد باختاكور المركزي (طشقند)",
+     "status": "played",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "score": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": "acle-2026-10-12-AlWasl",
+     "comp": "acle",
+     "round": 2,
+     "date": "2026-10-12",
+     "time": "19:00",
+     "home": "الوصل الإماراتي",
+     "away": "الأهلي",
+     "venue": "استاد زعبيل (دبي)",
+     "status": "played",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "score": [
+      1,
+      3
+     ]
+    },
+    {
+     "id": "acle-2026-10-12-AlNassr",
+     "comp": "acle",
+     "round": 2,
+     "date": "2026-10-12",
+     "time": "21:15",
+     "home": "النصر",
+     "away": "نيفتشي الأوزبكي",
+     "venue": "الأول بارك (الرياض)",
+     "status": "played",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "score": [
+      3,
+      1
+     ]
+    },
+    {
+     "id": "acle-2026-10-13-AlSadd",
+     "comp": "acle",
+     "round": 2,
+     "date": "2026-10-13",
+     "time": "19:00",
+     "home": "السد القطري",
+     "away": "الهلال",
+     "venue": "استاد جاسم بن حمد (الدوحة)",
+     "status": "played",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "score": [
+      0,
+      2
+     ]
+    },
+    {
+     "id": "acle-2026-10-13-AlIttiha",
+     "comp": "acle",
+     "round": 2,
+     "date": "2026-10-13",
+     "time": "21:15",
+     "home": "الاتحاد",
+     "away": "شباب الأهلي الإماراتي",
+     "venue": "ملعب الإنماء بمدينة الملك عبدالله الرياضية (جدة)",
+     "status": "played",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "score": [
+      1,
+      2
+     ]
+    },
+    {
+     "id": "acl2-2026-10-14-AlTaawou",
+     "comp": "acl2",
+     "round": 2,
+     "date": "2026-10-14",
+     "time": "19:00",
+     "home": "التعاون",
+     "away": "الريان القطري",
+     "venue": "ملعب نادي التعاون (بريدة)",
+     "status": "played",
+     "src": "SAFF AFC Champions League Two 2026-27 page (saff.com.sa/championship.php?id=442), checked 2 Dec 2026",
+     "score": [
+      2,
+      1
      ]
     },
     {
@@ -4105,6 +4676,54 @@ window.LEAGUE_DATA = {
      "roundExact": true
     },
     {
+     "id": "acle-2026-10-26-NeftchiF",
+     "comp": "acle",
+     "round": 3,
+     "date": "2026-10-26",
+     "time": "16:45",
+     "home": "نيفتشي الأوزبكي",
+     "away": "الاتحاد",
+     "venue": "استاد الاستقلال (فيرجانا)",
+     "status": "played",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "score": [
+      1,
+      2
+     ]
+    },
+    {
+     "id": "acle-2026-10-26-AlAhli",
+     "comp": "acle",
+     "round": 3,
+     "date": "2026-10-26",
+     "time": "19:00",
+     "home": "الأهلي",
+     "away": "الغرافة القطري",
+     "venue": "ملعب الإنماء بمدينة الملك عبدالله الرياضية (جدة)",
+     "status": "played",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "score": [
+      2,
+      1
+     ]
+    },
+    {
+     "id": "acle-2026-10-26-AlQadsia",
+     "comp": "acle",
+     "round": 3,
+     "date": "2026-10-26",
+     "time": "21:15",
+     "home": "القادسية",
+     "away": "السد القطري",
+     "venue": "استاد الأمير محمد بن فهد (الدمام)",
+     "status": "played",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "score": [
+      1,
+      1
+     ]
+    },
+    {
      "id": "m33067",
      "saffId": "33067",
      "comp": "league",
@@ -4155,6 +4774,38 @@ window.LEAGUE_DATA = {
        "src": "okaz.com.sa/sport/saudi/2270328",
        "tag": "spl-history"
       }
+     ]
+    },
+    {
+     "id": "acle-2026-10-27-AlShamal",
+     "comp": "acle",
+     "round": 3,
+     "date": "2026-10-27",
+     "time": "21:15",
+     "home": "الشمال القطري",
+     "away": "الهلال",
+     "venue": "استاد البيت (الخور)",
+     "status": "played",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "score": [
+      3,
+      1
+     ]
+    },
+    {
+     "id": "acl2-2026-10-28-AlFaisal",
+     "comp": "acl2",
+     "round": 3,
+     "date": "2026-10-28",
+     "time": "21:15",
+     "home": "الفيصلي الأردني",
+     "away": "التعاون",
+     "venue": "استاد عمان الدولي (عمان)",
+     "status": "played",
+     "src": "SAFF AFC Champions League Two 2026-27 page (saff.com.sa/championship.php?id=442), checked 2 Dec 2026",
+     "score": [
+      0,
+      2
      ]
     },
     {
@@ -4365,6 +5016,102 @@ window.LEAGUE_DATA = {
      "roundExact": true
     },
     {
+     "id": "acle-2026-11-02-Pakhtako",
+     "comp": "acle",
+     "round": 4,
+     "date": "2026-11-02",
+     "time": "16:45",
+     "home": "باختاكور الأوزبكي",
+     "away": "النصر",
+     "venue": "استاد باختاكور المركزي (طشقند)",
+     "status": "played",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "score": [
+      2,
+      6
+     ]
+    },
+    {
+     "id": "acle-2026-11-02-AlSadd",
+     "comp": "acle",
+     "round": 4,
+     "date": "2026-11-02",
+     "time": "19:00",
+     "home": "السد القطري",
+     "away": "الأهلي",
+     "venue": "استاد جاسم بن حمد (الدوحة)",
+     "status": "played",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "score": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "acle-2026-11-02-AlIttiha",
+     "comp": "acle",
+     "round": 4,
+     "date": "2026-11-02",
+     "time": "21:15",
+     "home": "الاتحاد",
+     "away": "العين الاماراتي",
+     "venue": "ملعب الإنماء بمدينة الملك عبدالله الرياضية (جدة)",
+     "status": "played",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "score": [
+      1,
+      4
+     ]
+    },
+    {
+     "id": "acle-2026-11-02-AlGharaf",
+     "comp": "acle",
+     "round": 4,
+     "date": "2026-11-02",
+     "time": "21:15",
+     "home": "الغرافة القطري",
+     "away": "القادسية",
+     "venue": "استاد ثاني بن جاسم (الدوحة)",
+     "status": "played",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "score": [
+      0,
+      5
+     ]
+    },
+    {
+     "id": "acle-2026-11-03-AlHilal",
+     "comp": "acle",
+     "round": 4,
+     "date": "2026-11-03",
+     "time": "21:15",
+     "home": "الهلال",
+     "away": "شباب الأهلي الإماراتي",
+     "venue": "المملكة أرينا (الرياض)",
+     "status": "played",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "score": [
+      2,
+      0
+     ]
+    },
+    {
+     "id": "acl2-2026-11-04-AlTaawou",
+     "comp": "acl2",
+     "round": 4,
+     "date": "2026-11-04",
+     "time": "21:15",
+     "home": "التعاون",
+     "away": "الفيصلي الأردني",
+     "venue": "ملعب نادي التعاون (بريدة)",
+     "status": "played",
+     "src": "SAFF AFC Champions League Two 2026-27 page (saff.com.sa/championship.php?id=442), checked 2 Dec 2026",
+     "score": [
+      3,
+      1
+     ]
+    },
+    {
      "id": "m33076",
      "saffId": "33076",
      "comp": "league",
@@ -4429,6 +5176,102 @@ window.LEAGUE_DATA = {
        "src": "spl.com.sa/en/news/rsl-schedule-2026-27 (9 Nov 2026)",
        "tag": "spl-history"
       }
+     ]
+    },
+    {
+     "id": "acle-2026-11-23-NeftchiF",
+     "comp": "acle",
+     "round": 5,
+     "date": "2026-11-23",
+     "time": "16:45",
+     "home": "نيفتشي الأوزبكي",
+     "away": "الهلال",
+     "venue": "استاد الاستقلال (فيرجانا)",
+     "status": "played",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "score": [
+      2,
+      2
+     ]
+    },
+    {
+     "id": "acle-2026-11-23-AlShamal",
+     "comp": "acle",
+     "round": 5,
+     "date": "2026-11-23",
+     "time": "19:00",
+     "home": "الشمال القطري",
+     "away": "الأهلي",
+     "venue": "استاد البيت (الخور)",
+     "status": "played",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "score": [
+      3,
+      2
+     ]
+    },
+    {
+     "id": "acle-2026-11-23-AlIttiha",
+     "comp": "acle",
+     "round": 5,
+     "date": "2026-11-23",
+     "time": "21:15",
+     "home": "الاتحاد",
+     "away": "باختاكور الأوزبكي",
+     "venue": "ملعب الإنماء بمدينة الملك عبدالله الرياضية (جدة)",
+     "status": "played",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "score": [
+      2,
+      0
+     ]
+    },
+    {
+     "id": "acle-2026-11-24-ShababAl",
+     "comp": "acle",
+     "round": 5,
+     "date": "2026-11-24",
+     "time": "19:00",
+     "home": "شباب الأهلي الإماراتي",
+     "away": "القادسية",
+     "venue": "استاد راشد (دبي)",
+     "status": "played",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "score": [
+      1,
+      5
+     ]
+    },
+    {
+     "id": "acle-2026-11-24-AlNassr",
+     "comp": "acle",
+     "round": 5,
+     "date": "2026-11-24",
+     "time": "21:15",
+     "home": "النصر",
+     "away": "السد القطري",
+     "venue": "الأول بارك (الرياض)",
+     "status": "played",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "score": [
+      2,
+      1
+     ]
+    },
+    {
+     "id": "acl2-2026-11-25-AlTaawou",
+     "comp": "acl2",
+     "round": 5,
+     "date": "2026-11-25",
+     "time": "21:15",
+     "home": "التعاون",
+     "away": "النهضة العماني",
+     "venue": "استاد مدينة الملك عبدالله الرياضية (بريدة)",
+     "status": "played",
+     "src": "SAFF AFC Champions League Two 2026-27 page (saff.com.sa/championship.php?id=442), checked 2 Dec 2026",
+     "score": [
+      0,
+      0
      ]
     },
     {
@@ -5107,6 +5950,78 @@ window.LEAGUE_DATA = {
      ]
     },
     {
+     "id": "acle-2026-12-07-AlWasl",
+     "comp": "acle",
+     "round": 6,
+     "date": "2026-12-07",
+     "time": "19:00",
+     "home": "الوصل الإماراتي",
+     "away": "الاتحاد",
+     "venue": "استاد زعبيل (دبي)",
+     "status": "upcoming",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026"
+    },
+    {
+     "id": "acle-2026-12-07-AlQadsia",
+     "comp": "acle",
+     "round": 6,
+     "date": "2026-12-07",
+     "time": "19:00",
+     "home": "القادسية",
+     "away": "الشمال القطري",
+     "venue": "استاد الأمير محمد بن فهد (الدمام)",
+     "status": "upcoming",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026"
+    },
+    {
+     "id": "acle-2026-12-07-AlHilal",
+     "comp": "acle",
+     "round": 6,
+     "date": "2026-12-07",
+     "time": "21:15",
+     "home": "الهلال",
+     "away": "العين الاماراتي",
+     "venue": "المملكة أرينا (الرياض)",
+     "status": "upcoming",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026"
+    },
+    {
+     "id": "acle-2026-12-08-AlGharaf",
+     "comp": "acle",
+     "round": 6,
+     "date": "2026-12-08",
+     "time": "19:00",
+     "home": "الغرافة القطري",
+     "away": "النصر",
+     "venue": "استاد ثاني بن جاسم (الدوحة)",
+     "status": "upcoming",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026"
+    },
+    {
+     "id": "acle-2026-12-08-AlAhli",
+     "comp": "acle",
+     "round": 6,
+     "date": "2026-12-08",
+     "time": "21:15",
+     "home": "الأهلي",
+     "away": "شباب الأهلي الإماراتي",
+     "venue": "مدينة الأمير عبدالله الفيصل الرياضية (جدة)",
+     "status": "upcoming",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026"
+    },
+    {
+     "id": "acl2-2026-12-09-AlRayyan",
+     "comp": "acl2",
+     "round": 6,
+     "date": "2026-12-09",
+     "time": "19:00",
+     "home": "الريان القطري",
+     "away": "التعاون",
+     "venue": "استاد أحمد بن علي (الريان)",
+     "status": "upcoming",
+     "src": "SAFF AFC Champions League Two 2026-27 page (saff.com.sa/championship.php?id=442), checked 2 Dec 2026"
+    },
+    {
      "id": "m33130",
      "saffId": "33130",
      "comp": "league",
@@ -5467,6 +6382,32 @@ window.LEAGUE_DATA = {
      }
     },
     {
+     "id": "super-2026-12-19-AlQadsia",
+     "comp": "super",
+     "round": "sf",
+     "date": "2026-12-19",
+     "time": "20:00",
+     "home": "القادسية",
+     "away": "الأهلي",
+     "venue": "استاد جابر الدولي (الكويت)",
+     "status": "upcoming",
+     "neutral": true,
+     "src": "SAFF Saudi Super Cup page (saff.com.sa/championship.php?id=455), checked 2 Dec 2026"
+    },
+    {
+     "id": "super-2026-12-20-AlNassr",
+     "comp": "super",
+     "round": "sf",
+     "date": "2026-12-20",
+     "time": "20:00",
+     "home": "النصر",
+     "away": "الخلود",
+     "venue": "استاد جابر الدولي (الكويت)",
+     "status": "upcoming",
+     "neutral": true,
+     "src": "SAFF Saudi Super Cup page (saff.com.sa/championship.php?id=455), checked 2 Dec 2026"
+    },
+    {
      "id": "m33082",
      "saffId": "33082",
      "comp": "league",
@@ -5592,6 +6533,49 @@ window.LEAGUE_DATA = {
        "src": "spl.com.sa/en/news/rsl-schedule-2026-27 (9 Nov 2026)",
        "tag": "spl-history"
       }
+     ]
+    },
+    {
+     "id": "acle-2026-12-27-AlNassr",
+     "comp": "acle",
+     "round": 3,
+     "date": "2026-12-27",
+     "time": "19:00",
+     "home": "النصر",
+     "away": "الوصل الإماراتي",
+     "venue": "الأول بارك (الرياض)",
+     "status": "upcoming",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "orig": "2026-10-26",
+     "changes": [
+      {
+       "field": "date",
+       "from": [
+        "Mon 26 Oct 2026",
+        "الاثنين 26 أكتوبر"
+       ],
+       "to": [
+        "Sun 27 Dec 2026",
+        "الأحد 27 ديسمبر"
+       ],
+       "at": "2026-12-02"
+      },
+      {
+       "field": "time",
+       "from": [
+        "Not set",
+        "لم يُحدد"
+       ],
+       "to": [
+        "19:00",
+        "19:00"
+       ],
+       "at": "2026-12-02"
+      }
+     ],
+     "note": [
+      "Matchday 3 game moved; SAFF now lists it on 27 Dec",
+      "مباراة الجولة 3 تأجلت، والاتحاد يدرجها الآن في 27 ديسمبر"
      ]
     },
     {
@@ -6699,6 +7683,126 @@ window.LEAGUE_DATA = {
       "src": "typical",
       "at": "2026-11-25"
      }
+    },
+    {
+     "id": "acle-2027-02-08-AlAin",
+     "comp": "acle",
+     "round": 7,
+     "date": "2027-02-08",
+     "time": "19:00",
+     "home": "العين الاماراتي",
+     "away": "القادسية",
+     "venue": "استاد هزاع بن زايد (العين)",
+     "status": "upcoming",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026"
+    },
+    {
+     "id": "acle-2027-02-08-AlNassr",
+     "comp": "acle",
+     "round": 7,
+     "date": "2027-02-08",
+     "time": "21:15",
+     "home": "النصر",
+     "away": "الشمال القطري",
+     "venue": "الأول بارك (الرياض)",
+     "status": "upcoming",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026"
+    },
+    {
+     "id": "acle-2027-02-08-AlIttiha",
+     "comp": "acle",
+     "round": 7,
+     "date": "2027-02-08",
+     "time": "21:15",
+     "home": "الاتحاد",
+     "away": "الغرافة القطري",
+     "venue": "ملعب الإنماء بمدينة الملك عبدالله الرياضية (جدة)",
+     "status": "upcoming",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026"
+    },
+    {
+     "id": "acle-2027-02-09-NeftchiF",
+     "comp": "acle",
+     "round": 7,
+     "date": "2027-02-09",
+     "time": "16:45",
+     "home": "نيفتشي الأوزبكي",
+     "away": "الأهلي",
+     "venue": "استاد الاستقلال (فيرجانا)",
+     "status": "upcoming",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026"
+    },
+    {
+     "id": "acle-2027-02-09-AlWasl",
+     "comp": "acle",
+     "round": 7,
+     "date": "2027-02-09",
+     "time": "19:00",
+     "home": "الوصل الإماراتي",
+     "away": "الهلال",
+     "venue": "استاد زعبيل (دبي)",
+     "status": "upcoming",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026"
+    },
+    {
+     "id": "acle-2027-02-15-AlAhli",
+     "comp": "acle",
+     "round": 8,
+     "date": "2027-02-15",
+     "time": "21:15",
+     "home": "الأهلي",
+     "away": "العين الاماراتي",
+     "venue": "ملعب الإنماء بمدينة الملك عبدالله الرياضية (جدة)",
+     "status": "upcoming",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026"
+    },
+    {
+     "id": "acle-2027-02-15-AlSadd",
+     "comp": "acle",
+     "round": 8,
+     "date": "2027-02-15",
+     "time": "21:15",
+     "home": "السد القطري",
+     "away": "الاتحاد",
+     "venue": "استاد جاسم بن حمد (الدوحة)",
+     "status": "upcoming",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026"
+    },
+    {
+     "id": "acle-2027-02-15-ShababAl",
+     "comp": "acle",
+     "round": 8,
+     "date": "2027-02-15",
+     "time": "21:15",
+     "home": "شباب الأهلي الإماراتي",
+     "away": "النصر",
+     "venue": "استاد راشد (دبي)",
+     "status": "upcoming",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026"
+    },
+    {
+     "id": "acle-2027-02-15-AlHilal",
+     "comp": "acle",
+     "round": 8,
+     "date": "2027-02-15",
+     "time": "21:15",
+     "home": "الهلال",
+     "away": "باختاكور الأوزبكي",
+     "venue": "المملكة أرينا (الرياض)",
+     "status": "upcoming",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026"
+    },
+    {
+     "id": "acle-2027-02-15-AlQadsia",
+     "comp": "acle",
+     "round": 8,
+     "date": "2027-02-15",
+     "time": "21:15",
+     "home": "القادسية",
+     "away": "نيفتشي الأوزبكي",
+     "venue": "استاد الأمير محمد بن فهد (الدمام)",
+     "status": "upcoming",
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026"
     },
     {
      "id": "m33194",
@@ -9040,6 +10144,74 @@ window.LEAGUE_DATA = {
       "at": "2026-11-25"
      }
     }
+   ]
+  }
+ },
+ "foreign": {
+  "الشمال القطري": {
+   "country": [
+    "Qatar",
+    "قطر"
+   ]
+  },
+  "باختاكور الأوزبكي": {
+   "country": [
+    "Uzbekistan",
+    "أوزبكستان"
+   ]
+  },
+  "الوصل الإماراتي": {
+   "country": [
+    "UAE",
+    "الإمارات"
+   ]
+  },
+  "العين الاماراتي": {
+   "country": [
+    "UAE",
+    "الإمارات"
+   ]
+  },
+  "الغرافة القطري": {
+   "country": [
+    "Qatar",
+    "قطر"
+   ]
+  },
+  "نيفتشي الأوزبكي": {
+   "country": [
+    "Uzbekistan",
+    "أوزبكستان"
+   ]
+  },
+  "السد القطري": {
+   "country": [
+    "Qatar",
+    "قطر"
+   ]
+  },
+  "شباب الأهلي الإماراتي": {
+   "country": [
+    "UAE",
+    "الإمارات"
+   ]
+  },
+  "النهضة العماني": {
+   "country": [
+    "Oman",
+    "عُمان"
+   ]
+  },
+  "الريان القطري": {
+   "country": [
+    "Qatar",
+    "قطر"
+   ]
+  },
+  "الفيصلي الأردني": {
+   "country": [
+    "Jordan",
+    "الأردن"
    ]
   }
  }

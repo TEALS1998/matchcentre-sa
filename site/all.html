@@ -528,6 +528,7 @@ tr.z1 td.pos::before{animation:glowbar 2.4s ease-in-out infinite}
 window.LG=new URLSearchParams(location.search).get("league")==="spl"?"spl":"fdl";window.LGF=window.LG==="spl"?"-spl":"";window.LGQ=window.LG==="spl"?"league=spl&":"";
 /* Live data: always load the newest data file (one fresh copy a minute, never a stale cache). */
 document.write('<script src="data'+LGF+'.js?v='+Math.floor(Date.now()/60000)+'"><\/script>');</script>
+<script src="comps.js?v=1"></script>
 <script src="predict.js?v=1"></script>
 <script>/* Auto update: every 30 seconds read data.js again; when a result, table or fixture changes, reload in place (same club, same scroll). */
 (()=>{const fp=o=>{const s=JSON.stringify(o);let h=0;for(let i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))|0;return s.length+":"+h;};
@@ -654,7 +655,7 @@ const CC0={"العلا":"#2e4a72","الجبلين":"#7a1f1a","الوحدة":"#9e
 const ICO={date:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',time:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',venue:'<path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>',status:'<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>',host:'<path d="M3 11l9-7 9 7v9H3z"/>'};
 const two=v=>Array.isArray(v)?v:[v,v];
 const GM=[];{const by=new Map();CH.forEach(e=>{if(!by.has(e.m))by.set(e.m,[]);by.get(e.m).push(e);});by.forEach((l,m)=>{l.sort((x,y)=>x.k.localeCompare(y.k));GM.push({m,l,k:l[l.length-1].k});});GM.sort((a,b)=>b.k.localeCompare(a.k));}
-const chCard=({m,l})=>{const rd=m.comp==="cup"?"King's Cup · كأس الملك":`Round ${m.round} · الجولة ${m.round}`;
+const chCard=({m,l})=>{const rd=m.comp==="league"?`Round ${m.round} · الجولة ${m.round}`:CMP(m).full.join(" · ");
   const st=m.status==="played"&&m.score?`<b><bdi dir="ltr">${m.score[0]}-${m.score[1]}</bdi></b> played · لُعبت`:m.status==="postponed"?"<b>Postponed</b> · مؤجلة":`<b>${esc(dd(m.date)[0])}</b>${m.time?` · ${esc(m.time)}`:""}`;
   return `<div class="chm" style="--c1:${CC0[m.home]||"#2c3e50"};--c2:${CC0[m.away]||"#34495e"}"><div class="hd"><span class="rb">${rd}</span><span class="crest"><img src="${LOGO(m.home)}" alt=""></span><div class="chv"><b>${esc(TN(m.home))} v ${esc(TN(m.away))}</b><span>${esc(m.home)} ضد ${esc(m.away)}</span></div><span class="crest"><img src="${LOGO(m.away)}" alt=""></span></div><ol>${l.map(({c},i)=>{const f=FN[c.field]||[c.field,c.field],fr=two(c.from),to=two(c.to),pp=/postpon|مؤجل|not set|لم ي/i.test(to[0]+to[1]);
   return `<li class="${i===l.length-1?"last ":""}${pp?"pp":""}"><span class="ic"><svg viewBox="0 0 24 24">${ICO[c.field]||ICO.status}</svg></span><div><div class="lb">${f[0]}<span>· ${f[1]}</span></div><div class="fl"><span class="o">${esc(fr[0])}</span><span class="ar2">→</span><span class="n">${esc(to[0])}</span></div></div></li>`;}).join("")}</ol><div class="ft"><span>${l.length} change${l.length>1?"s":""} · ${l.length} تعديل</span><span>Now · الآن: ${st}</span></div></div>`;};
@@ -776,15 +777,15 @@ if(mio)mio.observe(kmap);else kmap.classList.add("go");
   return `<svg viewBox="0 0 140 140"><polygon points="70,4 132,38 132,102 70,136 8,102 8,38" fill="none" stroke="${c}" stroke-width="3.2" stroke-linejoin="round" ${st}/><polygon points="70,13 124,43 124,97 70,127 16,97 16,43" fill="none" stroke="${c}" stroke-width="1.1" ${st}/>
    <text x="70" y="34" font-size="9" font-weight="800" letter-spacing="2" fill="${c}" text-anchor="middle" font-family="var(--dinc)">${top}</text><text x="70" y="114" font-size="8" font-weight="700" letter-spacing="1.6" fill="${c}" text-anchor="middle" font-family="var(--dinc)">${bot}</text></svg>`;};
  const trips=t=>{const hv=L.clubs[t]&&L.clubs[t].home,h=LLv(hv);
-  return S.matches.filter(m=>m.away===t&&m.status!=="postponed").sort((a,b)=>a.date<b.date?-1:1).map((m,i)=>{
+  return S.matches.filter(m=>(m.away===t||(m.neutral&&m.home===t))&&m.status!=="postponed").sort((a,b)=>a.date<b.date?-1:1).map((m,i)=>{
    const v=m.venue||(L.clubs[m.home]||{}).home,ll=LLv(v),km=h&&ll?Math.round(hav2(h,ll)):null;
-   const r=m.status==="played"&&m.score?(m.score[1]>m.score[0]?"W":m.score[1]===m.score[0]?"D":"L"):null;
+   const sc=m.status==="played"&&m.score?(m.away===t?m.score:[m.score[1],m.score[0]]):null,r=sc?(sc[1]>sc[0]?"W":sc[1]===sc[0]?"D":"L"):null;
    const ce=(cityEn(v)||"").toUpperCase(),ca=city(v)||"";
-   return {m,v,km,r,ce,ca,id:hsh(t+m.date+m.home)};});};
- const stamp=(x,i)=>{const sh=x.id%3,rot=((x.id%23)-11)*1.4,c=x.r?INK[x.r]:"#a69c82",[dE]=dd(x.m.date),cup=x.m.comp==="cup";
-  const top=esc((x.ce||x.ca||"AWAY")+(cup?" · CUP":"")),bot=x.r?`${RL[x.r][1]} · ${dE.toUpperCase()}`:`${dE.toUpperCase()}`;
-  const inner=x.r?`<span class="ct">${esc(x.m.home)}</span><span class="sc">${x.m.score[1]}-${x.m.score[0]}</span><span class="dt">${RL[x.r][0]}${cup?" · الكأس":""}</span>${x.km!=null?`<span class="km">${x.km.toLocaleString("en")} كم</span>`:""}`
-   :`<span class="ct">${esc(x.m.home)}</span><span class="sc">بانتظار الختم</span><span class="dt">${dd(x.m.date)[1]}</span>${x.km!=null?`<span class="km">${x.km.toLocaleString("en")} كم${x.m.weather&&WX[x.m.weather.c]?` · ${x.m.weather.t}° ${WX[x.m.weather.c][1]}`:""}</span>`:""}`;
+   return {m,t,v,km,r,ce,ca,id:hsh(t+m.date+m.home)};});};
+ const stamp=(x,i)=>{const sh=x.id%3,rot=((x.id%23)-11)*1.4,c=x.r?INK[x.r]:"#a69c82",[dE]=dd(x.m.date),cup=x.m.comp!=="league",ct=cup?CMP(x.m):null;
+  const top=esc((x.ce||x.ca||"AWAY")+(cup?" · "+ct.tag:"")),bot=x.r?`${RL[x.r][1]} · ${dE.toUpperCase()}`:`${dE.toUpperCase()}`;
+  const inner=x.r?`<span class="ct">${esc(x.m.home===x.t?x.m.away:x.m.home)}</span><span class="sc">${x.m.away===x.t?x.m.score[1]+"-"+x.m.score[0]:x.m.score[0]+"-"+x.m.score[1]}</span><span class="dt">${RL[x.r][0]}${cup?" · "+ct.shortAr:""}</span>${x.km!=null?`<span class="km">${x.km.toLocaleString("en")} كم</span>`:""}`
+   :`<span class="ct">${esc(x.m.home===x.t?x.m.away:x.m.home)}</span><span class="sc">بانتظار الختم</span><span class="dt">${dd(x.m.date)[1]}</span>${x.km!=null?`<span class="km">${x.km.toLocaleString("en")} كم${x.m.weather&&WX[x.m.weather.c]?` · ${x.m.weather.t}° ${WX[x.m.weather.c][1]}`:""}</span>`:""}`;
   return `<div class="stp ${x.r?"ink":"wait"}" style="--r:${rot.toFixed(1)}deg;color:${c};transform:rotate(${rot.toFixed(1)}deg)" title="${esc(x.m.home)} × ${esc(x.m.away)} · ${esc(x.m.venue||"")}">${stampSVG(x.id,sh,c,top,esc(bot),!x.r)}<div class="in">${inner}</div></div>`;};
  const mrz=t=>("P<SAU"+String(TN(t)).toUpperCase().replace(/[^A-Z]/g,"<")+"<<"+LN.short+"<"+S.label[0].replace(/\D/g,"")).padEnd(44,"<").slice(0,44);
  let club=(rows[0]&&rows[0][0])||Object.keys(L.clubs)[0],sp=0;

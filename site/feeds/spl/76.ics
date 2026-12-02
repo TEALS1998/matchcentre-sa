@@ -28,8 +28,8 @@ DTEND:20260817T181500Z
 SUMMARY:الطائي 0–5 القادسية
 LOCATION:استاد الأمير عبدالعزيز بن مساعد بن 
  جلوي (حائل)
-DESCRIPTION:كأس خادم الحرمين الشريفين\nضد الط
- ائي · خارج أرضنا
+DESCRIPTION:كأس خادم الحرمين الشريفين · دور ا
+ لـ32\nضد الطائي · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -106,6 +106,18 @@ DESCRIPTION:دوري روشن · الجولة 7\nضد الاتفاق ·
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:acle-2026-09-14-AlQadsia-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20260914T181500Z
+DTEND:20260914T201500Z
+SUMMARY:القادسية 2–1 الوصل الإماراتي
+LOCATION:استاد الأمير محمد بن فهد (الدمام)
+DESCRIPTION:دوري أبطال آسيا للنخبة · الجولة 1\n
+ ضد الوصل الإماراتي · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:m33073-spl@match-centre
 DTSTAMP:20261202T000000Z
 SEQUENCE:1
@@ -117,6 +129,18 @@ DESCRIPTION:دوري روشن · الجولة 8\nضد الخلود · خ
  ارج أرضنا\nتعديل 2026-08-23: الجولة 8، من الخم
  يس 17 إلى السبت 19 سبتمبر ← الجولة 8، من ال
  جمعة 9 إلى الأحد 11 أكتوبر
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:acle-2026-10-12-Pakhtako-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20261012T134500Z
+DTEND:20261012T154500Z
+SUMMARY:باختاكور الأوزبكي 1–1 القادسية
+LOCATION:استاد باختاكور المركزي (طشقند)
+DESCRIPTION:دوري أبطال آسيا للنخبة · الجولة 2\n
+ ضد باختاكور الأوزبكي · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -160,6 +184,18 @@ DESCRIPTION:دوري روشن · الجولة 11\nضد الهلال · ع
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:acle-2026-10-26-AlQadsia-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20261026T181500Z
+DTEND:20261026T201500Z
+SUMMARY:القادسية 1–1 السد القطري
+LOCATION:استاد الأمير محمد بن فهد (الدمام)
+DESCRIPTION:دوري أبطال آسيا للنخبة · الجولة 3\n
+ ضد السد القطري · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:m33108-spl@match-centre
 DTSTAMP:20261202T000000Z
 SEQUENCE:0
@@ -169,6 +205,30 @@ SUMMARY:الرياض 0–6 القادسية
 LOCATION:اس اتش جي ارينا (الرياض)
 DESCRIPTION:دوري روشن · الجولة 12\nضد الرياض · خ
  ارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:acle-2026-11-02-AlGharaf-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20261102T181500Z
+DTEND:20261102T201500Z
+SUMMARY:الغرافة القطري 0–5 القادسية
+LOCATION:استاد ثاني بن جاسم (الدوحة)
+DESCRIPTION:دوري أبطال آسيا للنخبة · الجولة 4\n
+ ضد الغرافة القطري · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:acle-2026-11-24-ShababAl-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20261124T160000Z
+DTEND:20261124T180000Z
+SUMMARY:شباب الأهلي الإماراتي 1–5 القادسية
+LOCATION:استاد راشد (دبي)
+DESCRIPTION:دوري أبطال آسيا للنخبة · الجولة 5\n
+ ضد شباب الأهلي الإماراتي · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -197,6 +257,18 @@ DESCRIPTION:دوري روشن · الجولة 14\nضد النصر · خا
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:acle-2026-12-07-AlQadsia-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20261207T160000Z
+DTEND:20261207T180000Z
+SUMMARY:القادسية × الشمال القطري
+LOCATION:استاد الأمير محمد بن فهد (الدمام)
+DESCRIPTION:دوري أبطال آسيا للنخبة · الجولة 6\n
+ ضد الشمال القطري · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:m33136-spl@match-centre
 DTSTAMP:20261202T000000Z
 SEQUENCE:0
@@ -218,6 +290,18 @@ SUMMARY:الحزم × القادسية
 LOCATION:ملعب نادي الحزم (الرس)
 DESCRIPTION:دوري روشن · الجولة 16\nضد الحزم · خا
  رج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:super-2026-12-19-AlQadsia-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20261219T170000Z
+DTEND:20261219T190000Z
+SUMMARY:القادسية × الأهلي
+LOCATION:استاد جابر الدولي (الكويت)
+DESCRIPTION:كأس السوبر السعودي · نصف النهائي\n
+ ضد الأهلي · ملعب محايد
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -252,8 +336,8 @@ DTSTART:20270112T170000Z
 DTEND:20270112T190000Z
 SUMMARY:القادسية × نيوم
 LOCATION:استاد الأمير محمد بن فهد (الدمام)
-DESCRIPTION:كأس خادم الحرمين الشريفين\nضد نيو
- م · على أرضنا
+DESCRIPTION:كأس خادم الحرمين الشريفين · دور ا
+ لـ16\nضد نيوم · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -291,6 +375,30 @@ SUMMARY:الفيصلي × القادسية
 LOCATION:مدينة المجمعة الرياضية (المجمعة)
 DESCRIPTION:دوري روشن · الجولة 21\nضد الفيصلي · 
  خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:acle-2027-02-08-AlAin-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270208T160000Z
+DTEND:20270208T180000Z
+SUMMARY:العين الاماراتي × القادسية
+LOCATION:استاد هزاع بن زايد (العين)
+DESCRIPTION:دوري أبطال آسيا للنخبة · الجولة 7\n
+ ضد العين الاماراتي · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:acle-2027-02-15-AlQadsia-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270215T181500Z
+DTEND:20270215T201500Z
+SUMMARY:القادسية × نيفتشي الأوزبكي
+LOCATION:استاد الأمير محمد بن فهد (الدمام)
+DESCRIPTION:دوري أبطال آسيا للنخبة · الجولة 8\n
+ ضد نيفتشي الأوزبكي · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

@@ -28,8 +28,8 @@ DTSTART:20260819T163000Z
 DTEND:20260819T183000Z
 SUMMARY:جدة 0–5 الخلود
 LOCATION:ملعب نادي جدة (جدة)
-DESCRIPTION:كأس خادم الحرمين الشريفين\nضد جدة 
- · خارج أرضنا
+DESCRIPTION:كأس خادم الحرمين الشريفين · دور ا
+ لـ32\nضد جدة · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -227,6 +227,18 @@ DESCRIPTION:دوري روشن · الجولة 16\nضد الفتح · خا
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:super-2026-12-20-AlNassr-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20261220T170000Z
+DTEND:20261220T190000Z
+SUMMARY:النصر × الخلود
+LOCATION:استاد جابر الدولي (الكويت)
+DESCRIPTION:كأس السوبر السعودي · نصف النهائي\n
+ ضد النصر · ملعب محايد
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:m33151-spl@match-centre
 DTSTAMP:20261202T000000Z
 SEQUENCE:0
@@ -258,8 +270,8 @@ DTSTART:20270111T170000Z
 DTEND:20270111T190000Z
 SUMMARY:النصر × الخلود
 LOCATION:الأول بارك (الرياض)
-DESCRIPTION:كأس خادم الحرمين الشريفين\nضد الن
- صر · خارج أرضنا
+DESCRIPTION:كأس خادم الحرمين الشريفين · دور ا
+ لـ16\nضد النصر · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

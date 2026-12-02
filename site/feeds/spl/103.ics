@@ -29,8 +29,8 @@ DTEND:20260818T181500Z
 SUMMARY:النجمة 0–3 الاتحاد
 LOCATION:استاد مدينة الملك عبدالله الرياضية
   (بريدة)
-DESCRIPTION:كأس خادم الحرمين الشريفين\nضد الن
- جمة · خارج أرضنا
+DESCRIPTION:كأس خادم الحرمين الشريفين · دور ا
+ لـ32\nضد النجمة · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -109,6 +109,18 @@ DESCRIPTION:دوري روشن · الجولة 7\nضد الفيصلي ·
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:acle-2026-09-14-AlShamal-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20260914T160000Z
+DTEND:20260914T180000Z
+SUMMARY:الشمال القطري 1–1 الاتحاد
+LOCATION:استاد البيت (الخور)
+DESCRIPTION:دوري أبطال آسيا للنخبة · الجولة 1\n
+ ضد الشمال القطري · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:m33072-spl@match-centre
 DTSTAMP:20261202T000000Z
 SEQUENCE:1
@@ -120,6 +132,19 @@ DESCRIPTION:دوري روشن · الجولة 8\nضد الهلال · خ
  ارج أرضنا\nتعديل 2026-08-23: الجولة 8، من الخم
  يس 17 إلى السبت 19 سبتمبر ← الجولة 8، من ال
  جمعة 9 إلى الأحد 11 أكتوبر
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:acle-2026-10-13-AlIttiha-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20261013T181500Z
+DTEND:20261013T201500Z
+SUMMARY:الاتحاد 1–2 شباب الأهلي الإماراتي
+LOCATION:ملعب الإنماء بمدينة الملك عبدالله 
+ الرياضية (جدة)
+DESCRIPTION:دوري أبطال آسيا للنخبة · الجولة 2\n
+ ضد شباب الأهلي الإماراتي · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -150,6 +175,18 @@ DESCRIPTION:دوري روشن · الجولة 11\nضد الدرعية ·
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:acle-2026-10-26-NeftchiF-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20261026T134500Z
+DTEND:20261026T154500Z
+SUMMARY:نيفتشي الأوزبكي 1–2 الاتحاد
+LOCATION:استاد الاستقلال (فيرجانا)
+DESCRIPTION:دوري أبطال آسيا للنخبة · الجولة 3\n
+ ضد نيفتشي الأوزبكي · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:m33103-spl@match-centre
 DTSTAMP:20261202T000000Z
 SEQUENCE:0
@@ -160,6 +197,32 @@ LOCATION:استاد مدينة الأمير سلطان بن عبدالع
  زيز الرياضية (أبها)
 DESCRIPTION:دوري روشن · الجولة 12\nضد أبها · خار
  ج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:acle-2026-11-02-AlIttiha-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20261102T181500Z
+DTEND:20261102T201500Z
+SUMMARY:الاتحاد 1–4 العين الاماراتي
+LOCATION:ملعب الإنماء بمدينة الملك عبدالله 
+ الرياضية (جدة)
+DESCRIPTION:دوري أبطال آسيا للنخبة · الجولة 4\n
+ ضد العين الاماراتي · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:acle-2026-11-23-AlIttiha-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20261123T181500Z
+DTEND:20261123T201500Z
+SUMMARY:الاتحاد 2–0 باختاكور الأوزبكي
+LOCATION:ملعب الإنماء بمدينة الملك عبدالله 
+ الرياضية (جدة)
+DESCRIPTION:دوري أبطال آسيا للنخبة · الجولة 5\n
+ ضد باختاكور الأوزبكي · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -187,6 +250,18 @@ SUMMARY:الخليج × الاتحاد
 LOCATION:استاد الأمير محمد بن فهد (الدمام)
 DESCRIPTION:دوري روشن · الجولة 14\nضد الخليج · خ
  ارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:acle-2026-12-07-AlWasl-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20261207T160000Z
+DTEND:20261207T180000Z
+SUMMARY:الوصل الإماراتي × الاتحاد
+LOCATION:استاد زعبيل (دبي)
+DESCRIPTION:دوري أبطال آسيا للنخبة · الجولة 6\n
+ ضد الوصل الإماراتي · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -267,10 +342,10 @@ DTEND:20270112T155000Z
 SUMMARY:الجبلين × الاتحاد
 LOCATION:استاد الأمير عبدالعزيز بن مساعد بن 
  جلوي (حائل)
-DESCRIPTION:كأس خادم الحرمين الشريفين\nضد الج
- بلين · خارج أرضنا\nتعديل undefined: دور الـ16،
-  من الاثنين 30 نوفمبر إلى الثلاثاء 1 ديسم
- بر ← الثلاثاء 12 يناير 16:50
+DESCRIPTION:كأس خادم الحرمين الشريفين · دور ا
+ لـ16\nضد الجبلين · خارج أرضنا\nتعديل undefined
+ : دور الـ16، من الاثنين 30 نوفمبر إلى الثل
+ اثاء 1 ديسمبر ← الثلاثاء 12 يناير 16:50
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -309,6 +384,31 @@ LOCATION:مدينة الأمير عبدالله الفيصل الرياض
  ية (جدة)
 DESCRIPTION:دوري روشن · الجولة 21\nضد الفتح · عل
  ى أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:acle-2027-02-08-AlIttiha-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270208T181500Z
+DTEND:20270208T201500Z
+SUMMARY:الاتحاد × الغرافة القطري
+LOCATION:ملعب الإنماء بمدينة الملك عبدالله 
+ الرياضية (جدة)
+DESCRIPTION:دوري أبطال آسيا للنخبة · الجولة 7\n
+ ضد الغرافة القطري · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:acle-2027-02-15-AlSadd-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270215T181500Z
+DTEND:20270215T201500Z
+SUMMARY:السد القطري × الاتحاد
+LOCATION:استاد جاسم بن حمد (الدوحة)
+DESCRIPTION:دوري أبطال آسيا للنخبة · الجولة 8\n
+ ضد السد القطري · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

@@ -27,8 +27,8 @@ DTSTART:20260819T161500Z
 DTEND:20260819T181500Z
 SUMMARY:ضمك 0–3 التعاون
 LOCATION:ملعب نادي ضمك (خميس مشيط)
-DESCRIPTION:كأس خادم الحرمين الشريفين\nضد ضمك 
- · خارج أرضنا
+DESCRIPTION:كأس خادم الحرمين الشريفين · دور ا
+ لـ32\nضد ضمك · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -104,6 +104,18 @@ DESCRIPTION:دوري روشن · الجولة 7\nضد الهلال · ع
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:acl2-2026-09-16-AlNahda-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20260916T160000Z
+DTEND:20260916T180000Z
+SUMMARY:النهضة العماني 1–1 التعاون
+LOCATION:مجمع السلطان قابوس الرياضي (مسقط)
+DESCRIPTION:دوري أبطال آسيا 2 · الجولة 1\nضد الن
+ هضة العماني · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:m33075-spl@match-centre
 DTSTAMP:20261202T000000Z
 SEQUENCE:1
@@ -115,6 +127,18 @@ DESCRIPTION:دوري روشن · الجولة 8\nضد الشباب · خ
  ارج أرضنا\nتعديل 2026-08-23: الجولة 8، من الخم
  يس 17 إلى السبت 19 سبتمبر ← الجولة 8، من ال
  جمعة 9 إلى الأحد 11 أكتوبر
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:acl2-2026-10-14-AlTaawou-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20261014T160000Z
+DTEND:20261014T180000Z
+SUMMARY:التعاون 2–1 الريان القطري
+LOCATION:ملعب نادي التعاون (بريدة)
+DESCRIPTION:دوري أبطال آسيا 2 · الجولة 2\nضد الر
+ يان القطري · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -158,6 +182,18 @@ DESCRIPTION:دوري روشن · الجولة 11\nضد الرياض · خ
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:acl2-2026-10-28-AlFaisal-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20261028T181500Z
+DTEND:20261028T201500Z
+SUMMARY:الفيصلي الأردني 0–2 التعاون
+LOCATION:استاد عمان الدولي (عمان)
+DESCRIPTION:دوري أبطال آسيا 2 · الجولة 3\nضد الف
+ يصلي الأردني · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:m33110-spl@match-centre
 DTSTAMP:20261202T000000Z
 SEQUENCE:0
@@ -167,6 +203,31 @@ SUMMARY:التعاون 1–1 الاتفاق
 LOCATION:ملعب نادي التعاون (بريدة)
 DESCRIPTION:دوري روشن · الجولة 12\nضد الاتفاق · 
  على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:acl2-2026-11-04-AlTaawou-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20261104T181500Z
+DTEND:20261104T201500Z
+SUMMARY:التعاون 3–1 الفيصلي الأردني
+LOCATION:ملعب نادي التعاون (بريدة)
+DESCRIPTION:دوري أبطال آسيا 2 · الجولة 4\nضد الف
+ يصلي الأردني · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:acl2-2026-11-25-AlTaawou-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20261125T181500Z
+DTEND:20261125T201500Z
+SUMMARY:التعاون 0–0 النهضة العماني
+LOCATION:استاد مدينة الملك عبدالله الرياضية
+  (بريدة)
+DESCRIPTION:دوري أبطال آسيا 2 · الجولة 5\nضد الن
+ هضة العماني · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -195,6 +256,18 @@ LOCATION:استاد مدينة الملك عبدالله الرياضية
   (بريدة)
 DESCRIPTION:دوري روشن · الجولة 14\nضد أبها · على
   أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:acl2-2026-12-09-AlRayyan-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20261209T160000Z
+DTEND:20261209T180000Z
+SUMMARY:الريان القطري × التعاون
+LOCATION:استاد أحمد بن علي (الريان)
+DESCRIPTION:دوري أبطال آسيا 2 · الجولة 6\nضد الر
+ يان القطري · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -255,10 +328,10 @@ DTSTART:20270111T170000Z
 DTEND:20270111T190000Z
 SUMMARY:التعاون × الوحدة
 LOCATION:ملعب نادي التعاون (بريدة)
-DESCRIPTION:كأس خادم الحرمين الشريفين\nضد الو
- حدة · على أرضنا\nتعديل undefined: دور الـ16، م
- ن الاثنين 30 نوفمبر إلى الثلاثاء 1 ديسمبر
-  ← الاثنين 11 يناير 20:00
+DESCRIPTION:كأس خادم الحرمين الشريفين · دور ا
+ لـ16\nضد الوحدة · على أرضنا\nتعديل undefined: د
+ ور الـ16، من الاثنين 30 نوفمبر إلى الثلاث
+ اء 1 ديسمبر ← الاثنين 11 يناير 20:00
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

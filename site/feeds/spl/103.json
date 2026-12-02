@@ -156,6 +156,23 @@
    "changes": []
   },
   {
+   "id": "acle-2026-09-14-AlShamal",
+   "comp": "acle",
+   "round": 1,
+   "date": "2026-09-14",
+   "time": "19:00",
+   "home": "الشمال القطري",
+   "away": "الاتحاد",
+   "venue": "استاد البيت (الخور)",
+   "venueEn": "Al Bayt Stadium, Al Khor",
+   "status": "played",
+   "score": [
+    1,
+    1
+   ],
+   "changes": []
+  },
+  {
    "id": "m33072",
    "comp": "league",
    "round": 8,
@@ -178,6 +195,23 @@
      "at": "2026-08-23"
     }
    ]
+  },
+  {
+   "id": "acle-2026-10-13-AlIttiha",
+   "comp": "acle",
+   "round": 2,
+   "date": "2026-10-13",
+   "time": "21:15",
+   "home": "الاتحاد",
+   "away": "شباب الأهلي الإماراتي",
+   "venue": "ملعب الإنماء بمدينة الملك عبدالله الرياضية (جدة)",
+   "venueEn": "Alinma Stadium, King Abdullah Sports City, Jeddah",
+   "status": "played",
+   "score": [
+    1,
+    2
+   ],
+   "changes": []
   },
   {
    "id": "m33086",
@@ -221,6 +255,23 @@
    "changes": []
   },
   {
+   "id": "acle-2026-10-26-NeftchiF",
+   "comp": "acle",
+   "round": 3,
+   "date": "2026-10-26",
+   "time": "16:45",
+   "home": "نيفتشي الأوزبكي",
+   "away": "الاتحاد",
+   "venue": "استاد الاستقلال (فيرجانا)",
+   "venueEn": "Istiqlol Stadium, Fergana",
+   "status": "played",
+   "score": [
+    1,
+    2
+   ],
+   "changes": []
+  },
+  {
    "id": "m33103",
    "comp": "league",
    "round": 12,
@@ -234,6 +285,40 @@
    "score": [
     1,
     1
+   ],
+   "changes": []
+  },
+  {
+   "id": "acle-2026-11-02-AlIttiha",
+   "comp": "acle",
+   "round": 4,
+   "date": "2026-11-02",
+   "time": "21:15",
+   "home": "الاتحاد",
+   "away": "العين الاماراتي",
+   "venue": "ملعب الإنماء بمدينة الملك عبدالله الرياضية (جدة)",
+   "venueEn": "Alinma Stadium, King Abdullah Sports City, Jeddah",
+   "status": "played",
+   "score": [
+    1,
+    4
+   ],
+   "changes": []
+  },
+  {
+   "id": "acle-2026-11-23-AlIttiha",
+   "comp": "acle",
+   "round": 5,
+   "date": "2026-11-23",
+   "time": "21:15",
+   "home": "الاتحاد",
+   "away": "باختاكور الأوزبكي",
+   "venue": "ملعب الإنماء بمدينة الملك عبدالله الرياضية (جدة)",
+   "venueEn": "Alinma Stadium, King Abdullah Sports City, Jeddah",
+   "status": "played",
+   "score": [
+    2,
+    0
    ],
    "changes": []
   },
@@ -271,6 +356,20 @@
    "away": "الاتحاد",
    "venue": "استاد الأمير محمد بن فهد (الدمام)",
    "venueEn": "Prince Mohamed bin Fahd Stadium, Dammam",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
+  },
+  {
+   "id": "acle-2026-12-07-AlWasl",
+   "comp": "acle",
+   "round": 6,
+   "date": "2026-12-07",
+   "time": "19:00",
+   "home": "الوصل الإماراتي",
+   "away": "الاتحاد",
+   "venue": "استاد زعبيل (دبي)",
+   "venueEn": "Zabeel Stadium, Dubai",
    "status": "upcoming",
    "score": null,
    "changes": []
@@ -422,6 +521,34 @@
    "away": "الفتح",
    "venue": "مدينة الأمير عبدالله الفيصل الرياضية (جدة)",
    "venueEn": "Prince Abdullah Al-Faisal Sports City, Jeddah",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
+  },
+  {
+   "id": "acle-2027-02-08-AlIttiha",
+   "comp": "acle",
+   "round": 7,
+   "date": "2027-02-08",
+   "time": "21:15",
+   "home": "الاتحاد",
+   "away": "الغرافة القطري",
+   "venue": "ملعب الإنماء بمدينة الملك عبدالله الرياضية (جدة)",
+   "venueEn": "Alinma Stadium, King Abdullah Sports City, Jeddah",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
+  },
+  {
+   "id": "acle-2027-02-15-AlSadd",
+   "comp": "acle",
+   "round": 8,
+   "date": "2027-02-15",
+   "time": "21:15",
+   "home": "السد القطري",
+   "away": "الاتحاد",
+   "venue": "استاد جاسم بن حمد (الدوحة)",
+   "venueEn": "Jassim bin Hamad Stadium, Doha",
    "status": "upcoming",
    "score": null,
    "changes": []

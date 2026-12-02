@@ -3416,7 +3416,13 @@ window.LEAGUE_DATA = {
      "score": [
       1,
       1
-     ]
+     ],
+     "weather": {
+      "t": 34,
+      "c": "clear",
+      "src": "observed",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acle-2026-09-14-AlAhli",
@@ -3432,7 +3438,13 @@ window.LEAGUE_DATA = {
      "score": [
       1,
       1
-     ]
+     ],
+     "weather": {
+      "t": 34,
+      "c": "clear",
+      "src": "observed",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acle-2026-09-14-AlQadsia",
@@ -3448,7 +3460,13 @@ window.LEAGUE_DATA = {
      "score": [
       2,
       1
-     ]
+     ],
+     "weather": {
+      "t": 34,
+      "c": "clear",
+      "src": "observed",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acle-2026-09-15-AlAin",
@@ -3464,7 +3482,13 @@ window.LEAGUE_DATA = {
      "score": [
       4,
       0
-     ]
+     ],
+     "weather": {
+      "t": 35,
+      "c": "partly",
+      "src": "observed",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acle-2026-09-15-AlHilal",
@@ -3480,7 +3504,13 @@ window.LEAGUE_DATA = {
      "score": [
       2,
       1
-     ]
+     ],
+     "weather": {
+      "t": 36,
+      "c": "clear",
+      "src": "observed",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acl2-2026-09-16-AlNahda",
@@ -3496,7 +3526,13 @@ window.LEAGUE_DATA = {
      "score": [
       1,
       1
-     ]
+     ],
+     "weather": {
+      "t": 34,
+      "c": "partly",
+      "src": "observed",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "m33073",
@@ -3824,7 +3860,13 @@ window.LEAGUE_DATA = {
      "score": [
       1,
       1
-     ]
+     ],
+     "weather": {
+      "t": 16,
+      "c": "partly",
+      "src": "observed",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acle-2026-10-12-AlWasl",
@@ -3840,7 +3882,13 @@ window.LEAGUE_DATA = {
      "score": [
       1,
       3
-     ]
+     ],
+     "weather": {
+      "t": 32,
+      "c": "clear",
+      "src": "observed",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acle-2026-10-12-AlNassr",
@@ -3856,7 +3904,13 @@ window.LEAGUE_DATA = {
      "score": [
       3,
       1
-     ]
+     ],
+     "weather": {
+      "t": 32,
+      "c": "clear",
+      "src": "observed",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acle-2026-10-13-AlSadd",
@@ -3872,7 +3926,13 @@ window.LEAGUE_DATA = {
      "score": [
       0,
       2
-     ]
+     ],
+     "weather": {
+      "t": 32,
+      "c": "cloud",
+      "src": "observed",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acle-2026-10-13-AlIttiha",
@@ -3888,7 +3948,13 @@ window.LEAGUE_DATA = {
      "score": [
       1,
       2
-     ]
+     ],
+     "weather": {
+      "t": 31,
+      "c": "clear",
+      "src": "observed",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acl2-2026-10-14-AlTaawou",
@@ -3904,7 +3970,13 @@ window.LEAGUE_DATA = {
      "score": [
       2,
       1
-     ]
+     ],
+     "weather": {
+      "t": 33,
+      "c": "partly",
+      "src": "observed",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "m33080",
@@ -4689,7 +4761,13 @@ window.LEAGUE_DATA = {
      "score": [
       1,
       2
-     ]
+     ],
+     "weather": {
+      "t": 13,
+      "c": "partly",
+      "src": "observed",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acle-2026-10-26-AlAhli",
@@ -4705,7 +4783,13 @@ window.LEAGUE_DATA = {
      "score": [
       2,
       1
-     ]
+     ],
+     "weather": {
+      "t": 32,
+      "c": "clear",
+      "src": "observed",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acle-2026-10-26-AlQadsia",
@@ -4721,7 +4805,13 @@ window.LEAGUE_DATA = {
      "score": [
       1,
       1
-     ]
+     ],
+     "weather": {
+      "t": 31,
+      "c": "partly",
+      "src": "observed",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "m33067",
@@ -4790,7 +4880,13 @@ window.LEAGUE_DATA = {
      "score": [
       3,
       1
-     ]
+     ],
+     "weather": {
+      "t": 30,
+      "c": "clear",
+      "src": "observed",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acl2-2026-10-28-AlFaisal",
@@ -4806,7 +4902,13 @@ window.LEAGUE_DATA = {
      "score": [
       0,
       2
-     ]
+     ],
+     "weather": {
+      "t": 16,
+      "c": "clear",
+      "src": "observed",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "m33106",
@@ -5029,7 +5131,13 @@ window.LEAGUE_DATA = {
      "score": [
       2,
       6
-     ]
+     ],
+     "weather": {
+      "t": 18,
+      "c": "sun",
+      "src": "observed",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acle-2026-11-02-AlSadd",
@@ -5045,7 +5153,13 @@ window.LEAGUE_DATA = {
      "score": [
       0,
       0
-     ]
+     ],
+     "weather": {
+      "t": 31,
+      "c": "clear",
+      "src": "observed",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acle-2026-11-02-AlIttiha",
@@ -5061,7 +5175,13 @@ window.LEAGUE_DATA = {
      "score": [
       1,
       4
-     ]
+     ],
+     "weather": {
+      "t": 30,
+      "c": "clear",
+      "src": "observed",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acle-2026-11-02-AlGharaf",
@@ -5077,7 +5197,13 @@ window.LEAGUE_DATA = {
      "score": [
       0,
       5
-     ]
+     ],
+     "weather": {
+      "t": 30,
+      "c": "clear",
+      "src": "observed",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acle-2026-11-03-AlHilal",
@@ -5093,7 +5219,13 @@ window.LEAGUE_DATA = {
      "score": [
       2,
       0
-     ]
+     ],
+     "weather": {
+      "t": 30,
+      "c": "clear",
+      "src": "observed",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acl2-2026-11-04-AlTaawou",
@@ -5109,7 +5241,13 @@ window.LEAGUE_DATA = {
      "score": [
       3,
       1
-     ]
+     ],
+     "weather": {
+      "t": 27,
+      "c": "clear",
+      "src": "observed",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "m33076",
@@ -5192,7 +5330,13 @@ window.LEAGUE_DATA = {
      "score": [
       2,
       2
-     ]
+     ],
+     "weather": {
+      "t": 11,
+      "c": "cloud",
+      "src": "observed",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acle-2026-11-23-AlShamal",
@@ -5208,7 +5352,13 @@ window.LEAGUE_DATA = {
      "score": [
       3,
       2
-     ]
+     ],
+     "weather": {
+      "t": 25,
+      "c": "clear",
+      "src": "observed",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acle-2026-11-23-AlIttiha",
@@ -5224,7 +5374,13 @@ window.LEAGUE_DATA = {
      "score": [
       2,
       0
-     ]
+     ],
+     "weather": {
+      "t": 29,
+      "c": "clear",
+      "src": "observed",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acle-2026-11-24-ShababAl",
@@ -5240,7 +5396,13 @@ window.LEAGUE_DATA = {
      "score": [
       1,
       5
-     ]
+     ],
+     "weather": {
+      "t": 27,
+      "c": "clear",
+      "src": "observed",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acle-2026-11-24-AlNassr",
@@ -5256,7 +5418,13 @@ window.LEAGUE_DATA = {
      "score": [
       2,
       1
-     ]
+     ],
+     "weather": {
+      "t": 22,
+      "c": "clear",
+      "src": "observed",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acl2-2026-11-25-AlTaawou",
@@ -5272,7 +5440,13 @@ window.LEAGUE_DATA = {
      "score": [
       0,
       0
-     ]
+     ],
+     "weather": {
+      "t": 22,
+      "c": "clear",
+      "src": "observed",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "m33115",
@@ -5959,7 +6133,13 @@ window.LEAGUE_DATA = {
      "away": "الاتحاد",
      "venue": "استاد زعبيل (دبي)",
      "status": "upcoming",
-     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026"
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "weather": {
+      "t": 26,
+      "c": "partly",
+      "src": "forecast",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acle-2026-12-07-AlQadsia",
@@ -5971,7 +6151,13 @@ window.LEAGUE_DATA = {
      "away": "الشمال القطري",
      "venue": "استاد الأمير محمد بن فهد (الدمام)",
      "status": "upcoming",
-     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026"
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "weather": {
+      "t": 22,
+      "c": "partly",
+      "src": "forecast",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acle-2026-12-07-AlHilal",
@@ -5983,7 +6169,13 @@ window.LEAGUE_DATA = {
      "away": "العين الاماراتي",
      "venue": "المملكة أرينا (الرياض)",
      "status": "upcoming",
-     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026"
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "weather": {
+      "t": 21,
+      "c": "clear",
+      "src": "forecast",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acle-2026-12-08-AlGharaf",
@@ -5995,7 +6187,13 @@ window.LEAGUE_DATA = {
      "away": "النصر",
      "venue": "استاد ثاني بن جاسم (الدوحة)",
      "status": "upcoming",
-     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026"
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "weather": {
+      "t": 23,
+      "c": "partly",
+      "src": "forecast",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acle-2026-12-08-AlAhli",
@@ -6007,7 +6205,13 @@ window.LEAGUE_DATA = {
      "away": "شباب الأهلي الإماراتي",
      "venue": "مدينة الأمير عبدالله الفيصل الرياضية (جدة)",
      "status": "upcoming",
-     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026"
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "weather": {
+      "t": 24,
+      "c": "partly",
+      "src": "forecast",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acl2-2026-12-09-AlRayyan",
@@ -6019,7 +6223,13 @@ window.LEAGUE_DATA = {
      "away": "التعاون",
      "venue": "استاد أحمد بن علي (الريان)",
      "status": "upcoming",
-     "src": "SAFF AFC Champions League Two 2026-27 page (saff.com.sa/championship.php?id=442), checked 2 Dec 2026"
+     "src": "SAFF AFC Champions League Two 2026-27 page (saff.com.sa/championship.php?id=442), checked 2 Dec 2026",
+     "weather": {
+      "t": 23,
+      "c": "clear",
+      "src": "forecast",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "m33130",
@@ -6392,7 +6602,13 @@ window.LEAGUE_DATA = {
      "venue": "استاد جابر الدولي (الكويت)",
      "status": "upcoming",
      "neutral": true,
-     "src": "SAFF Saudi Super Cup page (saff.com.sa/championship.php?id=455), checked 2 Dec 2026"
+     "src": "SAFF Saudi Super Cup page (saff.com.sa/championship.php?id=455), checked 2 Dec 2026",
+     "weather": {
+      "t": 12,
+      "c": "clear",
+      "src": "typical",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "super-2026-12-20-AlNassr",
@@ -6405,7 +6621,13 @@ window.LEAGUE_DATA = {
      "venue": "استاد جابر الدولي (الكويت)",
      "status": "upcoming",
      "neutral": true,
-     "src": "SAFF Saudi Super Cup page (saff.com.sa/championship.php?id=455), checked 2 Dec 2026"
+     "src": "SAFF Saudi Super Cup page (saff.com.sa/championship.php?id=455), checked 2 Dec 2026",
+     "weather": {
+      "t": 13,
+      "c": "clear",
+      "src": "typical",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "m33082",
@@ -6576,7 +6798,13 @@ window.LEAGUE_DATA = {
      "note": [
       "Matchday 3 game moved; SAFF now lists it on 27 Dec",
       "مباراة الجولة 3 تأجلت، والاتحاد يدرجها الآن في 27 ديسمبر"
-     ]
+     ],
+     "weather": {
+      "t": 20,
+      "c": "clear",
+      "src": "typical",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "m33149",
@@ -7694,7 +7922,13 @@ window.LEAGUE_DATA = {
      "away": "القادسية",
      "venue": "استاد هزاع بن زايد (العين)",
      "status": "upcoming",
-     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026"
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "weather": {
+      "t": 24,
+      "c": "clear",
+      "src": "typical",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acle-2027-02-08-AlNassr",
@@ -7706,7 +7940,13 @@ window.LEAGUE_DATA = {
      "away": "الشمال القطري",
      "venue": "الأول بارك (الرياض)",
      "status": "upcoming",
-     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026"
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "weather": {
+      "t": 21,
+      "c": "clear",
+      "src": "typical",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acle-2027-02-08-AlIttiha",
@@ -7718,7 +7958,13 @@ window.LEAGUE_DATA = {
      "away": "الغرافة القطري",
      "venue": "ملعب الإنماء بمدينة الملك عبدالله الرياضية (جدة)",
      "status": "upcoming",
-     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026"
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "weather": {
+      "t": 24,
+      "c": "clear",
+      "src": "typical",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acle-2027-02-09-NeftchiF",
@@ -7730,7 +7976,13 @@ window.LEAGUE_DATA = {
      "away": "الأهلي",
      "venue": "استاد الاستقلال (فيرجانا)",
      "status": "upcoming",
-     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026"
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "weather": {
+      "t": 5,
+      "c": "cloud",
+      "src": "typical",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acle-2027-02-09-AlWasl",
@@ -7742,7 +7994,13 @@ window.LEAGUE_DATA = {
      "away": "الهلال",
      "venue": "استاد زعبيل (دبي)",
      "status": "upcoming",
-     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026"
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "weather": {
+      "t": 22,
+      "c": "partly",
+      "src": "typical",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acle-2027-02-15-AlAhli",
@@ -7754,7 +8012,13 @@ window.LEAGUE_DATA = {
      "away": "العين الاماراتي",
      "venue": "ملعب الإنماء بمدينة الملك عبدالله الرياضية (جدة)",
      "status": "upcoming",
-     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026"
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "weather": {
+      "t": 26,
+      "c": "clear",
+      "src": "typical",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acle-2027-02-15-AlSadd",
@@ -7766,7 +8030,13 @@ window.LEAGUE_DATA = {
      "away": "الاتحاد",
      "venue": "استاد جاسم بن حمد (الدوحة)",
      "status": "upcoming",
-     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026"
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "weather": {
+      "t": 21,
+      "c": "clear",
+      "src": "typical",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acle-2027-02-15-ShababAl",
@@ -7778,7 +8048,13 @@ window.LEAGUE_DATA = {
      "away": "النصر",
      "venue": "استاد راشد (دبي)",
      "status": "upcoming",
-     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026"
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "weather": {
+      "t": 24,
+      "c": "clear",
+      "src": "typical",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acle-2027-02-15-AlHilal",
@@ -7790,7 +8066,13 @@ window.LEAGUE_DATA = {
      "away": "باختاكور الأوزبكي",
      "venue": "المملكة أرينا (الرياض)",
      "status": "upcoming",
-     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026"
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "weather": {
+      "t": 21,
+      "c": "clear",
+      "src": "typical",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "acle-2027-02-15-AlQadsia",
@@ -7802,7 +8084,13 @@ window.LEAGUE_DATA = {
      "away": "نيفتشي الأوزبكي",
      "venue": "استاد الأمير محمد بن فهد (الدمام)",
      "status": "upcoming",
-     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026"
+     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "weather": {
+      "t": 22,
+      "c": "clear",
+      "src": "typical",
+      "at": "2026-12-02"
+     }
     },
     {
      "id": "m33194",

@@ -156,6 +156,23 @@
    "changes": []
   },
   {
+   "id": "acle-2026-09-15-AlAin",
+   "comp": "acle",
+   "round": 1,
+   "date": "2026-09-15",
+   "time": "19:00",
+   "home": "العين الاماراتي",
+   "away": "النصر",
+   "venue": "استاد هزاع بن زايد (العين)",
+   "venueEn": "Hazza bin Zayed Stadium, Al Ain",
+   "status": "played",
+   "score": [
+    4,
+    0
+   ],
+   "changes": []
+  },
+  {
    "id": "m33074",
    "comp": "league",
    "round": 8,
@@ -178,6 +195,23 @@
      "at": "2026-08-23"
     }
    ]
+  },
+  {
+   "id": "acle-2026-10-12-AlNassr",
+   "comp": "acle",
+   "round": 2,
+   "date": "2026-10-12",
+   "time": "21:15",
+   "home": "النصر",
+   "away": "نيفتشي الأوزبكي",
+   "venue": "الأول بارك (الرياض)",
+   "venueEn": "Al-Awwal Park, Riyadh",
+   "status": "played",
+   "score": [
+    3,
+    1
+   ],
+   "changes": []
   },
   {
    "id": "m33090",
@@ -238,6 +272,23 @@
    "changes": []
   },
   {
+   "id": "acle-2026-11-02-Pakhtako",
+   "comp": "acle",
+   "round": 4,
+   "date": "2026-11-02",
+   "time": "16:45",
+   "home": "باختاكور الأوزبكي",
+   "away": "النصر",
+   "venue": "استاد باختاكور المركزي (طشقند)",
+   "venueEn": "Pakhtakor Central Stadium, Tashkent",
+   "status": "played",
+   "score": [
+    2,
+    6
+   ],
+   "changes": []
+  },
+  {
    "id": "m33076",
    "comp": "league",
    "round": 9,
@@ -272,6 +323,23 @@
      "at": "2026-11-09"
     }
    ]
+  },
+  {
+   "id": "acle-2026-11-24-AlNassr",
+   "comp": "acle",
+   "round": 5,
+   "date": "2026-11-24",
+   "time": "21:15",
+   "home": "النصر",
+   "away": "السد القطري",
+   "venue": "الأول بارك (الرياض)",
+   "venueEn": "Al-Awwal Park, Riyadh",
+   "status": "played",
+   "score": [
+    2,
+    1
+   ],
+   "changes": []
   },
   {
    "id": "m33116",
@@ -318,6 +386,20 @@
    "changes": []
   },
   {
+   "id": "acle-2026-12-08-AlGharaf",
+   "comp": "acle",
+   "round": 6,
+   "date": "2026-12-08",
+   "time": "19:00",
+   "home": "الغرافة القطري",
+   "away": "النصر",
+   "venue": "استاد ثاني بن جاسم (الدوحة)",
+   "venueEn": "Thani bin Jassim Stadium, Doha",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
+  },
+  {
    "id": "m33135",
    "comp": "league",
    "round": 15,
@@ -344,6 +426,47 @@
    "status": "upcoming",
    "score": null,
    "changes": []
+  },
+  {
+   "id": "super-2026-12-20-AlNassr",
+   "comp": "super",
+   "round": "sf",
+   "date": "2026-12-20",
+   "time": "20:00",
+   "home": "النصر",
+   "away": "الخلود",
+   "venue": "استاد جابر الدولي (الكويت)",
+   "venueEn": "Jaber Al-Ahmad International Stadium, Kuwait",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
+  },
+  {
+   "id": "acle-2026-12-27-AlNassr",
+   "comp": "acle",
+   "round": 3,
+   "date": "2026-12-27",
+   "time": "19:00",
+   "home": "النصر",
+   "away": "الوصل الإماراتي",
+   "venue": "الأول بارك (الرياض)",
+   "venueEn": "Al-Awwal Park, Riyadh",
+   "status": "upcoming",
+   "score": null,
+   "changes": [
+    {
+     "field": "date",
+     "from": "الاثنين 26 أكتوبر",
+     "to": "الأحد 27 ديسمبر",
+     "at": "2026-12-02"
+    },
+    {
+     "field": "time",
+     "from": "لم يُحدد",
+     "to": "19:00",
+     "at": "2026-12-02"
+    }
+   ]
   },
   {
    "id": "m33153",
@@ -425,6 +548,34 @@
    "away": "النصر",
    "venue": "ملعب نادي التعاون (بريدة)",
    "venueEn": "Al Taawoun Club Stadium, Buraydah",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
+  },
+  {
+   "id": "acle-2027-02-08-AlNassr",
+   "comp": "acle",
+   "round": 7,
+   "date": "2027-02-08",
+   "time": "21:15",
+   "home": "النصر",
+   "away": "الشمال القطري",
+   "venue": "الأول بارك (الرياض)",
+   "venueEn": "Al-Awwal Park, Riyadh",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
+  },
+  {
+   "id": "acle-2027-02-15-ShababAl",
+   "comp": "acle",
+   "round": 8,
+   "date": "2027-02-15",
+   "time": "21:15",
+   "home": "شباب الأهلي الإماراتي",
+   "away": "النصر",
+   "venue": "استاد راشد (دبي)",
+   "venueEn": "Rashid Stadium, Dubai",
    "status": "upcoming",
    "score": null,
    "changes": []

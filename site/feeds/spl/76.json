@@ -156,6 +156,23 @@
    "changes": []
   },
   {
+   "id": "acle-2026-09-14-AlQadsia",
+   "comp": "acle",
+   "round": 1,
+   "date": "2026-09-14",
+   "time": "21:15",
+   "home": "القادسية",
+   "away": "الوصل الإماراتي",
+   "venue": "استاد الأمير محمد بن فهد (الدمام)",
+   "venueEn": "Prince Mohamed bin Fahd Stadium, Dammam",
+   "status": "played",
+   "score": [
+    2,
+    1
+   ],
+   "changes": []
+  },
+  {
    "id": "m33073",
    "comp": "league",
    "round": 8,
@@ -178,6 +195,23 @@
      "at": "2026-08-23"
     }
    ]
+  },
+  {
+   "id": "acle-2026-10-12-Pakhtako",
+   "comp": "acle",
+   "round": 2,
+   "date": "2026-10-12",
+   "time": "16:45",
+   "home": "باختاكور الأوزبكي",
+   "away": "القادسية",
+   "venue": "استاد باختاكور المركزي (طشقند)",
+   "venueEn": "Pakhtakor Central Stadium, Tashkent",
+   "status": "played",
+   "score": [
+    1,
+    1
+   ],
+   "changes": []
   },
   {
    "id": "m33081",
@@ -245,6 +279,23 @@
    "changes": []
   },
   {
+   "id": "acle-2026-10-26-AlQadsia",
+   "comp": "acle",
+   "round": 3,
+   "date": "2026-10-26",
+   "time": "21:15",
+   "home": "القادسية",
+   "away": "السد القطري",
+   "venue": "استاد الأمير محمد بن فهد (الدمام)",
+   "venueEn": "Prince Mohamed bin Fahd Stadium, Dammam",
+   "status": "played",
+   "score": [
+    1,
+    1
+   ],
+   "changes": []
+  },
+  {
    "id": "m33108",
    "comp": "league",
    "round": 12,
@@ -258,6 +309,40 @@
    "score": [
     0,
     6
+   ],
+   "changes": []
+  },
+  {
+   "id": "acle-2026-11-02-AlGharaf",
+   "comp": "acle",
+   "round": 4,
+   "date": "2026-11-02",
+   "time": "21:15",
+   "home": "الغرافة القطري",
+   "away": "القادسية",
+   "venue": "استاد ثاني بن جاسم (الدوحة)",
+   "venueEn": "Thani bin Jassim Stadium, Doha",
+   "status": "played",
+   "score": [
+    0,
+    5
+   ],
+   "changes": []
+  },
+  {
+   "id": "acle-2026-11-24-ShababAl",
+   "comp": "acle",
+   "round": 5,
+   "date": "2026-11-24",
+   "time": "19:00",
+   "home": "شباب الأهلي الإماراتي",
+   "away": "القادسية",
+   "venue": "استاد راشد (دبي)",
+   "venueEn": "Rashid Stadium, Dubai",
+   "status": "played",
+   "score": [
+    1,
+    5
    ],
    "changes": []
   },
@@ -300,6 +385,20 @@
    "changes": []
   },
   {
+   "id": "acle-2026-12-07-AlQadsia",
+   "comp": "acle",
+   "round": 6,
+   "date": "2026-12-07",
+   "time": "19:00",
+   "home": "القادسية",
+   "away": "الشمال القطري",
+   "venue": "استاد الأمير محمد بن فهد (الدمام)",
+   "venueEn": "Prince Mohamed bin Fahd Stadium, Dammam",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
+  },
+  {
    "id": "m33136",
    "comp": "league",
    "round": 15,
@@ -323,6 +422,20 @@
    "away": "القادسية",
    "venue": "ملعب نادي الحزم (الرس)",
    "venueEn": "Al Hazem Club Stadium, Ar Rass",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
+  },
+  {
+   "id": "super-2026-12-19-AlQadsia",
+   "comp": "super",
+   "round": "sf",
+   "date": "2026-12-19",
+   "time": "20:00",
+   "home": "القادسية",
+   "away": "الأهلي",
+   "venue": "استاد جابر الدولي (الكويت)",
+   "venueEn": "Jaber Al-Ahmad International Stadium, Kuwait",
    "status": "upcoming",
    "score": null,
    "changes": []
@@ -407,6 +520,34 @@
    "away": "القادسية",
    "venue": "مدينة المجمعة الرياضية (المجمعة)",
    "venueEn": "Al Majmaah Sports City Stadium",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
+  },
+  {
+   "id": "acle-2027-02-08-AlAin",
+   "comp": "acle",
+   "round": 7,
+   "date": "2027-02-08",
+   "time": "19:00",
+   "home": "العين الاماراتي",
+   "away": "القادسية",
+   "venue": "استاد هزاع بن زايد (العين)",
+   "venueEn": "Hazza bin Zayed Stadium, Al Ain",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
+  },
+  {
+   "id": "acle-2027-02-15-AlQadsia",
+   "comp": "acle",
+   "round": 8,
+   "date": "2027-02-15",
+   "time": "21:15",
+   "home": "القادسية",
+   "away": "نيفتشي الأوزبكي",
+   "venue": "استاد الأمير محمد بن فهد (الدمام)",
+   "venueEn": "Prince Mohamed bin Fahd Stadium, Dammam",
    "status": "upcoming",
    "score": null,
    "changes": []

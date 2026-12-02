@@ -156,6 +156,23 @@
    "changes": []
   },
   {
+   "id": "acle-2026-09-15-AlHilal",
+   "comp": "acle",
+   "round": 1,
+   "date": "2026-09-15",
+   "time": "21:15",
+   "home": "الهلال",
+   "away": "الغرافة القطري",
+   "venue": "المملكة أرينا (الرياض)",
+   "venueEn": "Kingdom Arena, Riyadh",
+   "status": "played",
+   "score": [
+    2,
+    1
+   ],
+   "changes": []
+  },
+  {
    "id": "m33072",
    "comp": "league",
    "round": 8,
@@ -178,6 +195,23 @@
      "at": "2026-08-23"
     }
    ]
+  },
+  {
+   "id": "acle-2026-10-13-AlSadd",
+   "comp": "acle",
+   "round": 2,
+   "date": "2026-10-13",
+   "time": "19:00",
+   "home": "السد القطري",
+   "away": "الهلال",
+   "venue": "استاد جاسم بن حمد (الدوحة)",
+   "venueEn": "Jassim bin Hamad Stadium, Doha",
+   "status": "played",
+   "score": [
+    0,
+    2
+   ],
+   "changes": []
   },
   {
    "id": "m33089",
@@ -221,6 +255,23 @@
    "changes": []
   },
   {
+   "id": "acle-2026-10-27-AlShamal",
+   "comp": "acle",
+   "round": 3,
+   "date": "2026-10-27",
+   "time": "21:15",
+   "home": "الشمال القطري",
+   "away": "الهلال",
+   "venue": "استاد البيت (الخور)",
+   "venueEn": "Al Bayt Stadium, Al Khor",
+   "status": "played",
+   "score": [
+    3,
+    1
+   ],
+   "changes": []
+  },
+  {
    "id": "m33105",
    "comp": "league",
    "round": 12,
@@ -234,6 +285,40 @@
    "score": [
     2,
     0
+   ],
+   "changes": []
+  },
+  {
+   "id": "acle-2026-11-03-AlHilal",
+   "comp": "acle",
+   "round": 4,
+   "date": "2026-11-03",
+   "time": "21:15",
+   "home": "الهلال",
+   "away": "شباب الأهلي الإماراتي",
+   "venue": "المملكة أرينا (الرياض)",
+   "venueEn": "Kingdom Arena, Riyadh",
+   "status": "played",
+   "score": [
+    2,
+    0
+   ],
+   "changes": []
+  },
+  {
+   "id": "acle-2026-11-23-NeftchiF",
+   "comp": "acle",
+   "round": 5,
+   "date": "2026-11-23",
+   "time": "16:45",
+   "home": "نيفتشي الأوزبكي",
+   "away": "الهلال",
+   "venue": "استاد الاستقلال (فيرجانا)",
+   "venueEn": "Istiqlol Stadium, Fergana",
+   "status": "played",
+   "score": [
+    2,
+    2
    ],
    "changes": []
   },
@@ -269,6 +354,20 @@
    "time": "20:30",
    "home": "الهلال",
    "away": "الدرعية",
+   "venue": "المملكة أرينا (الرياض)",
+   "venueEn": "Kingdom Arena, Riyadh",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
+  },
+  {
+   "id": "acle-2026-12-07-AlHilal",
+   "comp": "acle",
+   "round": 6,
+   "date": "2026-12-07",
+   "time": "21:15",
+   "home": "الهلال",
+   "away": "العين الاماراتي",
    "venue": "المملكة أرينا (الرياض)",
    "venueEn": "Kingdom Arena, Riyadh",
    "status": "upcoming",
@@ -414,6 +513,34 @@
    "time": "18:15",
    "home": "الهلال",
    "away": "الخليج",
+   "venue": "المملكة أرينا (الرياض)",
+   "venueEn": "Kingdom Arena, Riyadh",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
+  },
+  {
+   "id": "acle-2027-02-09-AlWasl",
+   "comp": "acle",
+   "round": 7,
+   "date": "2027-02-09",
+   "time": "19:00",
+   "home": "الوصل الإماراتي",
+   "away": "الهلال",
+   "venue": "استاد زعبيل (دبي)",
+   "venueEn": "Zabeel Stadium, Dubai",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
+  },
+  {
+   "id": "acle-2027-02-15-AlHilal",
+   "comp": "acle",
+   "round": 8,
+   "date": "2027-02-15",
+   "time": "21:15",
+   "home": "الهلال",
+   "away": "باختاكور الأوزبكي",
    "venue": "المملكة أرينا (الرياض)",
    "venueEn": "Kingdom Arena, Riyadh",
    "status": "upcoming",

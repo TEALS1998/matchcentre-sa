@@ -28,8 +28,8 @@ DTEND:20260817T200000Z
 SUMMARY:الرائد 0–2 الهلال
 LOCATION:استاد مدينة الملك عبدالله الرياضية
   (بريدة)
-DESCRIPTION:كأس خادم الحرمين الشريفين\nضد الر
- ائد · خارج أرضنا
+DESCRIPTION:كأس خادم الحرمين الشريفين · دور ا
+ لـ32\nضد الرائد · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -105,6 +105,18 @@ DESCRIPTION:دوري روشن · الجولة 7\nضد التعاون ·
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:acle-2026-09-15-AlHilal-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20260915T181500Z
+DTEND:20260915T201500Z
+SUMMARY:الهلال 2–1 الغرافة القطري
+LOCATION:المملكة أرينا (الرياض)
+DESCRIPTION:دوري أبطال آسيا للنخبة · الجولة 1\n
+ ضد الغرافة القطري · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:m33072-spl@match-centre
 DTSTAMP:20261202T000000Z
 SEQUENCE:1
@@ -116,6 +128,18 @@ DESCRIPTION:دوري روشن · الجولة 8\nضد الاتحاد ·
  على أرضنا\nتعديل 2026-08-23: الجولة 8، من الخم
  يس 17 إلى السبت 19 سبتمبر ← الجولة 8، من ال
  جمعة 9 إلى الأحد 11 أكتوبر
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:acle-2026-10-13-AlSadd-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20261013T160000Z
+DTEND:20261013T180000Z
+SUMMARY:السد القطري 0–2 الهلال
+LOCATION:استاد جاسم بن حمد (الدوحة)
+DESCRIPTION:دوري أبطال آسيا للنخبة · الجولة 2\n
+ ضد السد القطري · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -145,6 +169,18 @@ DESCRIPTION:دوري روشن · الجولة 11\nضد القادسية
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:acle-2026-10-27-AlShamal-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20261027T181500Z
+DTEND:20261027T201500Z
+SUMMARY:الشمال القطري 3–1 الهلال
+LOCATION:استاد البيت (الخور)
+DESCRIPTION:دوري أبطال آسيا للنخبة · الجولة 3\n
+ ضد الشمال القطري · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:m33105-spl@match-centre
 DTSTAMP:20261202T000000Z
 SEQUENCE:0
@@ -154,6 +190,30 @@ SUMMARY:الهلال 2–0 الفتح
 LOCATION:المملكة أرينا (الرياض)
 DESCRIPTION:دوري روشن · الجولة 12\nضد الفتح · عل
  ى أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:acle-2026-11-03-AlHilal-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20261103T181500Z
+DTEND:20261103T201500Z
+SUMMARY:الهلال 2–0 شباب الأهلي الإماراتي
+LOCATION:المملكة أرينا (الرياض)
+DESCRIPTION:دوري أبطال آسيا للنخبة · الجولة 4\n
+ ضد شباب الأهلي الإماراتي · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:acle-2026-11-23-NeftchiF-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20261123T134500Z
+DTEND:20261123T154500Z
+SUMMARY:نيفتشي الأوزبكي 2–2 الهلال
+LOCATION:استاد الاستقلال (فيرجانا)
+DESCRIPTION:دوري أبطال آسيا للنخبة · الجولة 5\n
+ ضد نيفتشي الأوزبكي · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -180,6 +240,18 @@ SUMMARY:الهلال × الدرعية
 LOCATION:المملكة أرينا (الرياض)
 DESCRIPTION:دوري روشن · الجولة 14\nضد الدرعية · 
  على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:acle-2026-12-07-AlHilal-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20261207T181500Z
+DTEND:20261207T201500Z
+SUMMARY:الهلال × العين الاماراتي
+LOCATION:المملكة أرينا (الرياض)
+DESCRIPTION:دوري أبطال آسيا للنخبة · الجولة 6\n
+ ضد العين الاماراتي · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -256,8 +328,8 @@ DTSTART:20270112T170000Z
 DTEND:20270112T190000Z
 SUMMARY:الهلال × الحزم
 LOCATION:المملكة أرينا (الرياض)
-DESCRIPTION:كأس خادم الحرمين الشريفين\nضد الح
- زم · على أرضنا
+DESCRIPTION:كأس خادم الحرمين الشريفين · دور ا
+ لـ16\nضد الحزم · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -295,6 +367,30 @@ SUMMARY:الهلال × الخليج
 LOCATION:المملكة أرينا (الرياض)
 DESCRIPTION:دوري روشن · الجولة 21\nضد الخليج · ع
  لى أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:acle-2027-02-09-AlWasl-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270209T160000Z
+DTEND:20270209T180000Z
+SUMMARY:الوصل الإماراتي × الهلال
+LOCATION:استاد زعبيل (دبي)
+DESCRIPTION:دوري أبطال آسيا للنخبة · الجولة 7\n
+ ضد الوصل الإماراتي · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:acle-2027-02-15-AlHilal-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270215T181500Z
+DTEND:20270215T201500Z
+SUMMARY:الهلال × باختاكور الأوزبكي
+LOCATION:المملكة أرينا (الرياض)
+DESCRIPTION:دوري أبطال آسيا للنخبة · الجولة 8\n
+ ضد باختاكور الأوزبكي · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

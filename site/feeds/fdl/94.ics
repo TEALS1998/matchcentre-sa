@@ -15,8 +15,8 @@ DTSTART:20260816T164000Z
 DTEND:20260816T184000Z
 SUMMARY:العروبة 0–0 أبها
 LOCATION:ملعب نادي العروبة (الجوف)
-DESCRIPTION:كأس خادم الحرمين الشريفين\nضد أبه
- ا · على أرضنا
+DESCRIPTION:كأس خادم الحرمين الشريفين · دور ا
+ لـ32\nضد أبها · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -262,8 +262,8 @@ DTSTART:20270111T135000Z
 DTEND:20270111T155000Z
 SUMMARY:العروبة × الأخدود
 LOCATION:استاد جامعة الجوف (الجوف)
-DESCRIPTION:كأس خادم الحرمين الشريفين\nضد الأ
- خدود · على أرضنا
+DESCRIPTION:كأس خادم الحرمين الشريفين · دور ا
+ لـ16\nضد الأخدود · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

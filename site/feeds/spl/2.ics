@@ -28,8 +28,8 @@ DTEND:20260818T200000Z
 SUMMARY:الدرعية 1–4 النصر
 LOCATION:مدينة الأمير فيصل بن فهد الرياضية (
  الرياض)
-DESCRIPTION:كأس خادم الحرمين الشريفين\nضد الد
- رعية · خارج أرضنا
+DESCRIPTION:كأس خادم الحرمين الشريفين · دور ا
+ لـ32\nضد الدرعية · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -107,6 +107,18 @@ DESCRIPTION:دوري روشن · الجولة 7\nضد الخليج · خ
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:acle-2026-09-15-AlAin-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20260915T160000Z
+DTEND:20260915T180000Z
+SUMMARY:العين الاماراتي 4–0 النصر
+LOCATION:استاد هزاع بن زايد (العين)
+DESCRIPTION:دوري أبطال آسيا للنخبة · الجولة 1\n
+ ضد العين الاماراتي · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:m33074-spl@match-centre
 DTSTAMP:20261202T000000Z
 SEQUENCE:1
@@ -118,6 +130,18 @@ DESCRIPTION:دوري روشن · الجولة 8\nضد الدرعية ·
  على أرضنا\nتعديل 2026-08-23: الجولة 8، من الخم
  يس 17 إلى السبت 19 سبتمبر ← الجولة 8، من ال
  جمعة 9 إلى الأحد 11 أكتوبر
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:acle-2026-10-12-AlNassr-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20261012T181500Z
+DTEND:20261012T201500Z
+SUMMARY:النصر 3–1 نيفتشي الأوزبكي
+LOCATION:الأول بارك (الرياض)
+DESCRIPTION:دوري أبطال آسيا للنخبة · الجولة 2\n
+ ضد نيفتشي الأوزبكي · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -159,6 +183,18 @@ DESCRIPTION:دوري روشن · الجولة 12\nضد الخلود · ع
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:acle-2026-11-02-Pakhtako-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20261102T134500Z
+DTEND:20261102T154500Z
+SUMMARY:باختاكور الأوزبكي 2–6 النصر
+LOCATION:استاد باختاكور المركزي (طشقند)
+DESCRIPTION:دوري أبطال آسيا للنخبة · الجولة 4\n
+ ضد باختاكور الأوزبكي · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:m33076-spl@match-centre
 DTSTAMP:20261202T000000Z
 SEQUENCE:3
@@ -174,6 +210,18 @@ DESCRIPTION:دوري روشن · الجولة 9\nضد الأهلي · خ
  لجولة 9، من الخميس 15 إلى السبت 17 أكتوبر 
  ← السبت 6 مارس\nتعديل 2026-11-09: السبت 6 مارس 
  ← الجمعة 20 نوفمبر 20:30
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:acle-2026-11-24-AlNassr-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20261124T181500Z
+DTEND:20261124T201500Z
+SUMMARY:النصر 2–1 السد القطري
+LOCATION:الأول بارك (الرياض)
+DESCRIPTION:دوري أبطال آسيا للنخبة · الجولة 5\n
+ ضد السد القطري · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -206,6 +254,18 @@ DESCRIPTION:دوري روشن · الجولة 14\nضد القادسية
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:acle-2026-12-08-AlGharaf-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20261208T160000Z
+DTEND:20261208T180000Z
+SUMMARY:الغرافة القطري × النصر
+LOCATION:استاد ثاني بن جاسم (الدوحة)
+DESCRIPTION:دوري أبطال آسيا للنخبة · الجولة 6\n
+ ضد الغرافة القطري · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:m33135-spl@match-centre
 DTSTAMP:20261202T000000Z
 SEQUENCE:0
@@ -227,6 +287,32 @@ SUMMARY:الفيحاء × النصر
 LOCATION:مدينة المجمعة الرياضية (المجمعة)
 DESCRIPTION:دوري روشن · الجولة 16\nضد الفيحاء · 
  خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:super-2026-12-20-AlNassr-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20261220T170000Z
+DTEND:20261220T190000Z
+SUMMARY:النصر × الخلود
+LOCATION:استاد جابر الدولي (الكويت)
+DESCRIPTION:كأس السوبر السعودي · نصف النهائي\n
+ ضد الخلود · ملعب محايد
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:acle-2026-12-27-AlNassr-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:2
+DTSTART:20261227T160000Z
+DTEND:20261227T180000Z
+SUMMARY:النصر × الوصل الإماراتي
+LOCATION:الأول بارك (الرياض)
+DESCRIPTION:دوري أبطال آسيا للنخبة · الجولة 3\n
+ ضد الوصل الإماراتي · على أرضنا\nتعديل 2026
+ -12-02: الاثنين 26 أكتوبر ← الأحد 27 ديسمبر\n
+ تعديل 2026-12-02: لم يُحدد ← 19:00
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -261,8 +347,8 @@ DTSTART:20270111T170000Z
 DTEND:20270111T190000Z
 SUMMARY:النصر × الخلود
 LOCATION:الأول بارك (الرياض)
-DESCRIPTION:كأس خادم الحرمين الشريفين\nضد الخ
- لود · على أرضنا
+DESCRIPTION:كأس خادم الحرمين الشريفين · دور ا
+ لـ16\nضد الخلود · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -299,6 +385,30 @@ SUMMARY:التعاون × النصر
 LOCATION:ملعب نادي التعاون (بريدة)
 DESCRIPTION:دوري روشن · الجولة 21\nضد التعاون · 
  خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:acle-2027-02-08-AlNassr-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270208T181500Z
+DTEND:20270208T201500Z
+SUMMARY:النصر × الشمال القطري
+LOCATION:الأول بارك (الرياض)
+DESCRIPTION:دوري أبطال آسيا للنخبة · الجولة 7\n
+ ضد الشمال القطري · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:acle-2027-02-15-ShababAl-spl@match-centre
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270215T181500Z
+DTEND:20270215T201500Z
+SUMMARY:شباب الأهلي الإماراتي × النصر
+LOCATION:استاد راشد (دبي)
+DESCRIPTION:دوري أبطال آسيا للنخبة · الجولة 8\n
+ ضد شباب الأهلي الإماراتي · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

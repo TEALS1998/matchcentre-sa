@@ -156,6 +156,23 @@
    "changes": []
   },
   {
+   "id": "acl2-2026-09-16-AlNahda",
+   "comp": "acl2",
+   "round": 1,
+   "date": "2026-09-16",
+   "time": "19:00",
+   "home": "النهضة العماني",
+   "away": "التعاون",
+   "venue": "مجمع السلطان قابوس الرياضي (مسقط)",
+   "venueEn": "Sultan Qaboos Sports Complex, Muscat",
+   "status": "played",
+   "score": [
+    1,
+    1
+   ],
+   "changes": []
+  },
+  {
    "id": "m33075",
    "comp": "league",
    "round": 8,
@@ -178,6 +195,23 @@
      "at": "2026-08-23"
     }
    ]
+  },
+  {
+   "id": "acl2-2026-10-14-AlTaawou",
+   "comp": "acl2",
+   "round": 2,
+   "date": "2026-10-14",
+   "time": "19:00",
+   "home": "التعاون",
+   "away": "الريان القطري",
+   "venue": "ملعب نادي التعاون (بريدة)",
+   "venueEn": "Al Taawoun Club Stadium, Buraydah",
+   "status": "played",
+   "score": [
+    2,
+    1
+   ],
+   "changes": []
   },
   {
    "id": "m33083",
@@ -245,6 +279,23 @@
    "changes": []
   },
   {
+   "id": "acl2-2026-10-28-AlFaisal",
+   "comp": "acl2",
+   "round": 3,
+   "date": "2026-10-28",
+   "time": "21:15",
+   "home": "الفيصلي الأردني",
+   "away": "التعاون",
+   "venue": "استاد عمان الدولي (عمان)",
+   "venueEn": "Amman International Stadium",
+   "status": "played",
+   "score": [
+    0,
+    2
+   ],
+   "changes": []
+  },
+  {
    "id": "m33110",
    "comp": "league",
    "round": 12,
@@ -258,6 +309,40 @@
    "score": [
     1,
     1
+   ],
+   "changes": []
+  },
+  {
+   "id": "acl2-2026-11-04-AlTaawou",
+   "comp": "acl2",
+   "round": 4,
+   "date": "2026-11-04",
+   "time": "21:15",
+   "home": "التعاون",
+   "away": "الفيصلي الأردني",
+   "venue": "ملعب نادي التعاون (بريدة)",
+   "venueEn": "Al Taawoun Club Stadium, Buraydah",
+   "status": "played",
+   "score": [
+    3,
+    1
+   ],
+   "changes": []
+  },
+  {
+   "id": "acl2-2026-11-25-AlTaawou",
+   "comp": "acl2",
+   "round": 5,
+   "date": "2026-11-25",
+   "time": "21:15",
+   "home": "التعاون",
+   "away": "النهضة العماني",
+   "venue": "استاد مدينة الملك عبدالله الرياضية (بريدة)",
+   "venueEn": "King Abdullah Sports City Stadium, Buraydah",
+   "status": "played",
+   "score": [
+    0,
+    0
    ],
    "changes": []
   },
@@ -295,6 +380,20 @@
    "away": "أبها",
    "venue": "استاد مدينة الملك عبدالله الرياضية (بريدة)",
    "venueEn": "King Abdullah Sports City Stadium, Buraydah",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
+  },
+  {
+   "id": "acl2-2026-12-09-AlRayyan",
+   "comp": "acl2",
+   "round": 6,
+   "date": "2026-12-09",
+   "time": "19:00",
+   "home": "الريان القطري",
+   "away": "التعاون",
+   "venue": "استاد أحمد بن علي (الريان)",
+   "venueEn": "Ahmad bin Ali Stadium, Al Rayyan",
    "status": "upcoming",
    "score": null,
    "changes": []

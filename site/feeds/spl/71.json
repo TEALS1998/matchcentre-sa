@@ -295,8 +295,11 @@
    "away": "الاتفاق",
    "venue": "اس اتش جي ارينا (الرياض)",
    "venueEn": "SHG Arena, Riyadh",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    1,
+    0
+   ],
    "changes": []
   },
   {

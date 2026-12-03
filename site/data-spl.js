@@ -5887,8 +5887,11 @@ window.LEAGUE_DATA = {
      "home": "الشباب",
      "away": "الاتفاق",
      "venue": "اس اتش جي ارينا (الرياض)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      1,
+      0
+     ],
      "roundExact": true,
      "weather": {
       "t": 22,

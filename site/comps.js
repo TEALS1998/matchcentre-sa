@@ -26,3 +26,15 @@ window.CMPSHAPE=(m,x,y,s,attrs)=>{const sh=(C[m.comp]||{}).shape||"circle";
 /* a plain round badge with the club's initial, for clubs whose badge is not saved (clubs from abroad) */
 window.BADGE=(t,en)=>{const n=String(t).replace(/^ال/,"").trim().charAt(0)||"?",e=String(en||"").replace(/^Al[\s-]+/i,"").slice(0,3).toUpperCase();
   return "data:image/svg+xml;charset=utf-8,"+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="47" fill="#27333e" stroke="#c9b48a" stroke-width="4"/><text x="50" y="52" font-family="Arial" font-size="40" font-weight="700" fill="#fdc366" text-anchor="middle" dominant-baseline="middle">${n}</text><text x="50" y="80" font-family="Arial" font-size="15" font-weight="700" fill="#c9d2d8" text-anchor="middle">${e}</text></svg>`);};
+/* a small emblem for each cup competition, drawn on a coloured disc: a trophy for the King's Cup,
+   a star for the Asian Champions League, a crown for the Super Cup. Centred on x,y, radius r. */
+(()=>{const ICON={
+ cup:{c:"#b8892c",d:"M-3.6 -4h7.2v1.6c0 2.3-1.5 3.9-3.6 3.9s-3.6-1.6-3.6-3.9z M-3.6 -3.2h-1.6c0 1.6.8 2.6 2 2.8 M3.6 -3.2h1.6c0 1.6-.8 2.6-2 2.8 M0 1.5v1.6 M-2.2 4h4.4",fill:"M-3.6 -4h7.2v1.6c0 2.3-1.5 3.9-3.6 3.9s-3.6-1.6-3.6-3.9z M-2.2 3.2h4.4v1.2h-4.4z"},
+ acle:{c:"#2a6f97",star:true},
+ acl2:{c:"#3f8fa8",star:true},
+ super:{c:"#7a5195",fill:"M-4.6 3.2l-.8-6 3 2.4 2.4-4 2.4 4 3-2.4-.8 6z"}};
+const STAR=(()=>{let p="";for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5,rr=i%2?2.1:4.8;p+=(i?"L":"M")+(rr*Math.cos(a)).toFixed(2)+" "+(rr*Math.sin(a)).toFixed(2);}return p+"Z";})();
+window.CMPBADGE=(m,x,y,r)=>{const I=ICON[m.comp];if(!I)return "";const k=(r/7).toFixed(3);
+  const inner=I.star?`<path d="${STAR}" fill="#fff"/>`:m.comp==="cup"?`<path d="${I.fill}" fill="#fff"/><path d="${I.d}" fill="none" stroke="#fff" stroke-width="1.1" stroke-linecap="round"/>`:`<path d="${I.fill}" fill="#fff"/>`;
+  return `<g transform="translate(${x} ${y}) scale(${k})"><circle r="7" fill="${I.c}" stroke="#fff" stroke-width="1.6"/>${inner}</g>`;};
+window.CMPCOL=k=>(ICON[k]||{}).c||"#27333e";})();

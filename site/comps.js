@@ -38,3 +38,11 @@ window.CMPBADGE=(m,x,y,r)=>{const I=ICON[m.comp];if(!I)return "";const k=(r/7).t
   const inner=I.star?`<path d="${STAR}" fill="#fff"/>`:m.comp==="cup"?`<path d="${I.fill}" fill="#fff"/><path d="${I.d}" fill="none" stroke="#fff" stroke-width="1.1" stroke-linecap="round"/>`:`<path d="${I.fill}" fill="#fff"/>`;
   return `<g transform="translate(${x} ${y}) scale(${k})"><circle r="7" fill="${I.c}" stroke="#fff" stroke-width="1.6"/>${inner}</g>`;};
 window.CMPCOL=k=>(ICON[k]||{}).c||"#27333e";})();
+/* a floodlight for cup nights: a light bar above the match and a beam in the competition's colour,
+   drawn above a marker centred at x,y. k scales it (1 = timeline size). */
+window.CMPLIGHT=(m,x,y,k=1)=>{const c=CMPCOL(m.comp),gid="fl"+String(m.id||m.comp).replace(/\W/g,"");
+  const t=(dx,dy)=>`${(x+dx*k).toFixed(1)} ${(y+dy*k).toFixed(1)}`;
+  return `<defs><linearGradient id="${gid}" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="${c}" stop-opacity=".55"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></linearGradient></defs>`+
+   `<path d="M${t(-4,-8)} L${t(-17,-46)} L${t(17,-46)} L${t(4,-8)} Z" fill="url(#${gid})"/>`+
+   `<rect x="${(x-9*k).toFixed(1)}" y="${(y-50*k).toFixed(1)}" width="${(18*k).toFixed(1)}" height="${(4*k).toFixed(1)}" rx="${(2*k).toFixed(1)}" fill="${c}"/>`+
+   [-6,-2,2,6].map(o=>`<circle cx="${(x+o*k).toFixed(1)}" cy="${(y-48*k).toFixed(1)}" r="${(1.1*k).toFixed(2)}" fill="#fff"/>`).join("");};

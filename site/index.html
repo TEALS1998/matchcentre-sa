@@ -2072,7 +2072,7 @@ window.AUTHOR={en:"Tareem Alsaggaf",ar:"تريم إياد السقاف"};</scrip
 window.LG=new URLSearchParams(location.search).get("league")==="spl"?"spl":"fdl";window.LGN=window.LG==="spl"?{en:"Saudi Pro League",ar:"دوري روشن"}:{en:"First Division League",ar:"دوري الأولى"};window.LGF=window.LG==="spl"?"-spl":"";window.LGQ=window.LG==="spl"?"league=spl&":"";
 /* Live data: always load the newest data file (one fresh copy a minute, never a stale cache). */
 document.write('<script src="data'+LGF+'.js?v='+Math.floor(Date.now()/60000)+'"><\/script>');</script>
-<script src="comps.js?v=2"></script>
+<script src="comps.js?v=3"></script>
 <script src="predict.js?v=1"></script>
 <script>/* Auto update: every 30 seconds read data.js again; when a result, table or fixture changes, reload in place (same club, same scroll). */
 (()=>{const fp=o=>{const s=JSON.stringify(o);let h=0;for(let i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))|0;return s.length+":"+h;};
@@ -2578,19 +2578,22 @@ function tick(){if(!NX)return;const ms=Math.max(0,kickoff(NX)-new Date());
     const lo=(x-lastLX<46&&lastLo===0)?28:0;lastLX=x;lastLo=lo;
     if(lo)g+=`<line x1="${x}" y1="${base+12}" x2="${x}" y2="${base+30+lo-14}" stroke="#c6cbd1" stroke-width="1"/>`;
     const fill=pl_?hexR(r):"#f7f8f9",stroke=pl_?"#f7f8f9":home?"#27333e":"#949ba3";
-    const shape=`<circle cx="${x}" cy="${base}" r="9.5" fill="${fill}" stroke="${stroke}" stroke-width="2"/>`;
+    const cc=cup?CMPCOL(m.comp):"",dy=0;
+    let shape=`<circle cx="${x}" cy="${base}" r="9.5" fill="${fill}" stroke="${stroke}" stroke-width="2"/>`;
+    /* cup nights under the lights: a small floodlight above the match, its beam in the competition's colour */
+    if(cup)shape=CMPLIGHT(m,x,base)+shape;
     const lab=cup?CMP(m).tag:"R"+m.round;
-    g+=`<g class="m" data-tip="${tipFor(m).replace(/"/g,"&quot;")}">${shape}<text x="${x}" y="${base+3.5}" text-anchor="middle" font-size="8.5" font-weight="700" fill="${pl_?"#fff":"#262c36"}">${m.neutral?"N":home?"H":"A"}</text>${cup?CMPBADGE(m,x+8.5,base-8.5,6.3):""}
-      <text x="${x}" y="${base+42+lo}" text-anchor="middle" font-size="10.5" font-weight="700" fill="${cup?CMPCOL(m.comp):"#27333e"}">${lab}</text>
-      <text x="${x}" y="${base+55+lo}" text-anchor="middle" font-size="9.5" fill="#69717b">${tEn(m.home===US?m.away:m.home).replace(/^Al /,"")}</text>
-      ${pl_&&m.score?`<text x="${x}" y="${base-(cup?21:16)}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#262c36">${gfga(m).join(":")}</text>`:""}
-      ${!pl_?`<text x="${x}" y="${base-(cup?21:16)}" text-anchor="middle" font-size="9.5" font-weight="600" fill="#4b5969">${D(m.date).getUTCDate()}</text>`:""}</g>`;});
+    g+=`<g class="m" data-tip="${tipFor(m).replace(/"/g,"&quot;")}">${shape}<text x="${x}" y="${base+3.5+dy}" text-anchor="middle" font-size="8.5" font-weight="700" fill="${pl_?"#fff":"#262c36"}">${m.neutral?"N":home?"H":"A"}</text>
+      <text x="${x}" y="${base+42+lo+dy}" text-anchor="middle" font-size="10.5" font-weight="700" fill="${cup?CMPCOL(m.comp):"#27333e"}">${lab}</text>
+      <text x="${x}" y="${base+55+lo+dy}" text-anchor="middle" font-size="9.5" fill="#69717b">${tEn(m.home===US?m.away:m.home).replace(/^Al /,"")}</text>
+      ${pl_&&m.score?`<text x="${x}" y="${base-16}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#262c36"${cup?` stroke="#f7f8f9" stroke-width="3" paint-order="stroke"`:""}>${gfga(m).join(":")}</text>`:""}
+      ${!pl_?`<text x="${x}" y="${base-16}" text-anchor="middle" font-size="9.5" font-weight="600" fill="#4b5969">${D(m.date).getUTCDate()}</text>`:""}</g>`;});
   {const rw=document.getElementById("runway"),wide=W>1400;rw.innerHTML=TH(`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Fixture timeline"${wide?` style="width:${Math.round(W*.86)}px;max-width:none"`:""}>${g}</svg>`);
    rw.parentElement.classList.toggle("rwide",wide);
    if(wide){const sc=rw.parentElement;requestAnimationFrame(()=>{const f=(xt-pl)/(W-pl-pr);sc.scrollLeft=Math.max(0,f*sc.scrollWidth-sc.clientWidth*.45);});
      sc.insertAdjacentHTML("beforebegin",`<div class="rhint">⟷ Swipe or scroll sideways for the whole season <span class="ar">اسحب يمينًا ويسارًا لرؤية الموسم كاملًا</span></div>`);}}
   bindTip(document.getElementById("runway"));
-  document.getElementById("rkeys").innerHTML=`<span><i style="background:var(--win)"></i>Win ${ar("فوز")}</span><span><i style="background:var(--draw)"></i>Draw ${ar("تعادل")}</span><span><i style="background:#fff;border:2px solid var(--navy)"></i>Upcoming, home ${ar("قادمة على أرضه")}</span><span><i style="background:#fff;border:2px solid var(--taupe)"></i>Upcoming, away ${ar("قادمة خارج أرضه")}</span>${Object.entries(COMPS).filter(([k])=>MATCHES.some(m=>m.comp===k)).map(([k,c])=>`<span><svg viewBox="0 0 18 18" aria-hidden="true" style="width:16px!important;height:16px!important;max-width:16px!important;display:inline-block;vertical-align:-3px;margin-inline-end:6px;overflow:visible">${CMPBADGE({comp:k},9,9,8)}</svg>${c.en} ${ar(c.ar)}</span>`).join("")}${MATCHES.some(m=>m.neutral)?`<span><b>N</b> Neutral ground ${ar("ملعب محايد")}</span>`:""}<span><i style="background:var(--khaki);height:4px;border-radius:2px;vertical-align:3px;width:18px"></i>4 rest days or fewer ${ar("راحة 4 أيام أو أقل")}</span><span>${US_EN}'s goals shown first ${ar("أهداف "+US+" أولاً")}</span>`;})();
+  document.getElementById("rkeys").innerHTML=`<span><i style="background:var(--win)"></i>Win ${ar("فوز")}</span><span><i style="background:var(--draw)"></i>Draw ${ar("تعادل")}</span><span><i style="background:#fff;border:2px solid var(--navy)"></i>Upcoming, home ${ar("قادمة على أرضه")}</span><span><i style="background:#fff;border:2px solid var(--taupe)"></i>Upcoming, away ${ar("قادمة خارج أرضه")}</span>${Object.entries(COMPS).filter(([k])=>MATCHES.some(m=>m.comp===k)).map(([k,c])=>`<span><svg viewBox="0 0 18 30" aria-hidden="true" style="width:14px!important;height:23px!important;max-width:14px!important;display:inline-block;vertical-align:-3px;margin-inline-end:6px;overflow:visible">${CMPLIGHT({comp:k,id:"lg"+k},9,25,.44)}<circle cx="9" cy="25" r="3.4" fill="#27333e"/></svg>${c.en} ${ar(c.ar)}</span>`).join("")}${MATCHES.some(m=>m.neutral)?`<span><b>N</b> Neutral ground ${ar("ملعب محايد")}</span>`:""}<span><i style="background:var(--khaki);height:4px;border-radius:2px;vertical-align:3px;width:18px"></i>4 rest days or fewer ${ar("راحة 4 أيام أو أقل")}</span><span>${US_EN}'s goals shown first ${ar("أهداف "+US+" أولاً")}</span>`;})();
 
 /* opponent heat map: two axes. Rows = the 17 league opponents (by table position).
    Columns = strength measures, each compared with the whole league (per game, so postponed games do not distort it). */

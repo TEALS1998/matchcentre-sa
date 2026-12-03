@@ -5933,8 +5933,11 @@ window.LEAGUE_DATA = {
      "home": "الهلال",
      "away": "الدرعية",
      "venue": "المملكة أرينا (الرياض)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      3,
+      0
+     ],
      "roundExact": true,
      "weather": {
       "t": 19,

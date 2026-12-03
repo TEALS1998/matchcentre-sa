@@ -301,8 +301,11 @@
    "away": "الدرعية",
    "venue": "المملكة أرينا (الرياض)",
    "venueEn": "Kingdom Arena, Riyadh",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    3,
+    0
+   ],
    "changes": []
   },
   {

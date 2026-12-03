@@ -5910,8 +5910,11 @@ window.LEAGUE_DATA = {
      "home": "التعاون",
      "away": "أبها",
      "venue": "استاد مدينة الملك عبدالله الرياضية (بريدة)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      2,
+      1
+     ],
      "roundExact": true,
      "weather": {
       "t": 18,

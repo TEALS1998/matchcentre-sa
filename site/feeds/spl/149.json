@@ -295,8 +295,11 @@
    "away": "الخلود",
    "venue": "استاد مدينة الملك خالد الرياضية (تبوك)",
    "venueEn": "King Khalid Sports City Stadium, Tabuk",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    1,
+    3
+   ],
    "changes": []
   },
   {

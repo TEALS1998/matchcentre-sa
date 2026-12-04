@@ -5956,8 +5956,11 @@ window.LEAGUE_DATA = {
      "home": "نيوم",
      "away": "الخلود",
      "venue": "استاد مدينة الملك خالد الرياضية (تبوك)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      1,
+      3
+     ],
      "roundExact": true,
      "weather": {
       "t": 19,

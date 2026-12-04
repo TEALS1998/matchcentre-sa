@@ -380,8 +380,11 @@
    "away": "القادسية",
    "venue": "الأول بارك (الرياض)",
    "venueEn": "Al-Awwal Park, Riyadh",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    1,
+    0
+   ],
    "changes": []
   },
   {

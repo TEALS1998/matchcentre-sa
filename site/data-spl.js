@@ -6025,8 +6025,11 @@ window.LEAGUE_DATA = {
      "home": "النصر",
      "away": "القادسية",
      "venue": "الأول بارك (الرياض)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      1,
+      0
+     ],
      "roundExact": true,
      "weather": {
       "t": 19,

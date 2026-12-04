@@ -6002,8 +6002,11 @@ window.LEAGUE_DATA = {
      "home": "الأهلي",
      "away": "الفيصلي",
      "venue": "مدينة الأمير عبدالله الفيصل الرياضية (جدة)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      2,
+      1
+     ],
      "roundExact": true,
      "weather": {
       "t": 27,

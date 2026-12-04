@@ -5979,8 +5979,11 @@ window.LEAGUE_DATA = {
      "home": "الخليج",
      "away": "الاتحاد",
      "venue": "استاد الأمير محمد بن فهد (الدمام)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      2,
+      2
+     ],
      "roundExact": true,
      "weather": {
       "t": 24,

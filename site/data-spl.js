@@ -6087,8 +6087,11 @@ window.LEAGUE_DATA = {
      "home": "الرياض",
      "away": "الحزم",
      "venue": "مدينة الأمير فيصل بن فهد الرياضية (الرياض)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      2,
+      6
+     ],
      "roundExact": true,
      "weather": {
       "t": 24,

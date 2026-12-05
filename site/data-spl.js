@@ -6048,8 +6048,11 @@ window.LEAGUE_DATA = {
      "home": "الفيحاء",
      "away": "الفتح",
      "venue": "استاد مدينة الملك عبدالله الرياضية (بريدة)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      3,
+      1
+     ],
      "roundExact": true,
      "weather": {
       "t": 25,

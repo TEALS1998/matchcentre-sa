@@ -250,8 +250,11 @@
    "away": "الصقر",
    "venue": "استاد الأمير محمد بن عبدالعزيز (المدينة المنورة)",
    "venueEn": "Prince Mohammed bin Abdulaziz Stadium, Madinah",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    4,
+    0
+   ],
    "changes": []
   },
   {

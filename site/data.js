@@ -4531,9 +4531,13 @@ window.LEAGUE_DATA = {
      "home": "العلا",
      "away": "الصقر",
      "venue": "استاد الأمير محمد بن عبدالعزيز (المدينة المنورة)",
-     "status": "upcoming",
+     "status": "played",
      "saffId": "33600",
-     "roundExact": true
+     "roundExact": true,
+     "score": [
+      4,
+      0
+     ]
     },
     {
      "id": "m33602",

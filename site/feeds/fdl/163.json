@@ -9,13 +9,13 @@
  "city": "الطائف",
  "table": {
   "team": "الأخدود",
-  "pos": 13,
-  "pts": 11,
-  "p": 12,
-  "w": 2,
+  "pos": 12,
+  "pts": 14,
+  "p": 13,
+  "w": 3,
   "d": 5,
   "l": 5,
-  "gf": 17,
+  "gf": 19,
   "ga": 24
  },
  "matches": [
@@ -290,8 +290,11 @@
    "away": "الأخدود",
    "venue": "ملعب نادي جدة (جدة)",
    "venueEn": "Jeddah Club Stadium, Jeddah",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    0,
+    2
+   ],
    "changes": []
   },
   {

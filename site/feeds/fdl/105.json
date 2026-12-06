@@ -11,12 +11,12 @@
   "team": "جدة",
   "pos": 14,
   "pts": 11,
-  "p": 13,
+  "p": 14,
   "w": 2,
   "d": 5,
-  "l": 6,
+  "l": 7,
   "gf": 9,
-  "ga": 16
+  "ga": 18
  },
  "matches": [
   {
@@ -267,8 +267,11 @@
    "away": "الأخدود",
    "venue": "ملعب نادي جدة (جدة)",
    "venueEn": "Jeddah Club Stadium, Jeddah",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    0,
+    2
+   ],
    "changes": []
   },
   {

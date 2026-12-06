@@ -197,13 +197,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:m33606-fdl@match-centre
 DTSTAMP:20261206T000000Z
-SEQUENCE:0
-DTSTART:20261208T145000Z
-DTEND:20261208T165000Z
+SEQUENCE:2
+DTSTART:20261208T125000Z
+DTEND:20261208T145000Z
 SUMMARY:النجمة × العدالة
-LOCATION:ملعب إدارة التعليم (عنيزة)
+LOCATION:ملعب نادي البكيرية (البكيرية)
 DESCRIPTION:دوري الأولى · الجولة 14\nضد النجمة 
- · خارج أرضنا
+ · خارج أرضنا\nتعديل 2026-12-06: الثلاثاء 8 ديس
+ مبر 17:50 ← الثلاثاء 8 ديسمبر 15:50\nتعديل 2026-
+ 12-06: ملعب إدارة التعليم (عنيزة) ← ملعب نا
+ دي البكيرية (البكيرية)
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

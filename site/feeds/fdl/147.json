@@ -294,14 +294,27 @@
    "comp": "league",
    "round": 14,
    "date": "2026-12-08",
-   "time": "17:50",
+   "time": "15:50",
    "home": "النجمة",
    "away": "العدالة",
-   "venue": "ملعب إدارة التعليم (عنيزة)",
-   "venueEn": "Education Department Stadium, Unaizah",
+   "venue": "ملعب نادي البكيرية (البكيرية)",
+   "venueEn": "Al Bukiryah Club Stadium",
    "status": "upcoming",
    "score": null,
-   "changes": []
+   "changes": [
+    {
+     "field": "time",
+     "from": "الثلاثاء 8 ديسمبر 17:50",
+     "to": "الثلاثاء 8 ديسمبر 15:50",
+     "at": "2026-12-06"
+    },
+    {
+     "field": "venue",
+     "from": "ملعب إدارة التعليم (عنيزة)",
+     "to": "ملعب نادي البكيرية (البكيرية)",
+     "at": "2026-12-06"
+    }
+   ]
   },
   {
    "id": "m33614",

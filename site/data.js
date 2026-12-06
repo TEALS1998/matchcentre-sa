@@ -4503,8 +4503,11 @@ window.LEAGUE_DATA = {
      "home": "العروبة",
      "away": "الطائي",
      "venue": "استاد جامعة الجوف (الجوف)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      2,
+      1
+     ],
      "weather": {
       "t": 18,
       "c": "partly",

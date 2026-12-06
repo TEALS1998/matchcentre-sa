@@ -275,8 +275,11 @@
    "away": "الطائي",
    "venue": "استاد جامعة الجوف (الجوف)",
    "venueEn": "Al Jouf University Stadium, Sakaka",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    2,
+    1
+   ],
    "changes": []
   },
   {

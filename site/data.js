@@ -4480,8 +4480,11 @@ window.LEAGUE_DATA = {
      "home": "الجيل",
      "away": "الأنوار",
      "venue": "ملعب مدينة الأمير عبدالله بن جلوي الرياضية (الأحساء)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      1,
+      2
+     ],
      "weather": {
       "t": 28,
       "c": "partly",

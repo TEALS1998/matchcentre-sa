@@ -223,8 +223,11 @@
    "away": "الأنوار",
    "venue": "ملعب مدينة الأمير عبدالله بن جلوي الرياضية (الأحساء)",
    "venueEn": "Prince Abdullah bin Jalawi Sports City Stadium, Al Ahsa",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    1,
+    2
+   ],
    "changes": []
   },
   {

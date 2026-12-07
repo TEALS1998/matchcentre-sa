@@ -4595,8 +4595,11 @@ window.LEAGUE_DATA = {
      "home": "هجر",
      "away": "الوحدة",
      "venue": "ملعب مدينة الأمير عبدالله بن جلوي الرياضية (الأحساء)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      1,
+      1
+     ],
      "weather": {
       "t": 21,
       "c": "cloud",

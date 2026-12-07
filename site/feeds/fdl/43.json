@@ -267,8 +267,11 @@
    "away": "ضمك",
    "venue": "ملعب نادي الزلفي (الزلفي)",
    "venueEn": "Al Zulfi Club Stadium",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    2,
+    0
+   ],
    "changes": []
   },
   {

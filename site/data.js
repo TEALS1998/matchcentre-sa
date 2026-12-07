@@ -4572,8 +4572,11 @@ window.LEAGUE_DATA = {
      "home": "الزلفي",
      "away": "ضمك",
      "venue": "ملعب نادي الزلفي (الزلفي)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      2,
+      0
+     ],
      "weather": {
       "t": 22,
       "c": "sun",

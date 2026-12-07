@@ -6110,8 +6110,11 @@ window.LEAGUE_DATA = {
      "home": "أبها",
      "away": "الخلود",
      "venue": "استاد مدينة الأمير سلطان بن عبدالعزيز الرياضية (أبها)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      1,
+      1
+     ],
      "roundExact": true,
      "weather": {
       "t": 18,

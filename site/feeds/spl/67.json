@@ -294,8 +294,11 @@
    "away": "الخلود",
    "venue": "استاد مدينة الأمير سلطان بن عبدالعزيز الرياضية (أبها)",
    "venueEn": "Prince Sultan bin Abdulaziz Sports City, Abha",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    1,
+    1
+   ],
    "changes": [
     {
      "field": "date",

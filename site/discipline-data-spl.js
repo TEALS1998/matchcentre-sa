@@ -3,7 +3,7 @@
 window.DISCIPLINE = {
  "source": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4",
  "parser": 5,
- "checked": "2026-12-06",
+ "checked": "2026-12-08",
  "batches": {
   "2026-11-24": 4,
   "2026-11-22": 8,
@@ -40,7 +40,8 @@ window.DISCIPLINE = {
   "2026-11-30": 6,
   "2026-12-03": 7,
   "2026-12-02": 4,
-  "2026-12-06": 1
+  "2026-12-06": 1,
+  "2026-12-08": 2
  },
  "decisions": [
   {

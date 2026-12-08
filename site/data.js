@@ -4618,8 +4618,11 @@ window.LEAGUE_DATA = {
      "home": "الرائد",
      "away": "البكيرية",
      "venue": "استاد مدينة الملك عبدالله الرياضية (بريدة)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      3,
+      2
+     ],
      "roundExact": true,
      "changes": [
       {

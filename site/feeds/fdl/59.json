@@ -267,8 +267,11 @@
    "away": "البكيرية",
    "venue": "استاد مدينة الملك عبدالله الرياضية (بريدة)",
    "venueEn": "King Abdullah Sports City Stadium, Buraydah",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    3,
+    2
+   ],
    "changes": [
     {
      "field": "venue",

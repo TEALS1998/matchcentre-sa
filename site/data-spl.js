@@ -1,7 +1,7 @@
 /* Saudi Pro League (دوري روشن) match centre data: every club's fixtures, the table, venues and weather.
    Updated by scripts/league.mjs (LEAGUE=spl) from the SAFF website, championship 415. Same rules as data.js. */
 window.LEAGUE_DATA = {
- "lastChecked": "2026-12-08",
+ "lastChecked": "2026-12-09",
  "source": "https://www.saff.com.sa/championship.php?id=415",
  "current": "2026/27",
  "teams": {
@@ -5896,8 +5896,8 @@ window.LEAGUE_DATA = {
      "weather": {
       "t": 22,
       "c": "cloud",
-      "src": "forecast",
-      "at": "2026-12-03"
+      "src": "observed",
+      "at": "2026-12-09"
      }
     },
     {
@@ -5917,10 +5917,10 @@ window.LEAGUE_DATA = {
      ],
      "roundExact": true,
      "weather": {
-      "t": 18,
+      "t": 19,
       "c": "partly",
-      "src": "forecast",
-      "at": "2026-12-03"
+      "src": "observed",
+      "at": "2026-12-09"
      }
     },
     {
@@ -5942,8 +5942,8 @@ window.LEAGUE_DATA = {
      "weather": {
       "t": 19,
       "c": "partly",
-      "src": "forecast",
-      "at": "2026-12-03"
+      "src": "observed",
+      "at": "2026-12-09"
      }
     },
     {
@@ -6256,9 +6256,9 @@ window.LEAGUE_DATA = {
      "src": "SAFF AFC Champions League Two 2026-27 page (saff.com.sa/championship.php?id=442), checked 2 Dec 2026",
      "weather": {
       "t": 19,
-      "c": "partly",
+      "c": "cloud",
       "src": "forecast",
-      "at": "2026-12-08"
+      "at": "2026-12-09"
      }
     },
     {
@@ -6276,9 +6276,9 @@ window.LEAGUE_DATA = {
      "roundExact": true,
      "weather": {
       "t": 19,
-      "c": "partly",
+      "c": "cloud",
       "src": "forecast",
-      "at": "2026-12-08"
+      "at": "2026-12-09"
      }
     },
     {
@@ -6295,10 +6295,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 12,
+      "t": 13,
       "c": "partly",
       "src": "forecast",
-      "at": "2026-12-08"
+      "at": "2026-12-09"
      }
     },
     {
@@ -6316,9 +6316,9 @@ window.LEAGUE_DATA = {
      "roundExact": true,
      "weather": {
       "t": 11,
-      "c": "clear",
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-12-08"
+      "at": "2026-12-09"
      }
     },
     {
@@ -6335,10 +6335,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 18,
-      "c": "cloud",
+      "t": 19,
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-12-08"
+      "at": "2026-12-09"
      }
     },
     {
@@ -6355,10 +6355,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 15,
-      "c": "cloud",
+      "t": 16,
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-12-08"
+      "at": "2026-12-09"
      }
     },
     {
@@ -6378,7 +6378,7 @@ window.LEAGUE_DATA = {
       "t": 25,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-08"
+      "at": "2026-12-09"
      }
     },
     {
@@ -6395,10 +6395,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 16,
-      "c": "cloud",
+      "t": 14,
+      "c": "rain",
       "src": "forecast",
-      "at": "2026-12-08"
+      "at": "2026-12-09"
      }
     },
     {
@@ -6418,7 +6418,7 @@ window.LEAGUE_DATA = {
       "t": 19,
       "c": "partly",
       "src": "forecast",
-      "at": "2026-12-08"
+      "at": "2026-12-09"
      }
     },
     {
@@ -6438,7 +6438,7 @@ window.LEAGUE_DATA = {
       "t": 16,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-08"
+      "at": "2026-12-09"
      }
     },
     {
@@ -6456,9 +6456,9 @@ window.LEAGUE_DATA = {
      "roundExact": true,
      "weather": {
       "t": 20,
-      "c": "cloud",
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-12-08"
+      "at": "2026-12-09"
      }
     },
     {
@@ -6476,9 +6476,9 @@ window.LEAGUE_DATA = {
      "roundExact": true,
      "weather": {
       "t": 25,
-      "c": "clear",
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-12-08"
+      "at": "2026-12-09"
      }
     },
     {
@@ -6495,10 +6495,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 22,
+      "t": 25,
       "c": "partly",
       "src": "forecast",
-      "at": "2026-12-08"
+      "at": "2026-12-09"
      }
     },
     {
@@ -6515,10 +6515,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 23,
-      "c": "cloud",
+      "t": 27,
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-12-08"
+      "at": "2026-12-09"
      }
     },
     {
@@ -6535,10 +6535,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 19,
+      "t": 21,
       "c": "partly",
       "src": "forecast",
-      "at": "2026-12-08"
+      "at": "2026-12-09"
      }
     },
     {
@@ -6555,10 +6555,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 26,
-      "c": "cloud",
+      "t": 28,
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-12-08"
+      "at": "2026-12-09"
      }
     },
     {
@@ -6575,10 +6575,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 22,
+      "t": 23,
       "c": "cloud",
       "src": "forecast",
-      "at": "2026-12-08"
+      "at": "2026-12-09"
      }
     },
     {
@@ -6598,7 +6598,7 @@ window.LEAGUE_DATA = {
       "t": 21,
       "c": "sun",
       "src": "forecast",
-      "at": "2026-12-08"
+      "at": "2026-12-09"
      }
     },
     {
@@ -6615,10 +6615,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 13,
+      "t": 14,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-08"
+      "at": "2026-12-09"
      }
     },
     {
@@ -6635,9 +6635,9 @@ window.LEAGUE_DATA = {
      "src": "SAFF Saudi Super Cup page (saff.com.sa/championship.php?id=455), checked 2 Dec 2026",
      "weather": {
       "t": 16,
-      "c": "partly",
+      "c": "clear",
       "src": "forecast",
-      "at": "2026-12-08"
+      "at": "2026-12-09"
      }
     },
     {
@@ -6654,9 +6654,9 @@ window.LEAGUE_DATA = {
      "src": "SAFF Saudi Super Cup page (saff.com.sa/championship.php?id=455), checked 2 Dec 2026",
      "weather": {
       "t": 16,
-      "c": "cloud",
+      "c": "clear",
       "src": "forecast",
-      "at": "2026-12-08"
+      "at": "2026-12-09"
      }
     },
     {
@@ -6673,10 +6673,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 22,
-      "c": "partly",
+      "t": 23,
+      "c": "clear",
       "src": "forecast",
-      "at": "2026-12-08"
+      "at": "2026-12-09"
      },
      "changes": [
       {
@@ -6737,10 +6737,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 27,
-      "c": "cloud",
+      "t": 25,
+      "c": "clear",
       "src": "forecast",
-      "at": "2026-12-08"
+      "at": "2026-12-09"
      },
      "changes": [
       {

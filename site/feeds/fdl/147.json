@@ -11,12 +11,12 @@
   "team": "العدالة",
   "pos": 10,
   "pts": 15,
-  "p": 13,
+  "p": 14,
   "w": 3,
   "d": 6,
-  "l": 4,
-  "gf": 20,
-  "ga": 22
+  "l": 5,
+  "gf": 22,
+  "ga": 25
  },
  "matches": [
   {
@@ -299,8 +299,11 @@
    "away": "العدالة",
    "venue": "ملعب نادي البكيرية (البكيرية)",
    "venueEn": "Al Bukiryah Club Stadium",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    3,
+    2
+   ],
    "changes": [
     {
      "field": "time",

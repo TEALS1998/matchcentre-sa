@@ -9,14 +9,14 @@
  "city": "عنيزة",
  "table": {
   "team": "النجمة",
-  "pos": 6,
-  "pts": 21,
-  "p": 13,
-  "w": 5,
+  "pos": 5,
+  "pts": 24,
+  "p": 14,
+  "w": 6,
   "d": 6,
   "l": 2,
-  "gf": 19,
-  "ga": 13
+  "gf": 22,
+  "ga": 15
  },
  "matches": [
   {
@@ -273,8 +273,11 @@
    "away": "العدالة",
    "venue": "ملعب نادي البكيرية (البكيرية)",
    "venueEn": "Al Bukiryah Club Stadium",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    3,
+    2
+   ],
    "changes": [
     {
      "field": "time",

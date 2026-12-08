@@ -4655,8 +4655,11 @@ window.LEAGUE_DATA = {
      "home": "الجبلين",
      "away": "الجندل",
      "venue": "استاد الأمير عبدالعزيز بن مساعد بن جلوي (حائل)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      2,
+      1
+     ],
      "weather": {
       "t": 14,
       "c": "sun",

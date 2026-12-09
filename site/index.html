@@ -1982,6 +1982,17 @@ button,input,select,textarea{font-family:inherit}
   .sbb b{font-size:17px!important}.sbb b.md{font-size:15px!important}.sbb b.lg{font-size:13px!important}
   .sbb em{font-size:9px!important}
   .jer{width:22px!important;height:22px!important}
+  /* LED boards: crisp letters on a phone (no dot mask, no glow) */
+  .sbb b i{-webkit-mask-image:none!important;mask-image:none!important}
+  .sbb .out b,.sbb .in b{filter:none!important;text-shadow:none!important;font-weight:800!important;letter-spacing:.03em!important}
+  .sbb>div.out,.sbb>div.in{background-image:none!important}
+  .sbb>div.out::after,.sbb>div.in::after{display:none!important}
+  .sbb .out em,.sbb .in em{text-shadow:none!important}
+  /* fixture calendar runs down the screen */
+  .rscroll.rvert{overflow:visible!important;margin:0!important;padding:0!important;mask-image:none!important;-webkit-mask-image:none!important}
+  .rscroll.rvert #runway{min-width:0!important}
+  /* points journey drawn at phone width */
+  #promo .prc{overflow:visible!important}#promo .prc svg{min-width:0!important}
 }
 </style>
 </head>
@@ -2606,7 +2617,37 @@ function tick(){if(!NX)return;const ms=Math.max(0,kickoff(NX)-new Date());
       <text x="${x}" y="${base+55+lo+dy}" text-anchor="middle" font-size="9.5" fill="#69717b">${tEn(m.home===US?m.away:m.home).replace(/^Al /,"")}</text>
       ${pl_&&m.score?`<text x="${x}" y="${base-16}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#262c36"${cup?` stroke="#f7f8f9" stroke-width="3" paint-order="stroke"`:""}>${gfga(m).join(":")}</text>`:""}
       ${!pl_?`<text x="${x}" y="${base-16}" text-anchor="middle" font-size="9.5" font-weight="600" fill="#4b5969">${D(m.date).getUTCDate()}</text>`:""}</g>`;});
-  {const rw=document.getElementById("runway"),wide=W>1400;rw.innerHTML=TH(`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Fixture timeline"${wide?` style="width:${Math.round(W*.86)}px;max-width:none"`:""}>${g}</svg>`);
+  /* on a phone the season runs down the screen instead of across it: nothing to scroll sideways */
+  if(innerWidth<640){const rw=document.getElementById("runway"),VW=Math.max(300,Math.min(600,innerWidth-48)),LX=78,TX=LX+20;
+    const anc=[...new Set(live.map(m=>m.date))].sort(),AY=[];let yy=56;anc.forEach((d0,k)=>{if(k)yy+=Math.max(44,days(anc[k-1],d0)*2.6);AY.push(yy);});
+    const Yd=iso=>{const t=D(iso).getTime();if(!anc.length)return 56;if(t<=D(anc[0]).getTime())return AY[0]-(D(anc[0])-t)/DAY*2.6;
+      for(let k=1;k<anc.length;k++){const t1=D(anc[k]).getTime();if(t<=t1){const t0=D(anc[k-1]).getTime();return AY[k-1]+(t-t0)/(t1-t0)*(AY[k]-AY[k-1]);}}
+      return AY[AY.length-1]+(t-D(anc[anc.length-1]).getTime())/DAY*2.6;};
+    const npp=MATCHES.filter(m=>m.status==="postponed").length,ext=MATCHES.filter(m=>m.status!=="postponed").flatMap(m=>[m.date,m.orig].filter(Boolean)).map(Yd),VH=Math.max(...ext,AY[AY.length-1]||0)+46+npp*36,y0=Math.min(...ext,56)-30;
+    let v=`<defs><marker id="ahv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3d7f78"/></marker><pattern id="hatchv" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#eceef0"/><rect width="3" height="6" fill="#c6cbd1"/></pattern></defs>`;
+    for(let y=start.getUTCFullYear(),mo=start.getUTCMonth();;){const iso=`${y}-${String(mo+1).padStart(2,"0")}-01`;if(D(iso)>end)break;const ym=Yd(iso);
+      if(ym>y0&&ym<VH){v+=`<line x1="0" x2="40" y1="${ym}" y2="${ym}" stroke="#d9d4cc" stroke-width="1.5"/><text x="0" y="${ym+14}" font-size="10.5" font-weight="800" letter-spacing="1.2" fill="#69717b">${MON_EN[mo].toUpperCase()}</text><text x="0" y="${ym+27}" font-size="10.5" font-weight="600" fill="#8a9099">${MON_AR[mo]}</text>`;}
+      mo++;if(mo>11){mo=0;y++;}}
+    v+=`<line x1="${LX}" x2="${LX}" y1="${AY[0]||56}" y2="${AY[AY.length-1]||56}" stroke="#c6cbd1" stroke-width="2"/>`;
+    live.forEach((m,k)=>{if(!k)return;const p=live[k-1],ya=Yd(p.date),yb=Yd(m.date),r=restBefore[m.id],tight=r<=4;
+      v+=`<line x1="${LX}" x2="${LX}" y1="${ya+10}" y2="${yb-10}" stroke="${tight?"#3d7f78":"#bdb7b0"}" stroke-width="${tight?4:2}" stroke-linecap="round"/>`;
+      if(yb-ya>34)v+=`<text x="${LX-9}" y="${(ya+yb)/2+4}" text-anchor="end" font-size="10.5" font-weight="700" fill="${tight?"#3d7f78":"#949ba3"}">${r}</text>`;});
+    const yt=Yd(TODAY);v+=`<line x1="${LX-26}" x2="${VW}" y1="${yt}" y2="${yt}" stroke="#145982" stroke-width="1.5" stroke-dasharray="3 3"/><rect x="${VW-92}" y="${yt-10}" width="92" height="20" rx="10" fill="#145982"/><text x="${VW-46}" y="${yt+4}" text-anchor="middle" font-size="10" font-weight="800" fill="#fff">TODAY · اليوم</text>`;
+    MATCHES.filter(m=>m.orig&&m.status!=="postponed").forEach(m=>{const ya=Yd(m.orig),yb=Yd(m.date),dd=days(m.orig,m.date),bx=LX-16-Math.min(14,Math.abs(yb-ya)*.04);
+      v+=`<circle cx="${LX}" cy="${ya}" r="6" fill="#f7f8f9" stroke="#3d7f78" stroke-width="1.5" stroke-dasharray="2 2"/><path d="M${LX-6} ${ya} C${bx} ${ya} ${bx} ${yb} ${LX-12} ${yb}" fill="none" stroke="#3d7f78" stroke-width="1.5" marker-end="url(#ahv)" opacity=".85"><title>moved ${dd} days · أُجّلت ${AN(dd,"day")}</title></path>`;});
+    MATCHES.filter(m=>m.status==="postponed").forEach((pp,k)=>{const yp=(AY[AY.length-1]||56)+48+k*36,o=pp.home===US?pp.away:pp.home;
+      v+=`<g class="m" data-tip="${tipFor(pp).replace(/"/g,"&quot;")}"><circle cx="${LX}" cy="${yp}" r="9" fill="url(#hatchv)" stroke="#c96f68" stroke-width="1.5"/><text x="${TX}" y="${yp-1}" font-size="11.5" font-weight="800" fill="#c96f68">R${pp.round} · ${esc(tEn(o))}</text><text x="${TX}" y="${yp+12}" font-size="10" font-weight="700" fill="#c96f68">Postponed, no date yet · مؤجلة بلا موعد</text></g>`;});
+    live.forEach(m=>{const y=Yd(m.date),r=resultOf(m),pl_=m.status==="played",cup=m.comp!=="league",home=m.home===US,o=home?m.away:m.home,t=D(m.date);
+      const fill=pl_?hexR(r):"#f7f8f9",stroke=pl_?"#f7f8f9":home?"#27333e":"#949ba3",lab=cup?CMP(m).tag:"R"+m.round,src=(/src="([^"]+)"/.exec(LOGO(o))||[])[1]||"";
+      const sc=pl_&&m.score?gfga(m).join(":"):"",when=`${t.getUTCDate()} ${MON_EN[t.getUTCMonth()]}${!pl_&&m.time?" · "+m.time:""}`;
+      v+=`<g class="m" data-tip="${tipFor(m).replace(/"/g,"&quot;")}"><circle cx="${LX}" cy="${y}" r="10" fill="${fill}" stroke="${stroke}" stroke-width="2"/><text x="${LX}" y="${y+3.5}" text-anchor="middle" font-size="9" font-weight="800" fill="${pl_?"#fff":"#262c36"}">${m.neutral?"N":home?"H":"A"}</text>
+        ${src?`<image href="${src}" x="${TX}" y="${y-11}" width="22" height="22"/>`:""}
+        <text x="${TX+28}" y="${y-2}" font-size="12" font-weight="800" fill="#27333e"><tspan fill="${cup?CMPCOL(m.comp):"#5c7aa0"}">${lab}</tspan> · ${esc(tEn(o))}</text>
+        <text x="${TX+28}" y="${y+12}" font-size="10.5" font-weight="600" fill="#69717b">${when}${m.orig?" · moved · مؤجلة":""}</text>
+        ${sc?`<text x="${VW-4}" y="${y+5}" text-anchor="end" font-size="15" font-weight="800" fill="${hexR(r)}">${sc}</text>`:""}</g>`;});
+    rw.innerHTML=TH(`<svg viewBox="0 ${y0} ${VW} ${VH-y0}" style="width:100%;height:auto;display:block" role="img" aria-label="Fixture timeline">${v}</svg>`);
+    rw.parentElement.classList.add("rvert");rw.parentElement.classList.remove("rwide");}
+  else  {const rw=document.getElementById("runway"),wide=W>1400;rw.innerHTML=TH(`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Fixture timeline"${wide?` style="width:${Math.round(W*.86)}px;max-width:none"`:""}>${g}</svg>`);
    rw.parentElement.classList.toggle("rwide",wide);
    if(wide){const sc=rw.parentElement;requestAnimationFrame(()=>{const f=(xt-pl)/(W-pl-pr);sc.scrollLeft=Math.max(0,f*sc.scrollWidth-sc.clientWidth*.45);});
      sc.insertAdjacentHTML("beforebegin",`<div class="rhint">⟷ Swipe or scroll sideways for the whole season <span class="ar">اسحب يمينًا ويسارًا لرؤية الموسم كاملًا</span></div>`);}}
@@ -4996,7 +5037,7 @@ h+=tk("Mathematically certain","الضمان الحسابي",secured(cD)?"✓":c
 /* chart: cumulative league points per match played */
 const lp=MATCHES.filter(m=>m.comp==="league"&&m.status==="played"&&m.score).sort((a,b)=>a.date<b.date?-1:1);
 let acc=0;const pts=[{x:0,y:0}].concat(lp.map((m,i)=>{const r=resultOf(m);acc+=r==="W"?3:r==="D"?1:0;return {x:i+1,y:acc,m,r};}));
-const W=660,H=330,pl=40,pr=118,pt=16,pb=40,top=Math.min(NR*3,Math.ceil((Math.max(proj,R.champ)+6)/10)*10);
+const PHn=innerWidth<640,W=PHn?Math.max(320,Math.min(600,innerWidth-44)):660,H=PHn?300:330,pl=PHn?30:40,pr=PHn?96:118,pt=16,pb=40,top=Math.min(NR*3,Math.ceil((Math.max(proj,R.champ)+6)/10)*10);
 const X=v=>pl+v/NR*(W-pl-pr),Y=v=>H-pb-v/top*(H-pt-pb);
 let g=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Points by match played, compared with the promotion pace">`;
 for(let v=0;v<=top;v+=20)g+=`<line x1="${pl}" x2="${W-pr}" y1="${Y(v)}" y2="${Y(v)}" stroke="#ece8e2"/><text x="${pl-8}" y="${Y(v)+4}" text-anchor="end" font-size="11" fill="#949ba3">${v}</text>`;

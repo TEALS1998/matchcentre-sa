@@ -542,6 +542,9 @@ tr.z1 td.pos::before{animation:glowbar 2.4s ease-in-out infinite}
   .dc-big{font-size:26px!important;margin-top:4px!important}
   .dc-nm{font-size:11.5px!important}.dc-cl{font-size:10px!important}
   .dc-f .dc-st{font-size:8.5px!important;padding:1px 5px!important}
+  /* position race drawn at phone width */
+  .bwrap{overflow-x:visible!important;padding:4px 0 6px!important}.bwrap svg{min-width:0!important}
+  .bp .nm{font-size:10.5px!important}.bp .nm2{font-size:9px!important}.bp .gx{font-size:10px!important}.bp .gy{font-size:10.5px!important}
 }
 </style>
 </head>
@@ -612,6 +615,12 @@ for(const t of Object.keys(L.teams||{}))if(!L.logos[t])L.logos[t]=ph(t);})();</s
 (()=>{
 const L=window.LEAGUE_DATA;if(!L)return;
 const S=L.seasons[L.current],TN=t=>L.teams[t]||t,LOGO=t=>L.logos[t]||"";
+/* current round from the fixtures themselves: SAFF's page can stay on an older round while postponed
+   matches from it are still unplayed. The latest round with a result counts; once all of it is played
+   (postponed matches set aside) the next round is the current one. */
+{const LGm=S.matches.filter(m=>(m.comp||"league")==="league"&&m.round),pr=LGm.filter(m=>m.status==="played").map(m=>+m.round);
+ if(pr.length){const last=Math.max(...pr),open=LGm.filter(m=>+m.round===last&&m.status==="upcoming").length,
+   cur=Math.min(S.totalRounds||34,open?last:last+1);if(!S.currentRound||cur>S.currentRound)S.currentRound=cur;}}
 /* the two leagues: names, table zones and the switch */
 const SPL=window.LG==="spl",LN=SPL?{en:"Saudi Pro League",ar:"دوري روشن",full:"دوري روشن السعودي",short:"SPL"}:{en:"First Division League",ar:"دوري الأولى",full:"دوري الدرجة الأولى للمحترفين",short:"FDL"};
 const ZN=p=>SPL?(p===1?"z1":p>=16?"z3":""):(p<=2?"z1":p<=6?"z2":"");
@@ -930,22 +939,23 @@ if(mio)mio.observe(kmap);else kmap.classList.add("go");
  for(let k=1;k<=N;k++)cum.slice().sort((a,b)=>{const A=st(a,k),B=st(b,k);return B.p-A.p||B.gd-A.gd||B.gf-A.gf||a.pos-b.pos;}).forEach((x,i)=>P[x.t][k]=i+1);
  const T=cum.length,lift=h=>{const m=/^#?([0-9a-f]{6})$/i.exec(h||"");if(!m)return h;let n=parseInt(m[1],16),c=[n>>16,n>>8&255,n&255];
    const L=(.2126*c[0]+.7152*c[1]+.0722*c[2])/255;if(L<.5){const k=(.5-L)/(1-L)+.1;c=c.map(v=>Math.round(v+(255-v)*k));}return "#"+c.map(v=>v.toString(16).padStart(2,"0")).join("");};
- const W2=1000,RH=34,l=74,r=210,tp=34,H2=tp+T*RH+12,X=k=>l+(k-1)*(W2-l-r)/Math.max(N-1,1),Y=p=>tp+(p-.5)*RH,SW=3;
+ /* on a phone the chart is drawn at the screen's own width, so it fits without sideways scrolling */
+ const PH=innerWidth<640,W2=PH?Math.max(320,Math.min(560,innerWidth-30)):1000,RH=PH?26:34,l=PH?30:74,r=PH?104:210,tp=PH?26:34,H2=tp+T*RH+12,X=k=>l+(k-1)*(W2-l-r)/Math.max(N-1,1),Y=p=>tp+(p-.5)*RH,SW=PH?2:3;
  let g=`<rect class="zb1" x="${l-30}" y="${tp}" width="${W2-l-r+60}" height="${2*RH}" rx="8"/><rect class="zb2" x="${l-30}" y="${tp+2*RH}" width="${W2-l-r+60}" height="${4*RH}" rx="8"/>`;
- for(let k=1;k<=N;k++)g+=`<line class="vr" x1="${X(k)}" x2="${X(k)}" y1="${tp-4}" y2="${tp+T*RH}"/><text class="gx" x="${X(k)}" y="${tp-12}" text-anchor="middle">${k}</text>`;
- g+=`<text class="gx" x="${l-40}" y="${tp-12}" text-anchor="end" style="letter-spacing:.12em">R</text>`;
- for(let p=1;p<=T;p++)g+=`<text class="gy ${ZN(p)}" x="${l-40}" y="${Y(p)+4}" text-anchor="end">${p}</text>`;
+ for(let k=1;k<=N;k++)g+=`<line class="vr" x1="${X(k)}" x2="${X(k)}" y1="${tp-4}" y2="${tp+T*RH}"/>${!PH||k===1||k===N||k%3===0?`<text class="gx" x="${X(k)}" y="${tp-12}" text-anchor="middle">${k}</text>`:""}`;
+ g+=`<text class="gx" x="${l-(PH?18:40)}" y="${tp-12}" text-anchor="end" style="letter-spacing:.12em">R</text>`;
+ for(let p=1;p<=T;p++)g+=`<text class="gy ${ZN(p)}" x="${l-(PH?14:40)}" y="${Y(p)+4}" text-anchor="end">${p}</text>`;
  g+=`<line class="zl" x1="${l-30}" x2="${W2-8}" y1="${tp+2*RH}" y2="${tp+2*RH}"/><line class="zl" x1="${l-30}" x2="${W2-8}" y1="${tp+6*RH}" y2="${tp+6*RH}"/>`;
  const path=t=>{let d="";for(let k=1;k<=N;k++){const x=X(k),y=Y(P[t][k]);if(k===1){d=`M${x},${y}`;continue;}const x0=X(k-1),y0=Y(P[t][k-1]),m=(x-x0)*.5;d+=`C${x0+m},${y0} ${x-m},${y} ${x},${y}`;}return d;};
  const RC={W:"#5fa37c",D:"#d2a941",L:"#c96f68"},RL={W:"W",D:"D",L:"L"};
  const HUE=i=>{const f=i/Math.max(T-1,1),h=(40-f*225+360)%360;return `hsl(${h.toFixed(0)} ${f<.06?85:58}% ${f<.06?66:63}%)`;};
  const clubs=cum.slice().sort((a,b)=>P[a.t][N]-P[b.t][N]).map((x,i)=>{const c=HUE(i),fp=P[x.t][N],sp=P[x.t][1];
    const nodes=x.form.map((f,j)=>{const k=j+1;if(k>N)return "";const m=f.m,o=m.home===x.t?m.away:m.home;
-     return `<g class="nd" transform="translate(${X(k)},${Y(P[x.t][k])})"><circle r="9" fill="${RC[f.r]}"/><text>${RL[f.r]}</text><title>${k} · ${TN(m.home)} ${m.score[0]}–${m.score[1]} ${TN(m.away)}</title></g>`;}).join("");
+     return `<g class="nd" transform="translate(${X(k)},${Y(P[x.t][k])})"><circle r="${PH?5.5:9}" fill="${RC[f.r]}"/>${PH?"":`<text>${RL[f.r]}</text>`}<title>${k} · ${TN(m.home)} ${m.score[0]}–${m.score[1]} ${TN(m.away)}</title></g>`;}).join("");
    return `<g class="cl${fp<=6?" hi":""}" data-t="${esc(x.t)}" style="--d:${(i*45)}ms"><path class="rib bg" d="${path(x.t)}" stroke-width="${SW+5}"/><path class="rib fg" d="${path(x.t)}" stroke-width="${SW}"/>${Array.from({length:N},(_,j)=>`<circle class="dt" r="3" cx="${X(j+1)}" cy="${Y(P[x.t][j+1])}"/>`).join("")}
-    <g class="st0" transform="translate(${X(1)-22},${Y(sp)})"><image href="${LOGO(x.t)}" x="-9" y="-9" width="18" height="18"/></g>${nodes}
-    <g class="end" transform="translate(${X(N)+24},${Y(fp)})"><circle r="13"/><image href="${LOGO(x.t)}" x="-9" y="-9" width="18" height="18"/>
-     <text class="nm" x="22" y="1">${esc(TN(x.t))}</text><text class="nm2" x="22" y="13">${st(x,N).p} pts · ${sp>fp?"▲"+(sp-fp):sp<fp?"▼"+(fp-sp):"="} since R1</text></g></g>`;}).reverse().join("");
+    ${PH?"":`<g class="st0" transform="translate(${X(1)-22},${Y(sp)})"><image href="${LOGO(x.t)}" x="-9" y="-9" width="18" height="18"/></g>`}${nodes}
+    <g class="end" transform="translate(${X(N)+(PH?16:24)},${Y(fp)})"><circle r="${PH?10:13}"/><image href="${LOGO(x.t)}" x="${PH?-7:-9}" y="${PH?-7:-9}" width="${PH?14:18}" height="${PH?14:18}"/>
+     <text class="nm" x="${PH?15:22}" y="${PH?0:1}">${esc(TN(x.t))}</text><text class="nm2" x="${PH?15:22}" y="${PH?10:13}">${st(x,N).p} pts${PH?"":` · ${sp>fp?"▲"+(sp-fp):sp<fp?"▼"+(fp-sp):"="} since R1`}</text></g></g>`;}).reverse().join("");
  /* the story chips */
  const best=(f,cmp)=>cum.reduce((a,b)=>cmp(f(b),f(a))?b:a);
  let climb=null,cv=0,fall=null,fv=0;cum.forEach(x=>{for(let k=1;k<N;k++){const d=P[x.t][k]-P[x.t][N];if(d>cv){cv=d;climb=x;}if(-d>fv){fv=-d;fall=x;}}});

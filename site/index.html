@@ -1991,6 +1991,9 @@ button,input,select,textarea{font-family:inherit}
   /* fixture calendar runs down the screen */
   .rscroll.rvert{overflow:visible!important;margin:0!important;padding:0!important;mask-image:none!important;-webkit-mask-image:none!important}
   .rscroll.rvert #runway{min-width:0!important}
+  /* reports on a phone: solid backdrop so the page behind does not show through, buttons stay on top */
+  #rpOv.rpov{background:#141c28!important;padding:12px 8px!important}
+  #rpOv .rpbar{position:sticky;top:-12px;z-index:3;background:#141c28;padding:10px 4px!important;margin:-12px -8px 10px!important}
   /* points journey drawn at phone width */
   #promo .prc{overflow:visible!important}#promo .prc svg{min-width:0!important}
 }

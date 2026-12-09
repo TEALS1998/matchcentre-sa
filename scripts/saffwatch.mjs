@@ -28,7 +28,7 @@ const readJSON = (f, d) => { try { return JSON.parse(fs.readFileSync(f, "utf8"))
 async function grab(url) {
   try {
     const r = await fetch(url, { headers: { "user-agent": UA, "accept-language": "ar,en;q=0.8" }, redirect: "follow", signal: AbortSignal.timeout(20000) });
-    const body = r.headers.get("content-type")?.match(/text|xml|json|javascript/) ? await r.text() : "";
+    const t = r.headers.get("content-type") || "", body = (/text|xml|json|javascript|ecmascript/.test(t) || /\.m?js(\?|$)/.test(url)) ? (await r.text()).slice(0, 8e6) : "";
     return { status: r.status, url: r.url, type: (r.headers.get("content-type") || "").split(";")[0], body };
   } catch (e) { return { status: 0, url, type: "", body: "", err: e.name === "TimeoutError" ? "timeout" : e.message }; }
 }
@@ -68,7 +68,7 @@ async function look(now) {
     // strings in the bundle that look like data addresses (paths, .php pages, query strings)
     for (const m of r.body.matchAll(/["'`]((?:https?:\/\/[^"'`\s]{3,120})|(?:\/?[A-Za-z0-9_.-]+\/[A-Za-z0-9_./?=&{}$-]{2,100})|(?:[A-Za-z0-9_-]+\.php[^"'`\s]{0,60}))["'`]/g))
       if (/php|api|json|champ|compet|league|stand|match|fixture|club|team|season|result|news/i.test(m[1]) && !/\.(css|svg|png|jpe?g|webp|woff2?)$/i.test(m[1])) found.paths.add(m[1]);
-    if (process.env.DEEP) log("script", u, "size", r.body.length, "fetch", (r.body.match(/fetch\(/g) || []).length, "axios", /axios/.test(r.body));
+    if (process.env.DEEP) log("script", u, "status", r.status, "type", r.type, "size", r.body.length, "fetch", (r.body.match(/fetch\(/g) || []).length, "axios", /axios/.test(r.body));
     // a bundle that loads other chunks: follow up to 4 of them
     if (found.scripts < 10) for (const m of [...r.body.matchAll(/["'`]((?:\.?\/)?(?:assets|static|_next|js)\/[A-Za-z0-9._/-]+\.js)["'`]/g)].slice(0, 4)) { const c = new URL(m[1], u).href; if (!js.includes(c)) { js.push(c); found.scripts++; } }
   }

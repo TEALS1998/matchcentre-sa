@@ -1,6 +1,6 @@
 {
- "fp": "d95edb9607e56664",
- "at": "2026-12-09T16:38:06.613Z",
+ "fp": "6bd8b17104919f0b",
+ "at": "2026-12-09T16:42:09.130Z",
  "pages": {
   "home": {
    "status": 200,
@@ -13,20 +13,22 @@
    "keyLinks": 0,
    "scripts": 1,
    "scriptUrls": [
-    "https://www.saff.com.sa/assets/index-ZcPqiubC.js"
+    "https://www.saff.com.sa/assets/index-CyVMc5EE.js"
    ]
   },
   "en": {
-   "status": 0,
-   "err": "timeout",
+   "status": 200,
+   "err": null,
    "url": "https://www.saff.com.sa/en/",
-   "title": "",
+   "title": "الاتحاد السعودي لكرة القدم",
    "refresh": null,
-   "text": 0,
+   "text": 26,
    "tables": 0,
    "keyLinks": 0,
-   "scripts": 0,
-   "scriptUrls": []
+   "scripts": 1,
+   "scriptUrls": [
+    "https://www.saff.com.sa/assets/index-CyVMc5EE.js"
+   ]
   },
   "fdl": {
    "status": 200,
@@ -39,7 +41,7 @@
    "keyLinks": 0,
    "scripts": 1,
    "scriptUrls": [
-    "https://www.saff.com.sa/assets/index-ZcPqiubC.js"
+    "https://www.saff.com.sa/assets/index-CyVMc5EE.js"
    ]
   },
   "spl": {
@@ -53,22 +55,20 @@
    "keyLinks": 0,
    "scripts": 1,
    "scriptUrls": [
-    "https://www.saff.com.sa/assets/index-ZcPqiubC.js"
+    "https://www.saff.com.sa/assets/index-CyVMc5EE.js"
    ]
   },
   "robots": {
-   "status": 200,
-   "err": null,
+   "status": 0,
+   "err": "timeout",
    "url": "https://www.saff.com.sa/robots.txt",
-   "title": "الاتحاد السعودي لكرة القدم",
+   "title": "",
    "refresh": null,
-   "text": 26,
+   "text": 0,
    "tables": 0,
    "keyLinks": 0,
-   "scripts": 1,
-   "scriptUrls": [
-    "https://www.saff.com.sa/assets/index-ZcPqiubC.js"
-   ]
+   "scripts": 0,
+   "scriptUrls": []
   },
   "sitemap": {
    "status": 200,
@@ -81,7 +81,7 @@
    "keyLinks": 0,
    "scripts": 1,
    "scriptUrls": [
-    "https://www.saff.com.sa/assets/index-ZcPqiubC.js"
+    "https://www.saff.com.sa/assets/index-CyVMc5EE.js"
    ]
   }
  }

@@ -53,7 +53,8 @@ window.SOFA_WIDGET = { // Sofascore's own widgets (embed codes from widgets.sofa
     standings: { src: "https://widgets.sofascore.com/embed/tournament/3708/season/99275/standings?widgetTitle=Saudi+Pro+League&showCompetitionLogo=true&widgetTheme=light", h: 1043, w: 768 },
     fixtures: { src: "https://widgets.sofascore.com/embed/fixtures?eventIds=17528395,17528407,17530853,17530848,17528396,17530849,17528408,17528398,17528406&showCompetitionLogo=true&widgetTitle=Saudi+Pro+League&widgetTheme=light", h: 1086, w: 480 } },
   fdl: {
-    standings: { src: "https://widgets.sofascore.com/embed/tournament/47092/season/99452/standings?widgetTitle=Saudi+First+Division+League&showCompetitionLogo=true&widgetTheme=light", h: 1043, w: 768 } } }; // Sofascore's own standings widget (iframe src from widgets.sofascore.com), shown only while SAFF is down
+    standings: { src: "https://widgets.sofascore.com/embed/tournament/47092/season/99452/standings?widgetTitle=Saudi+First+Division+League&showCompetitionLogo=true&widgetTheme=light", h: 1043, w: 768 },
+    fixtures: { src: "https://widgets.sofascore.com/embed/fixtures?eventIds=16652093,16652090,16652091,16652092,16652094,16652096,16652095,16652089,16652097&showCompetitionLogo=true&widgetTitle=Saudi+First+Division+League&widgetTheme=light", h: 1086, w: 480 } } }; // Sofascore's own standings widget (iframe src from widgets.sofascore.com), shown only while SAFF is down
 (()=>{
 function notice(){
   const D=window.LEAGUE_DATA; if(!D||!D.saff||!D.saff.down||document.getElementById("saffdown"))return;

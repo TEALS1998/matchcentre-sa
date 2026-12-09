@@ -567,7 +567,7 @@ tr.z1 td.pos::before{animation:glowbar 2.4s ease-in-out infinite}
 window.LG=new URLSearchParams(location.search).get("league")==="spl"?"spl":"fdl";window.LGF=window.LG==="spl"?"-spl":"";window.LGQ=window.LG==="spl"?"league=spl&":"";
 /* Live data: always load the newest data file (one fresh copy a minute, never a stale cache). */
 document.write('<script src="data'+LGF+'.js?v='+Math.floor(Date.now()/60000)+'"><\/script>');</script>
-<script src="comps.js?v=10"></script>
+<script src="comps.js?v=11"></script>
 <script src="predict.js?v=1"></script>
 <script>/* Auto update: every 30 seconds read data.js again; when a result, table or fixture changes, reload in place (same club, same scroll). */
 (()=>{const fp=o=>{const s=JSON.stringify(o);let h=0;for(let i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))|0;return s.length+":"+h;};

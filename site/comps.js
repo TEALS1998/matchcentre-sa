@@ -48,9 +48,12 @@ window.CMPLIGHT=(m,x,y,k=1)=>{const c=CMPCOL(m.comp),gid="fl"+String(m.id||m.com
    [-6,-2,2,6].map(o=>`<circle cx="${(x+o*k).toFixed(1)}" cy="${(y-48*k).toFixed(1)}" r="${(1.1*k).toFixed(2)}" fill="#fff"/>`).join("");};
 /* SAFF status notice: when the updater could not read saff.com.sa, say so at the top of the page,
    and say which results are provisional (from Wikipedia or entered by hand) until SAFF confirms them. */
-window.SOFA_WIDGET = {
-  spl: { en: "https://widgets.sofascore.com/embed/tournament/3708/season/99275/standings?widgetTitle=Saudi+Pro+League&showCompetitionLogo=true&widgetTheme=light", ar: "" },
-  fdl: { en: "https://widgets.sofascore.com/embed/tournament/47092/season/99452/standings?widgetTitle=Saudi+First+Division+League&showCompetitionLogo=true&widgetTheme=light", ar: "" } }; // Sofascore's own standings widget (iframe src from widgets.sofascore.com), shown only while SAFF is down
+window.SOFA_WIDGET = { // Sofascore's own widgets (embed codes from widgets.sofascore.com), shown only while SAFF is down
+  spl: {
+    standings: { src: "https://widgets.sofascore.com/embed/tournament/3708/season/99275/standings?widgetTitle=Saudi+Pro+League&showCompetitionLogo=true&widgetTheme=light", h: 1043, w: 768 },
+    fixtures: { src: "https://widgets.sofascore.com/embed/fixtures?eventIds=17528395,17528407,17530853,17530848,17528396,17530849,17528408,17528398,17528406&showCompetitionLogo=true&widgetTitle=Saudi+Pro+League&widgetTheme=light", h: 1086, w: 480 } },
+  fdl: {
+    standings: { src: "https://widgets.sofascore.com/embed/tournament/47092/season/99452/standings?widgetTitle=Saudi+First+Division+League&showCompetitionLogo=true&widgetTheme=light", h: 1043, w: 768 } } }; // Sofascore's own standings widget (iframe src from widgets.sofascore.com), shown only while SAFF is down
 (()=>{
 function notice(){
   const D=window.LEAGUE_DATA; if(!D||!D.saff||!D.saff.down||document.getElementById("saffdown"))return;
@@ -85,7 +88,8 @@ function notice(){
    #sdmodal .sd-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
    #sdmodal .sd-head b{font-size:14px;color:#f0b43c}#sdmodal .sd-head .ar{color:#e9eef2;font-weight:600;margin-inline-start:8px}
    #sdmodal .sd-close{border:1px solid rgba(233,238,242,.3);background:none;color:#e9eef2;width:30px;height:30px;border-radius:50%;cursor:pointer;flex:none}
-   #sdmodal iframe{display:block;width:100%;height:1043px;border:0;margin:10px auto 6px;border-radius:12px;background:#fff}
+   #sdmodal .sd-tabs{display:flex;gap:6px;margin-top:12px}#sdmodal .sd-tabs button{border:1px solid rgba(233,238,242,.3);background:none;color:#e9eef2;border-radius:999px;padding:6px 14px;font:inherit;font-size:12.5px;cursor:pointer}#sdmodal .sd-tabs button.on{background:#f0b43c;border-color:#f0b43c;color:#1b1406;font-weight:700}#sdmodal .sd-tabs .ar{margin-inline-start:4px}
+   #sdmodal iframe{display:block;width:100%;border:0;margin:10px auto 6px;border-radius:12px;background:#fff}
    #sdmodal .sd-key{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:rgba(233,238,242,.85);margin-top:10px}#sdmodal .sd-key b{color:#f0b43c;margin-inline-end:3px}
    #sdmodal .sd-cr{font-size:11.5px;color:rgba(233,238,242,.7)}#sdmodal .sd-cr a{color:#f0b43c}
    #saffdown .sd-lang{display:flex;justify-content:center;gap:6px;margin-top:10px}#saffdown .sd-lang button{border:1px solid rgba(233,238,242,.3);background:none;color:#e9eef2;border-radius:999px;padding:4px 14px;font:inherit;font-size:12px;cursor:pointer}#saffdown .sd-lang button.on{background:#f0b43c;border-color:#f0b43c;color:#1b1406;font-weight:700}
@@ -98,20 +102,25 @@ function notice(){
     <span class="sd-tm"><b>${hm}</b><span><small>Down since ${day===today?"today":whenE.split(",")[0]} · ${dur[0]}</small><small dir="rtl">متوقف منذ ${day===today?"اليوم":whenA.split(" ").slice(0,2).join(" ")} · ${dur[1]}</small></span></span>
     <span class="sd-msg">New results and schedule changes may arrive late${prov?`. ${prov} result${prov>1?"s are":" is"} provisional until SAFF confirms`:""}.<span class="ar">قد تتأخر النتائج الجديدة وتعديلات المواعيد${prov?(prov>1?`، وفيه ${prov} نتائج مؤقتة إلى أن يؤكدها الاتحاد`:"، وفيه نتيجة واحدة مؤقتة إلى أن يؤكدها الاتحاد"):""}.</span></span>
     <button class="sd-x" aria-label="Close · إغلاق" title="Close · إغلاق">✕</button>
-    ${w&&(w.en||w.ar)?`<button class="sd-open">▸ Live table from Sofascore <span class="ar">الترتيب المباشر من Sofascore</span></button>`:""}
+    ${w&&Object.keys(w).length?`<button class="sd-open">▸ Live table and matches from Sofascore <span class="ar">الترتيب والمباريات من Sofascore</span></button>`:""}
    </div>`;
   el.querySelector(".sd-x").onclick=()=>el.remove();
   /* the Sofascore table opens in its own window over the page, which scrolls on its own */
   const ob=el.querySelector(".sd-open");
   if(ob)ob.onclick=()=>{
     const md=document.createElement("div");md.id="sdmodal";md.setAttribute("role","dialog");md.setAttribute("aria-label","Live table · الترتيب المباشر");
-    md.innerHTML=`<div class="sd-card"><div class="sd-head"><b>Live table from Sofascore <span class="ar">الترتيب المباشر من Sofascore</span></b><button class="sd-close" aria-label="Close · إغلاق">✕</button></div>
-      <div class="sd-key" dir="rtl">${[["P","لعب"],["W","فوز"],["D","تعادل"],["L","خسارة"],["DIFF","فارق الأهداف"],["Goals","له : عليه"],["Last 5","آخر 5 مباريات"],["PTS","النقاط"],["ASR","متوسط تقييم Sofascore"]].map(([e,a])=>`<span><b dir="ltr">${e}</b> ${a}</span>`).join("")}</div><iframe src="${w.ar||w.en}" title="Standings · الترتيب" scrolling="no" loading="lazy"></iframe><div class="sd-cr">Standings provided by <a target="_blank" rel="noopener" href="https://sofascore.com/">Sofascore</a> · الترتيب من Sofascore (بالإنجليزي فقط عندهم، ومفتاح الأعمدة بالعربي فوق الجدول)</div></div>`;
+    const TAB={standings:["Table","الترتيب","Standings"],fixtures:["Matches","المباريات","Fixtures"],cup:["King's Cup","كأس الملك","Cup tree"]};
+    const ks=Object.keys(w).filter(k=>TAB[k]);
+    const KEY=`<div class="sd-key" dir="rtl">${[["P","لعب"],["W","فوز"],["D","تعادل"],["L","خسارة"],["DIFF","فارق الأهداف"],["Goals","له : عليه"],["Last 5","آخر 5 مباريات"],["PTS","النقاط"],["ASR","متوسط تقييم Sofascore"]].map(([e,a])=>`<span><b dir="ltr">${e}</b> ${a}</span>`).join("")}</div>`;
+    const pane=k=>`${k==="standings"?KEY:""}<iframe src="${w[k].src}" title="${TAB[k][2]} · ${TAB[k][1]}" scrolling="no" loading="lazy" style="height:${w[k].h}px;max-width:${w[k].w}px"></iframe><div class="sd-cr">${TAB[k][2]} provided by <a target="_blank" rel="noopener" href="https://sofascore.com/">Sofascore</a> · ${TAB[k][1]} من Sofascore، بالإنجليزي فقط عندهم</div>`;
+    md.innerHTML=`<div class="sd-card"><div class="sd-head"><b>From Sofascore <span class="ar">من Sofascore</span></b><button class="sd-close" aria-label="Close · إغلاق">✕</button></div>
+      ${ks.length>1?`<div class="sd-tabs" role="tablist">${ks.map((k,i)=>`<button role="tab" data-k="${k}" class="${i?"":"on"}">${TAB[k][0]} <span class="ar">${TAB[k][1]}</span></button>`).join("")}</div>`:""}
+      <div class="sd-pane">${pane(ks[0])}</div></div>`;
+    md.querySelectorAll(".sd-tabs button").forEach(b=>b.onclick=()=>{md.querySelectorAll(".sd-tabs button").forEach(x=>x.classList.toggle("on",x===b));md.querySelector(".sd-pane").innerHTML=pane(b.dataset.k);});
     const close=()=>{md.remove();document.documentElement.style.overflow="";removeEventListener("keydown",esc);};
     const esc=e=>{if(e.key==="Escape")close();};
     md.onclick=e=>{if(e.target===md)close();};md.querySelector(".sd-close").onclick=close;addEventListener("keydown",esc);
     document.documentElement.style.overflow="hidden";document.body.appendChild(md);md.querySelector(".sd-close").focus();};
-  el.querySelectorAll(".sd-lang button").forEach(b=>b.onclick=()=>{el.querySelectorAll(".sd-lang button").forEach(x=>x.classList.toggle("on",x===b));el.querySelector("iframe").src=w[b.dataset.l];});
   document.body.prepend(el);
 }
 addEventListener("load",()=>{setTimeout(notice,300);setTimeout(notice,2500);});

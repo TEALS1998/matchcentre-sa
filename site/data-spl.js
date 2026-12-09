@@ -10535,6 +10535,6 @@ window.LEAGUE_DATA = {
  },
  "saff": {
   "down": true,
-  "since": "2026-12-09T11:52:20.847Z"
+  "since": "2026-12-09T09:00:39Z"
  }
 };

@@ -68,7 +68,7 @@ async function look(now) {
     // strings in the bundle that look like data addresses (paths, .php pages, query strings)
     for (const m of r.body.matchAll(/["'`]((?:https?:\/\/[^"'`\s]{3,120})|(?:\/?[A-Za-z0-9_.-]+\/[A-Za-z0-9_./?=&{}$-]{2,100})|(?:[A-Za-z0-9_-]+\.php[^"'`\s]{0,60}))["'`]/g))
       if (/php|api|json|champ|compet|league|stand|match|fixture|club|team|season|result|news/i.test(m[1]) && !/\.(css|svg|png|jpe?g|webp|woff2?)$/i.test(m[1])) found.paths.add(m[1]);
-    if (process.env.DEEP) log("script", u, "status", r.status, "type", r.type, "size", r.body.length, "fetch", (r.body.match(/fetch\(/g) || []).length, "axios", /axios/.test(r.body));
+    log("script", u, "status", r.status, "type", r.type, "size", r.body.length, "fetch", (r.body.match(/fetch\(/g) || []).length, "axios", /axios/.test(r.body));
     // a bundle that loads other chunks: follow up to 4 of them
     if (found.scripts < 10) for (const m of [...r.body.matchAll(/["'`]((?:\.?\/)?(?:assets|static|_next|js)\/[A-Za-z0-9._/-]+\.js)["'`]/g)].slice(0, 4)) { const c = new URL(m[1], u).href; if (!js.includes(c)) { js.push(c); found.scripts++; } }
   }
@@ -93,7 +93,6 @@ async function main() {
   const brief = Object.fromEntries(Object.entries(now).map(([k, v]) => [k, { status: v.status, err: v.err, url: v.url, title: v.title, refresh: v.refresh, text: v.text, tables: v.tables, keyLinks: v.links.filter((l) => KEY.test(l)).length, scripts: v.scripts.length, scriptUrls: v.scripts.slice(0, 6) }]));
   log("fingerprint", f, prev ? (prev.fp === f ? "(same)" : `(was ${prev.fp})`) : "(first run)");
   for (const [k, v] of Object.entries(brief)) log(k, v.status, v.err || "", "text", v.text, "rows", v.tables, "links", v.keyLinks, "scripts", v.scripts, v.url !== PAGES.find((p) => p[0] === k)[1] ? "→ " + v.url : "");
-  if (prev && prev.fp === f && !process.env.DEEP) return;
 
   const found = await look(now), was = prev?.pages || {};
   // the same change on several pages is told once, with the pages named
@@ -115,12 +114,13 @@ async function main() {
   if (found.api.length) lines.push("Addresses in scripts: " + found.api.join(", "));
   if (found.paths.length) lines.push("League links: " + found.paths.slice(0, 8).join(", "));
   for (const [t, ks] of ch) lines.push(`${ks.join("/")}: ${t}`);
+  log("found", JSON.stringify(found));
+  if (prev && prev.fp === f) return;
   const entry = { at: new Date().toISOString(), fp: f, back, changes: lines, found };
   const hist = readJSON(path.join(STATE, "saff-history.json"), []); hist.unshift(entry);
   fs.writeFileSync(path.join(STATE, "saff-history.json"), JSON.stringify(hist.slice(0, 60), null, 1) + "\n");
   fs.writeFileSync(path.join(STATE, "saff-watch.json"), JSON.stringify({ fp: f, at: entry.at, pages: brief }, null, 1) + "\n");
-  log("found", JSON.stringify(found));
-  if (!prev || prev.fp === f) { log(prev ? "deep look only" : "first fingerprint stored"); return; }
+  if (!prev) { log("first fingerprint stored"); return; }
   log("changed:", lines.join(" | ") || "structure only");
   await send(back ? "موقع الاتحاد تغيّر · الجداول رجعت" : "موقع الاتحاد تغيّر",
     (back ? "صفحات الدوري فيها جداول من جديد، والتحديث بيقرأها لحاله.\n" : "في تغيير على موقع الاتحاد. التفاصيل:\n") +

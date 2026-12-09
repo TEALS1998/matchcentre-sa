@@ -620,7 +620,7 @@ const S=L.seasons[L.current],TN=t=>L.teams[t]||t,LOGO=t=>L.logos[t]||"";
    (postponed matches set aside) the next round is the current one. */
 {const LGm=S.matches.filter(m=>(m.comp||"league")==="league"&&m.round),pr=LGm.filter(m=>m.status==="played").map(m=>+m.round);
  if(pr.length){const last=Math.max(...pr),open=LGm.filter(m=>+m.round===last&&m.status==="upcoming").length,
-   cur=Math.min(S.totalRounds||34,open?last:last+1);if(!S.currentRound||cur>S.currentRound)S.currentRound=cur;}}
+   cur=Math.min(S.totalRounds||34,open?last:last+1);if(!S.currentRound||cur>S.currentRound)S.currentRound=cur;S.lastPlayedRound=last;}}
 /* the two leagues: names, table zones and the switch */
 const SPL=window.LG==="spl",LN=SPL?{en:"Saudi Pro League",ar:"دوري روشن",full:"دوري روشن السعودي",short:"SPL"}:{en:"First Division League",ar:"دوري الأولى",full:"دوري الدرجة الأولى للمحترفين",short:"FDL"};
 const ZN=p=>SPL?(p===1?"z1":p>=16?"z3":""):(p<=2?"z1":p<=6?"z2":"");
@@ -663,7 +663,7 @@ for(const t in rec){let n=0;for(let i=rec[t].form.length-1;i>=0&&rec[t].form[i].
 const goals=played.reduce((s,m)=>s+m.score[0]+m.score[1],0),hw=played.filter(m=>m.score[0]>m.score[1]).length,dr=played.filter(m=>m.score[0]===m.score[1]).length,aw=played.length-hw-dr;
 const pct=n=>played.length?Math.round(n/played.length*100):0,total=(S.totalRounds||34)*rows.length/2;
 const K=[["Matches played","المباريات الملعوبة",played.length,`of ${total}`,`${Math.round(played.length/total*100)}% of the season`,`${Math.round(played.length/total*100)}٪ من الموسم`],
- ["Round","الجولة",S.currentRound||"–",`of ${S.totalRounds||34}`,"Current round on SAFF","الجولة الحالية في موقع الاتحاد"],
+ ["Round","الجولة",S.currentRound||"–",`of ${S.totalRounds||34}`,S.lastPlayedRound?"Results up to round "+S.lastPlayedRound:"Current round","الجولة الحالية"+(S.lastPlayedRound?" · النتائج حتى الجولة "+S.lastPlayedRound:"")],
  ["Goals","الأهداف",goals,"",`${(goals/(played.length||1)).toFixed(2)} per match`,`${(goals/(played.length||1)).toFixed(2)} في المباراة`],
  ["Home wins","فوز صاحب الأرض",pct(hw)+"%","",`${hw} matches`,`${hw} مباراة`],
  ["Draws","تعادل",pct(dr)+"%","",`${dr} matches`,`${dr} مباراة`],

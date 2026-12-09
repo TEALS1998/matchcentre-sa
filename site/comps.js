@@ -50,7 +50,7 @@ window.CMPLIGHT=(m,x,y,k=1)=>{const c=CMPCOL(m.comp),gid="fl"+String(m.id||m.com
    and say which results are provisional (from Wikipedia or entered by hand) until SAFF confirms them. */
 window.SOFA_WIDGET = {
   spl: { en: "https://widgets.sofascore.com/embed/tournament/3708/season/99275/standings?widgetTitle=Saudi+Pro+League&showCompetitionLogo=true&widgetTheme=light", ar: "" },
-  fdl: { en: "", ar: "" } }; // Sofascore's own standings widget (iframe src from widgets.sofascore.com), shown only while SAFF is down
+  fdl: { en: "https://widgets.sofascore.com/embed/tournament/47092/season/99452/standings?widgetTitle=Saudi+First+Division+League&showCompetitionLogo=true&widgetTheme=light", ar: "" } }; // Sofascore's own standings widget (iframe src from widgets.sofascore.com), shown only while SAFF is down
 (()=>{
 function notice(){
   const D=window.LEAGUE_DATA; if(!D||!D.saff||!D.saff.down||document.getElementById("saffdown"))return;

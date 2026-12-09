@@ -1,5 +1,77 @@
 [
  {
+  "at": "2026-12-09T16:20:55.785Z",
+  "fp": "0c54fe6daab7cd17",
+  "back": false,
+  "changes": [
+   "Hosts: reactjs.org, reactrouter.com, github.com, www.i18next.com, saff-ti.com, my.saff.sa",
+   "Addresses in scripts: saff-ti.com/SAFF-Backend/public/api/v1",
+   "League links: assets/championshipMapper-DtM6Jfqw.js, assets/PageNewsSection-uLpasDjz.js, assets/useNewsByType-PU8NEyI1.js, assets/MediaCenterNewsArticle-CCPP-4ij.js, assets/MediaCenterNewsParts-DdTu3ULi.js, assets/ArchivedNewsPage-DRpeCS8q.js, assets/CategoryNewsDetailView-CIIyYzgp.js, assets/ChampionshipsPage-Cs2SSR_C.js"
+  ],
+  "found": {
+   "hosts": [
+    "reactjs.org",
+    "reactrouter.com",
+    "github.com",
+    "www.i18next.com",
+    "saff-ti.com",
+    "my.saff.sa"
+   ],
+   "paths": [
+    "assets/championshipMapper-DtM6Jfqw.js",
+    "assets/PageNewsSection-uLpasDjz.js",
+    "assets/useNewsByType-PU8NEyI1.js",
+    "assets/MediaCenterNewsArticle-CCPP-4ij.js",
+    "assets/MediaCenterNewsParts-DdTu3ULi.js",
+    "assets/ArchivedNewsPage-DRpeCS8q.js",
+    "assets/CategoryNewsDetailView-CIIyYzgp.js",
+    "assets/ChampionshipsPage-Cs2SSR_C.js",
+    "assets/useChampionshipsHook-DwjhvDQT.js",
+    "assets/CompetitionPageGraphic-cOhcBtBZ.js",
+    "assets/ChampionshipDetailPage-BLRWAaLo.js",
+    "assets/FootballChampionshipsPage-CNoRlZ-4.js",
+    "assets/MatchDetailsPage-9H6eoKBf.js",
+    "assets/MatchCalendarPage-C1opCMs6.js",
+    "assets/NationalTeamsPage-U9SlPoax.js",
+    "assets/useNationalTeamsHook-ZzA4hKEl.js",
+    "assets/NationalTeamDetailPage-BEmOM6J7.js",
+    "assets/newspaper-BM8G8bFE.js",
+    "assets/CmsNewsPanel-CvgAmbvc.js",
+    "assets/CmsNewsCategoriesPanel-CLMzaeBh.js",
+    "/Media-Center/Archived-News",
+    "/cms/news",
+    "/cms/news/categories",
+    "/National-Teams/${e}",
+    "/Championships/${e}",
+    "application/json",
+    "/locales/{{lng}}/{{ns}}.json",
+    "http://127.0.0.1:8000/api/v1",
+    "https://saff-ti.com/SAFF-Backend/public/api/v1",
+    "./ArchivedNewsPage-DRpeCS8q.js",
+    "./ChampionshipsPage-Cs2SSR_C.js",
+    "./ChampionshipDetailPage-BLRWAaLo.js",
+    "./FootballChampionshipsPage-CNoRlZ-4.js",
+    "./MatchDetailsPage-9H6eoKBf.js",
+    "./MatchCalendarPage-C1opCMs6.js",
+    "./NationalTeamsPage-U9SlPoax.js",
+    "./NationalTeamDetailPage-BEmOM6J7.js",
+    "./CmsNewsPanel-CvgAmbvc.js",
+    "./CmsNewsCategoriesPanel-CLMzaeBh.js",
+    "/Championships/Football"
+   ],
+   "api": [
+    "saff-ti.com/SAFF-Backend/public/api/v1"
+   ],
+   "scripts": [
+    "https://www.saff.com.sa/SAFF/assets/index-DVfwy89A.js",
+    "https://www.saff.com.sa/SAFF/assets/assets/LandingPage-DYi5BnYd.js",
+    "https://www.saff.com.sa/SAFF/assets/assets/Footer-IQxLbvtB.js",
+    "https://www.saff.com.sa/SAFF/assets/assets/search-CvOaJIej.js",
+    "https://www.saff.com.sa/SAFF/assets/assets/createLucideIcon-Dyhi4PSw.js"
+   ]
+  }
+ },
+ {
   "at": "2026-12-09T16:15:42.971Z",
   "fp": "cf9060765ea8b846",
   "back": false,

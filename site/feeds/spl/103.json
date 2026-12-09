@@ -373,8 +373,11 @@
    "away": "الاتحاد",
    "venue": "استاد زعبيل (دبي)",
    "venueEn": "Zabeel Stadium, Dubai",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    4,
+    2
+   ],
    "changes": []
   },
   {

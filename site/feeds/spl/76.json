@@ -397,8 +397,11 @@
    "away": "الشمال القطري",
    "venue": "استاد الأمير محمد بن فهد (الدمام)",
    "venueEn": "Prince Mohamed bin Fahd Stadium, Dammam",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    3,
+    2
+   ],
    "changes": []
   },
   {

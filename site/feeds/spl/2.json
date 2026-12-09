@@ -398,8 +398,11 @@
    "away": "النصر",
    "venue": "استاد ثاني بن جاسم (الدوحة)",
    "venueEn": "Thani bin Jassim Stadium, Doha",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    1,
+    3
+   ],
    "changes": []
   },
   {

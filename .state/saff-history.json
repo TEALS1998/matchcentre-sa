@@ -1,5 +1,23 @@
 [
  {
+  "at": "2026-12-09T16:48:25.735Z",
+  "fp": "76a020653aee413b",
+  "back": false,
+  "changes": [
+   "fdl: status 200 → 0 (timeout)",
+   "fdl: title \"الاتحاد السعودي لكرة القدم\" → \"\"",
+   "fdl: scripts 1 → 0"
+  ],
+  "found": {
+   "hosts": [],
+   "paths": [],
+   "api": [],
+   "scripts": [
+    "https://www.saff.com.sa/assets/index-CyVMc5EE.js"
+   ]
+  }
+ },
+ {
   "at": "2026-12-09T16:45:52.932Z",
   "fp": "a977544e69d85457",
   "back": false,

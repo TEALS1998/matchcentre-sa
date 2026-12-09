@@ -48,7 +48,9 @@ window.CMPLIGHT=(m,x,y,k=1)=>{const c=CMPCOL(m.comp),gid="fl"+String(m.id||m.com
    [-6,-2,2,6].map(o=>`<circle cx="${(x+o*k).toFixed(1)}" cy="${(y-48*k).toFixed(1)}" r="${(1.1*k).toFixed(2)}" fill="#fff"/>`).join("");};
 /* SAFF status notice: when the updater could not read saff.com.sa, say so at the top of the page,
    and say which results are provisional (from Wikipedia or entered by hand) until SAFF confirms them. */
-window.SOFA_WIDGET = { spl: "", fdl: "" }; // Sofascore's own standings widget (iframe src from widgets.sofascore.com), shown only while SAFF is down
+window.SOFA_WIDGET = {
+  spl: { en: "https://widgets.sofascore.com/embed/tournament/3708/season/99275/standings?widgetTitle=Saudi+Pro+League&showCompetitionLogo=true&widgetTheme=light", ar: "" },
+  fdl: { en: "", ar: "" } }; // Sofascore's own standings widget (iframe src from widgets.sofascore.com), shown only while SAFF is down
 (()=>{
 function notice(){
   const D=window.LEAGUE_DATA; if(!D||!D.saff||!D.saff.down||document.getElementById("saffdown"))return;
@@ -76,7 +78,13 @@ function notice(){
    #saffdown .sd-msg .ar{display:block;direction:rtl;text-align:left}
    #saffdown .sd-x{border:1px solid rgba(233,238,242,.25);background:none;color:#e9eef2;width:28px;height:28px;border-radius:50%;font-size:15px;line-height:1;cursor:pointer}
    #saffdown .sd-x:hover{background:rgba(233,238,242,.1)}
-   #saffdown iframe{grid-column:1/-1;width:100%;max-width:720px;height:520px;border:0;margin:4px auto 6px;border-radius:10px;background:#fff}
+   #saffdown .sd-sofa{grid-column:1/-1}
+   #saffdown .sd-sofa summary{cursor:pointer;font-size:12.5px;font-weight:700;color:#f0b43c;list-style:none;display:inline-flex;gap:10px;align-items:center}
+   #saffdown .sd-sofa summary::before{content:"▸";transition:transform .2s}#saffdown .sd-sofa[open] summary::before{transform:rotate(90deg)}
+   #saffdown .sd-sofa summary .ar{font-weight:600;color:rgba(233,238,242,.85)}
+   #saffdown iframe{display:block;width:100%;max-width:768px;height:1043px;border:0;margin:10px auto 4px;border-radius:12px;background:#fff}
+   #saffdown .sd-lang{display:flex;justify-content:center;gap:6px;margin-top:10px}#saffdown .sd-lang button{border:1px solid rgba(233,238,242,.3);background:none;color:#e9eef2;border-radius:999px;padding:4px 14px;font:inherit;font-size:12px;cursor:pointer}#saffdown .sd-lang button.on{background:#f0b43c;border-color:#f0b43c;color:#1b1406;font-weight:700}
+   #saffdown .sd-cr{max-width:768px;margin:0 auto 6px;font-size:11.5px;color:rgba(233,238,242,.7)}#saffdown .sd-cr a{color:#f0b43c}
    @media(max-width:760px){#saffdown .sd-in{grid-template-columns:auto minmax(0,1fr);padding:10px 48px 10px 12px;gap:8px 12px;position:relative}#saffdown .sd-msg{grid-column:1/-1;font-size:12px}#saffdown .sd-tm{grid-column:1/-1;border:0;padding:0;min-width:0;white-space:normal}#saffdown .sd-tm b{font-size:18px}#saffdown .sd-x{position:absolute;top:10px;right:10px}#saffdown .sd-tag{padding:4px 10px 4px 8px;font-size:10px}}
    @media (prefers-reduced-motion:reduce){#saffdown .sd-tag i{animation:none}}</style>
    <div class="sd-in">
@@ -84,9 +92,10 @@ function notice(){
     <span class="sd-tm"><b>${hm}</b><span><small>Down since ${day===today?"today":whenE.split(",")[0]} · ${dur[0]}</small><small dir="rtl">متوقف منذ ${day===today?"اليوم":whenA.split(" ").slice(0,2).join(" ")} · ${dur[1]}</small></span></span>
     <span class="sd-msg">New results and schedule changes may arrive late${prov?`. ${prov} result${prov>1?"s are":" is"} provisional until SAFF confirms`:""}.<span class="ar">قد تتأخر النتائج الجديدة وتعديلات المواعيد${prov?(prov>1?`، وفيه ${prov} نتائج مؤقتة إلى أن يؤكدها الاتحاد`:"، وفيه نتيجة واحدة مؤقتة إلى أن يؤكدها الاتحاد"):""}.</span></span>
     <button class="sd-x" aria-label="Close · إغلاق" title="Close · إغلاق">✕</button>
-    ${w?`<iframe src="${w}" title="Standings from Sofascore · الترتيب من Sofascore" loading="lazy"></iframe>`:""}
+    ${w&&(w.en||w.ar)?`<details class="sd-sofa"><summary>Live table from Sofascore <span class="ar">الترتيب المباشر من Sofascore</span></summary>${w.en&&w.ar?`<div class="sd-lang"><button data-l="ar" class="on">العربية</button><button data-l="en">English</button></div>`:""}<iframe src="${w.ar||w.en}" title="Standings · الترتيب" scrolling="no" loading="lazy"></iframe><div class="sd-cr">Standings provided by <a target="_blank" rel="noopener" href="https://sofascore.com/">Sofascore</a> · الترتيب من Sofascore</div></details>`:""}
    </div>`;
   el.querySelector(".sd-x").onclick=()=>el.remove();
+  el.querySelectorAll(".sd-lang button").forEach(b=>b.onclick=()=>{el.querySelectorAll(".sd-lang button").forEach(x=>x.classList.toggle("on",x===b));el.querySelector("iframe").src=w[b.dataset.l];});
   document.body.prepend(el);
 }
 addEventListener("load",()=>{setTimeout(notice,300);setTimeout(notice,2500);});

@@ -11,6 +11,10 @@ on:
         description: "Read every club page now (yes/no)"
         required: false
         default: "no"
+      deep:
+        description: "Look into saff.com.sa's scripts now even if nothing changed (yes/no)"
+        required: false
+        default: "no"
   push:
     branches: [main]
     paths: ["site/**", "scripts/**", ".github/workflows/**"]   # overrides.json is applied by the next timed run, within 10 minutes
@@ -53,6 +57,8 @@ jobs:
           LEAGUE: spl
       - name: Watch saff.com.sa for changes and where the content went
         run: node scripts/saffwatch.mjs || echo "site watch failed; the board itself is unaffected"
+        env:
+          DEEP: ${{ github.event.inputs.deep == 'yes' && '1' || '' }}
       - name: Club calendars, data files, phone alerts and updater check
         run: node scripts/feeds.mjs || echo "feeds step failed; the board itself is unaffected"
       - name: Commit when the data changed

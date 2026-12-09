@@ -1967,7 +1967,7 @@ button,input,select,textarea{font-family:inherit}
 </style>
 <script src="social.js?v=7"></script>
 <style id="phonefit2">
-@media (max-width:600px){
+@media screen and (max-width:600px){
   /* match list: the "changed" dot no longer sits on the date */
   .mr .mdt.dot{padding-right:14px}
   #tbl .mr .mw.dot{padding-right:16px!important}
@@ -5529,7 +5529,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 #rpOv .g3w{position:relative;height:100%;min-height:54mm}#rpOv .g3w img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 @media print{
   @page{size:A4 portrait;margin:0}
-  html,body{background:#fff!important}
+  html,body{background:#fff!important;width:210mm!important;min-width:0!important;overflow:visible!important}
   body>*:not(#rpOv){display:none!important}
   #rpOv{position:static!important;display:block!important;background:none!important;padding:0!important;overflow:visible!important;height:auto!important}
   html,body{height:auto!important;min-height:0!important;margin:0!important;padding:0!important}
@@ -6093,7 +6093,7 @@ addEventListener("beforeprint",()=>document.querySelectorAll(".mo-r,.rps").forEa
 
 <style id="phonefit">
 /* ===== phone layout (≤600px): every section sized for a phone screen ===== */
-@media (max-width:600px){
+@media screen and (max-width:600px){
   /* key figures: tidy two by two grid instead of a sideways strip */
   .kpis{display:grid!important;grid-template-columns:1fr 1fr!important;gap:10px!important;overflow:visible!important;scroll-snap-type:none!important;padding-left:12px!important;padding-right:12px!important;margin-left:0!important;margin-right:0!important}
   .kpis>.kpi{width:auto!important;min-width:0!important;max-width:none!important;flex:none!important;padding:12px 12px 12px 14px!important}

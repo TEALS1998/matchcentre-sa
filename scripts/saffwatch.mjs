@@ -65,10 +65,14 @@ async function look(now) {
     for (const m of r.body.matchAll(/https?:\/\/[a-z0-9.-]+\.[a-z]{2,}[^\s"'`)<>]*/gi)) { try { const x = new URL(m[0]); if (!SOCIAL.test(x.host)) found.hosts.add(x.host); if (/api|graphql|v\d\//i.test(x.pathname)) found.api.add(x.host + x.pathname.slice(0, 60)); } catch {} }
     for (const m of r.body.matchAll(/["'`](\/(?:api|v\d|graphql)[a-z0-9/_-]{2,60})["'`]/gi)) found.api.add(m[1]);
     for (const m of r.body.matchAll(/(?:baseURL|baseUrl|apiUrl|API_URL|endpoint)["']?\s*[:=]\s*["'`]([^"'`]{4,120})["'`]/g)) found.api.add("base " + m[1]);
+    // strings in the bundle that look like data addresses (paths, .php pages, query strings)
+    for (const m of r.body.matchAll(/["'`]((?:https?:\/\/[^"'`\s]{3,120})|(?:\/?[A-Za-z0-9_.-]+\/[A-Za-z0-9_./?=&{}$-]{2,100})|(?:[A-Za-z0-9_-]+\.php[^"'`\s]{0,60}))["'`]/g))
+      if (/php|api|json|champ|compet|league|stand|match|fixture|club|team|season|result|news/i.test(m[1]) && !/\.(css|svg|png|jpe?g|webp|woff2?)$/i.test(m[1])) found.paths.add(m[1]);
+    if (process.env.DEEP) log("script", u, "size", r.body.length, "fetch", (r.body.match(/fetch\(/g) || []).length, "axios", /axios/.test(r.body));
     // a bundle that loads other chunks: follow up to 4 of them
     if (found.scripts < 10) for (const m of [...r.body.matchAll(/["'`]((?:\.?\/)?(?:assets|static|_next|js)\/[A-Za-z0-9._/-]+\.js)["'`]/g)].slice(0, 4)) { const c = new URL(m[1], u).href; if (!js.includes(c)) { js.push(c); found.scripts++; } }
   }
-  return { hosts: [...found.hosts].slice(0, 12), paths: [...found.paths].slice(0, 15), api: [...found.api].slice(0, 20), scripts: js };
+  return { hosts: [...found.hosts].slice(0, 12), paths: [...found.paths].slice(0, 40), api: [...found.api].slice(0, 20), scripts: js };
 }
 
 async function send(title, message) {

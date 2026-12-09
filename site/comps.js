@@ -83,9 +83,12 @@ function notice(){
    #saffdown .sd-lb{font-size:10.5px;letter-spacing:.14em;color:rgba(233,238,242,.6);white-space:nowrap;line-height:1.25}#saffdown .sd-lb span{display:block;letter-spacing:0;font:600 11px var(--ar,system-ui)}
    #saffdown svg{display:block;width:100%;height:26px;overflow:visible}
    #saffdown .sd-tr{position:relative;display:block;min-width:0}
-   #saffdown .sd-dot{position:absolute;top:50%;left:var(--a);width:7px;height:7px;margin:-3.5px 0 0 -3.5px;border-radius:50%;background:#ffcf73;box-shadow:0 0 0 3px rgba(240,180,60,.18),0 0 10px 2px rgba(240,180,60,.55);opacity:0;animation:sdrun 5.5s cubic-bezier(.45,0,.55,1) infinite}
-   @keyframes sdrun{0%{left:var(--a);opacity:0}12%{opacity:1}85%{opacity:1}100%{left:100%;opacity:0}}
-   @media (prefers-reduced-motion:reduce){#saffdown .sd-dot{animation:none;opacity:1;left:100%}}
+   #saffdown .sd-dot{position:absolute;top:50%;left:100%;width:6px;height:6px;margin:-3px 0 0 -3px;border-radius:50%;background:#ffcf73;box-shadow:0 0 8px 2px rgba(240,180,60,.5);opacity:0}
+   #saffdown.sw svg{animation:sdsweep 4.2s cubic-bezier(.3,0,.7,1) both}
+   #saffdown.sw .sd-dot{animation:sdpen 4.2s cubic-bezier(.3,0,.7,1) both}
+   @keyframes sdsweep{from{clip-path:inset(-4px 100% -4px 0)}to{clip-path:inset(-4px 0 -4px 0)}}
+   @keyframes sdpen{0%{left:0;opacity:1}92%{opacity:1}100%{left:100%;opacity:0}}
+   @media (prefers-reduced-motion:reduce){#saffdown.sw svg,#saffdown.sw .sd-dot{animation:none}}
    #saffdown .sd-ok{fill:none;stroke:#5fd39a;stroke-width:1.4;opacity:.75}
    #saffdown .sd-end{white-space:nowrap;text-align:end;line-height:1.25}#saffdown .sd-end b{color:#f0b43c;font-size:12.5px;font-weight:700}#saffdown .sd-end small{display:block;font:600 11px var(--ar,system-ui);color:rgba(233,238,242,.75)}
    #saffdown .sd-end i{font-style:normal;color:rgba(233,238,242,.6);font-size:11px;margin-inline-start:6px}
@@ -102,10 +105,12 @@ function notice(){
    #sdmodal .sd-cr{font-size:11.5px;color:rgba(233,238,242,.7)}#sdmodal .sd-cr a{color:#f0b43c}
    </style>
    <span class="sd-lb">SAFF SITE<span>موقع الاتحاد</span></span>
-   <span class="sd-tr" style="--a:${(xs/10).toFixed(2)}%"><svg viewBox="0 -2 ${W} 30" preserveAspectRatio="none" aria-hidden="true"><path class="sd-ok" vector-effect="non-scaling-stroke" d="${pth} L${xs} 14"/>
+   <span class="sd-tr"><svg viewBox="0 -2 ${W} 30" preserveAspectRatio="none" aria-hidden="true"><path class="sd-ok" vector-effect="non-scaling-stroke" d="${pth} L${xs} 14"/>
     <line vector-effect="non-scaling-stroke" x1="${xs}" y1="14" x2="${W}" y2="14" stroke="#f0b43c" stroke-width="1.6"/>
     <line vector-effect="non-scaling-stroke" x1="${xs}" y1="2" x2="${xs}" y2="26" stroke="#f0b43c" stroke-dasharray="2 3"/></svg><i class="sd-dot"></i></span>
    <span class="sd-end"><b>Down since ${whenE} · ${dur[0]}</b>${prov?`<i>${prov} provisional</i>`:""}<small>متوقف منذ ${whenA} · ${dur[1]}${prov?` · ${prov===1?"نتيجة مؤقتة":prov===2?"نتيجتان مؤقتتان":prov+" نتائج مؤقتة"}`:""}</small></span>`;
+  /* the line runs once, when the page opens, then stays still */
+  if(!window.__sdSwept){window.__sdSwept=1;el.classList.add("sw");}
   const ob=hasW?el:null;
   if(ob)ob.onclick=()=>{
     const md=document.createElement("div");md.id="sdmodal";md.setAttribute("role","dialog");md.setAttribute("aria-label","Live table · الترتيب المباشر");

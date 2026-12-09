@@ -7,7 +7,9 @@
 // and sends a phone alert (ntfy.sh, free app) to each club's channel when one of its matches
 // changes date, time, venue or status, or gets a result. Channel: <NTFY_PREFIX>-<league>-<saffId>.
 // It also watches the updater itself: if SAFF has not been read for 45 minutes, the admin channel
-// is told once, and told again when it recovers.
+// is told once, and told again when it recovers. It also looks for matches that should be over but still
+// have no result (kick-off + 4 hours passed, any competition) and tells the admin channel which ones,
+// once per new list, so a missing result is noticed within minutes instead of days.
 // Env: NTFY=0 sends nothing; DRY=1 prints instead of sending.
 import fs from "node:fs";
 import path from "node:path";
@@ -156,7 +158,23 @@ async function main() {
         ok ? "اللوحة تقرأ موقع الاتحاد من جديد." : `لم تُقرأ صفحات الاتحاد منذ ${Math.round(age)} دقيقة. راجعي سجل GitHub Actions، أو صحّحي المباريات يدويًا من ملف overrides.json.`,
         `${SITE_URL}/${L.page}`, [ok ? "white_check_mark" : "warning"]);
     }
-    health[L.key] = { ok, lastRead: at ? new Date(at).toISOString() : null };
+    // watch the results: matches that are surely over but have no score
+    const nowR = Date.now() + 3 * 36e5, missing = S.matches.filter((m) => {
+      if (m.status !== "upcoming" || !m.date) return false;
+      const t = Date.parse(m.date + "T" + (/^\d\d:\d\d$/.test(m.time || "") ? m.time : "23:59") + ":00Z");
+      return nowR - t > 4 * 36e5;
+    });
+    const ids = missing.map((m) => m.id).sort(), before = (health[L.key]?.missing || []).join(",");
+    if (ids.join(",") !== before) {
+      healthChanged = true;
+      const fresh = missing.filter((m) => !(health[L.key]?.missing || []).includes(m.id));
+      if (fresh.length) await send(`${PREFIX}-admin`, `نتائج ناقصة: ${L.ar} (${missing.length})`,
+        fresh.slice(0, 8).map((m) => `${m.date} · ${m.home} × ${m.away}`).join("\n") + (fresh.length > 8 ? `\n+${fresh.length - 8}` : "") +
+        "\nالمباراة انتهت ولا توجد نتيجة في اللوحة. راجعي موقع الاتحاد أو أضيفي النتيجة في overrides.json.",
+        `${SITE_URL}/${L.page}`, ["warning"]);
+      log(L.key, "matches over without a result:", ids.join(", ") || "none");
+    }
+    health[L.key] = { ok, lastRead: at ? new Date(at).toISOString() : null, missing: ids };
   }
   if (healthChanged || !fs.existsSync(path.join(STATE_DIR, "health.json"))) writeIfChanged(path.join(STATE_DIR, "health.json"), JSON.stringify(health, null, 1) + "\n");
   log("alerts sent:", alerts);

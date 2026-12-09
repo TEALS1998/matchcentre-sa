@@ -70,9 +70,9 @@ function notice(){
   const ago=Math.max(0,Math.round((Date.now()-new Date(D.saff.since).getTime())/6e4)), H=Math.floor(ago/60),M=ago%60,
     arN=(n,one,two,few,many)=>n===1?one:n===2?two:n<=10?`${n} ${few}`:`${n} ${many}`,
     dur=[H?`${H} h ${M} min`:`${M} min`,(H?arN(H,"ساعة","ساعتين","ساعات","ساعة")+(M?" و":""):"")+(M||!H?arN(M,"دقيقة","دقيقتين","دقائق","دقيقة"):"")];
-  /* SAFF's pulse: a heartbeat for each check until the site went down, then a flat line up to now */
+  /* SAFF site status line: a heartbeat for each check until the site went down, then a flat line up to now */
   const t0=new Date(D.saff.since).getTime(), now=Date.now(), mid=Date.UTC(...new Date(now+3*36e5).toISOString().slice(0,10).split("-").map((x,i)=>i===1?x-1:+x))-3*36e5,
-    start=Math.min(mid,t0-6*36e5), W=1000, X=t=>(t-start)/(now-start)*W, step=Math.max(18e5,(t0-start)/(innerWidth<760?12:40));
+    start=Math.min(mid,t0-6*36e5), W=1000, X=t=>(t-start)/(now-start)*W, step=Math.max(18e5,(t0-start)/(innerWidth<760?24:40));
   let pth="M0 14";for(let t=start+step/2;t<t0-step/4;t+=step){const x=X(t);pth+=` L${(x-6).toFixed(1)} 14 L${(x-3).toFixed(1)} 11 L${x.toFixed(1)} 18 L${(x+3).toFixed(1)} 3 L${(x+6).toFixed(1)} 21 L${(x+9).toFixed(1)} 14`;}
   const xs=X(t0).toFixed(1), hasW=!!(w&&Object.keys(w).length);
   const el=document.createElement(hasW?"button":"div");el.id="saffdown";if(hasW){el.type="button";el.title="Open the table from Sofascore · افتح الترتيب من Sofascore";}
@@ -86,7 +86,7 @@ function notice(){
    #saffdown .sd-end{white-space:nowrap;text-align:end;line-height:1.25}#saffdown .sd-end b{color:#f0b43c;font-size:12.5px;font-weight:700}#saffdown .sd-end small{display:block;font:600 11px var(--ar,system-ui);color:rgba(233,238,242,.75)}
    #saffdown .sd-end i{font-style:normal;color:rgba(233,238,242,.6);font-size:11px;margin-inline-start:6px}
    #sdstrip{background:#121a22;border-bottom:1px solid #263340}#sdstrip>div{max-width:1460px;margin:0 auto;padding:7px 24px;display:flex}
-   @media(max-width:760px){#saffdown{grid-template-columns:minmax(0,1fr) auto;gap:4px 10px}#saffdown .sd-lb{display:none}#saffdown .sd-end i{display:none}#sdstrip>div{padding:7px 14px}}
+   @media(max-width:760px){#saffdown{grid-template-columns:minmax(0,1fr);gap:2px}#saffdown .sd-lb{display:none}#saffdown .sd-end{text-align:start}#saffdown .sd-end b,#saffdown .sd-end small{display:inline}#saffdown .sd-end small:before{content:" · "}#saffdown svg{height:22px}#saffdown .sd-end i{display:none}#sdstrip>div{padding:7px 14px}}
    #sdmodal{position:fixed;inset:0;z-index:1000;background:rgba(10,16,22,.72);display:flex;justify-content:center;align-items:flex-start;overflow-y:auto;padding:4vh 12px}
    #sdmodal .sd-card{width:100%;max-width:800px;background:#18222c;color:#e9eef2;border-radius:16px;padding:14px 16px 12px;box-shadow:0 20px 60px rgba(0,0,0,.5);border-top:3px solid #f0b43c}
    #sdmodal .sd-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
@@ -97,11 +97,11 @@ function notice(){
    #sdmodal .sd-key{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:rgba(233,238,242,.85);margin-top:10px}#sdmodal .sd-key b{color:#f0b43c;margin-inline-end:3px}
    #sdmodal .sd-cr{font-size:11.5px;color:rgba(233,238,242,.7)}#sdmodal .sd-cr a{color:#f0b43c}
    </style>
-   <span class="sd-lb">SAFF PULSE<span>نبض موقع الاتحاد</span></span>
+   <span class="sd-lb">SAFF SITE<span>موقع الاتحاد</span></span>
    <svg viewBox="0 -2 ${W} 30" preserveAspectRatio="none" aria-hidden="true"><path class="sd-ok" vector-effect="non-scaling-stroke" d="${pth} L${xs} 14"/>
     <line vector-effect="non-scaling-stroke" x1="${xs}" y1="14" x2="${W}" y2="14" stroke="#f0b43c" stroke-width="1.6"/>
     <line vector-effect="non-scaling-stroke" x1="${xs}" y1="2" x2="${xs}" y2="26" stroke="#f0b43c" stroke-dasharray="2 3"/></svg>
-   <span class="sd-end"><b>Flat since ${whenE} · ${dur[0]}</b>${prov?`<i>${prov} provisional</i>`:""}<small>متوقف منذ ${whenA} · ${dur[1]}${prov?` · ${prov===1?"نتيجة مؤقتة":prov===2?"نتيجتان مؤقتتان":prov+" نتائج مؤقتة"}`:""}</small></span>`;
+   <span class="sd-end"><b>Down since ${whenE} · ${dur[0]}</b>${prov?`<i>${prov} provisional</i>`:""}<small>متوقف منذ ${whenA} · ${dur[1]}${prov?` · ${prov===1?"نتيجة مؤقتة":prov===2?"نتيجتان مؤقتتان":prov+" نتائج مؤقتة"}`:""}</small></span>`;
   const ob=hasW?el:null;
   if(ob)ob.onclick=()=>{
     const md=document.createElement("div");md.id="sdmodal";md.setAttribute("role","dialog");md.setAttribute("aria-label","Live table · الترتيب المباشر");

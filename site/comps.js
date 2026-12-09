@@ -59,16 +59,34 @@ function notice(){
   const S=D.seasons&&D.seasons[D.current], prov=S?S.matches.filter(x=>x.provisional||x.manualScore).length:0;
   const lg=/data-spl|league=spl/.test(location.search+([...document.scripts].map(s=>s.src).join(" ")))?"spl":"fdl", w=(window.SOFA_WIDGET||{})[lg];
   const el=document.createElement("div");el.id="saffdown";el.setAttribute("role","status");
-  el.innerHTML=`<style>#saffdown{position:sticky;top:0;z-index:999;background:#fff4dc;border-bottom:1px solid #e9c46a;color:#5b4200;font:13px/1.5 inherit;padding:8px 44px 8px 16px}
-   #saffdown .r{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 18px;max-width:1500px;margin:0 auto}
-   #saffdown b{font-weight:700}#saffdown .a{direction:rtl;text-align:right}
-   #saffdown .x{position:absolute;top:6px;right:10px;border:0;background:none;font-size:20px;line-height:1;color:#5b4200;cursor:pointer}
-   #saffdown iframe{display:block;width:100%;max-width:720px;height:520px;border:0;margin:10px auto 2px;border-radius:8px;background:#fff}</style>
-   <div class="r"><span><b>SAFF's website has been down since ${whenE}.</b> New results and schedule changes may be late${prov?`; ${prov} result${prov>1?"s are":" is"} provisional until SAFF confirms ${prov>1?"them":"it"}`:""}.</span>
-   <span class="a"><b>موقع الاتحاد متوقف منذ ${whenA}.</b> قد تتأخر النتائج الجديدة وتعديلات المواعيد${prov?(prov>1?`، وفيه ${prov} نتائج مؤقتة إلى أن يؤكدها الاتحاد`:"، وفيه نتيجة واحدة مؤقتة إلى أن يؤكدها الاتحاد"):""}.</span></div>
-   ${w?`<iframe src="${w}" title="Standings from Sofascore · الترتيب من Sofascore" loading="lazy"></iframe>`:""}
-   <button class="x" aria-label="Close · إغلاق" title="Close · إغلاق">×</button>`;
-  el.querySelector(".x").onclick=()=>el.remove();
+  const ago=Math.max(0,Math.round((Date.now()-new Date(D.saff.since).getTime())/6e4)), H=Math.floor(ago/60),M=ago%60,
+    arN=(n,one,two,few,many)=>n===1?one:n===2?two:n<=10?`${n} ${few}`:`${n} ${many}`,
+    dur=[H?`${H} h ${M} min`:`${M} min`,(H?arN(H,"ساعة","ساعتين","ساعات","ساعة")+(M?" و":""):"")+(M||!H?arN(M,"دقيقة","دقيقتين","دقائق","دقيقة"):"")];
+  el.innerHTML=`<style>
+   #saffdown{position:sticky;top:0;z-index:999;background:#18222c;color:#e9eef2;border-bottom:2px solid #f0b43c;box-shadow:0 6px 18px -10px rgba(0,0,0,.5)}
+   #saffdown .sd-in{max-width:1500px;margin:0 auto;display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;align-items:center;gap:10px 22px;padding:9px 18px}
+   #saffdown .sd-tag{display:inline-flex;align-items:center;gap:8px;background:#f0b43c;color:#1b1406;border-radius:999px;padding:5px 12px 5px 10px;font-weight:800;font-size:11px;letter-spacing:.12em;white-space:nowrap}
+   #saffdown .sd-tag .ar{letter-spacing:0;font-size:12px;font-weight:700}
+   #saffdown .sd-tag i{width:8px;height:8px;border-radius:50%;background:#1b1406;animation:sdp 1.6s ease-in-out infinite}
+   @keyframes sdp{50%{opacity:.25}}
+   #saffdown .sd-tm{display:flex;align-items:baseline;gap:8px;white-space:nowrap;border-inline-start:1px solid rgba(233,238,242,.18);padding-inline-start:18px}
+   #saffdown .sd-tm b{position:static;flex:none;display:inline;font-size:22px;font-weight:800;color:#f0b43c;font-variant-numeric:tabular-nums;letter-spacing:.02em}
+   #saffdown .sd-tm>span{min-width:0}#saffdown .sd-tm small{display:block;position:static;font-size:10.5px;line-height:1.25;color:rgba(233,238,242,.7)}
+   #saffdown .sd-msg{font-size:12.5px;line-height:1.45;color:rgba(233,238,242,.88);min-width:0}
+   #saffdown .sd-msg .ar{display:block;direction:rtl;text-align:left}
+   #saffdown .sd-x{border:1px solid rgba(233,238,242,.25);background:none;color:#e9eef2;width:28px;height:28px;border-radius:50%;font-size:15px;line-height:1;cursor:pointer}
+   #saffdown .sd-x:hover{background:rgba(233,238,242,.1)}
+   #saffdown iframe{grid-column:1/-1;width:100%;max-width:720px;height:520px;border:0;margin:4px auto 6px;border-radius:10px;background:#fff}
+   @media(max-width:760px){#saffdown .sd-in{grid-template-columns:auto minmax(0,1fr);padding:10px 48px 10px 12px;gap:8px 12px;position:relative}#saffdown .sd-msg{grid-column:1/-1;font-size:12px}#saffdown .sd-tm{grid-column:1/-1;border:0;padding:0;min-width:0;white-space:normal}#saffdown .sd-tm b{font-size:18px}#saffdown .sd-x{position:absolute;top:10px;right:10px}#saffdown .sd-tag{padding:4px 10px 4px 8px;font-size:10px}}
+   @media (prefers-reduced-motion:reduce){#saffdown .sd-tag i{animation:none}}</style>
+   <div class="sd-in">
+    <span class="sd-tag"><i></i>SAFF OFFLINE <span class="ar">الاتحاد متوقف</span></span>
+    <span class="sd-tm"><b>${hm}</b><span><small>Down since ${day===today?"today":whenE.split(",")[0]} · ${dur[0]}</small><small dir="rtl">متوقف منذ ${day===today?"اليوم":whenA.split(" ").slice(0,2).join(" ")} · ${dur[1]}</small></span></span>
+    <span class="sd-msg">New results and schedule changes may arrive late${prov?`. ${prov} result${prov>1?"s are":" is"} provisional until SAFF confirms`:""}.<span class="ar">قد تتأخر النتائج الجديدة وتعديلات المواعيد${prov?(prov>1?`، وفيه ${prov} نتائج مؤقتة إلى أن يؤكدها الاتحاد`:"، وفيه نتيجة واحدة مؤقتة إلى أن يؤكدها الاتحاد"):""}.</span></span>
+    <button class="sd-x" aria-label="Close · إغلاق" title="Close · إغلاق">✕</button>
+    ${w?`<iframe src="${w}" title="Standings from Sofascore · الترتيب من Sofascore" loading="lazy"></iframe>`:""}
+   </div>`;
+  el.querySelector(".sd-x").onclick=()=>el.remove();
   document.body.prepend(el);
 }
 addEventListener("load",()=>{setTimeout(notice,300);setTimeout(notice,2500);});

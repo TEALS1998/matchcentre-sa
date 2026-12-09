@@ -423,6 +423,7 @@ async function main() {
   // SAFF's website status, shown to visitors as a notice while it is down
   const wasDown = !!(D.saff && D.saff.down);
   if (!ok) {
+    // went down: the time of the first check that failed (checks run every 2 minutes)
     if (!wasDown) D.saff = { down: true, since: new Date().toISOString() };
     const wiki = await wikiFallback(S, D, LKEY, changes, riyadhToday);
     if (wasDown && !manual && !wiki) { log("no SAFF page could be read; data left unchanged"); return; }

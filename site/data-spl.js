@@ -10532,5 +10532,9 @@ window.LEAGUE_DATA = {
     "الأردن"
    ]
   }
+ },
+ "saff": {
+  "down": true,
+  "since": "2026-12-09T11:52:20.847Z"
  }
 };

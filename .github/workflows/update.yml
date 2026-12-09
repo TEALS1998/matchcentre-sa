@@ -51,6 +51,8 @@ jobs:
         run: node scripts/discipline.mjs || echo "Roshn discipline step failed; data left as it was"
         env:
           LEAGUE: spl
+      - name: Watch saff.com.sa for changes and where the content went
+        run: node scripts/saffwatch.mjs || echo "site watch failed; the board itself is unaffected"
       - name: Club calendars, data files, phone alerts and updater check
         run: node scripts/feeds.mjs || echo "feeds step failed; the board itself is unaffected"
       - name: Commit when the data changed

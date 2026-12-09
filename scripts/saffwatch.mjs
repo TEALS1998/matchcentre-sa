@@ -1,0 +1,122 @@
+// First Division League Match Centre · Author and rights holder: Tareem Alsaggaf · © 2026
+// مركز مباريات دوري الأولى · المؤلفة وصاحبة الحقوق: تريم إياد السقاف · © 2026
+//
+// Watches saff.com.sa itself. Every run it takes a fingerprint of the pages the board reads
+// (home page, the two league pages, robots.txt, sitemap.xml): where they redirect, their status,
+// title, how much text they hold, which links and scripts they carry. When the fingerprint changes
+// it looks for where the content went (new links, new domains, sitemap entries, addresses inside
+// the site's scripts) and sends one alert to the admin channel with what changed.
+// State: .state/saff-watch.json (last fingerprint) and .state/saff-history.json (last 60 changes).
+// Env: NTFY=0 sends nothing; DRY=1 prints instead of sending.
+import fs from "node:fs";
+import path from "node:path";
+import crypto from "node:crypto";
+
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
+const STATE = path.join(ROOT, ".state");
+const PREFIX = process.env.NTFY_PREFIX || "matchcentre-sa";
+const SEND = process.env.NTFY !== "0", DRY = !!process.env.DRY;
+const UA = "Mozilla/5.0 (First Division League match centre site watch)";
+const BASE = "https://www.saff.com.sa/";
+const PAGES = [["home", BASE], ["en", BASE + "en/"], ["fdl", BASE + "championship.php?id=416"], ["spl", BASE + "championship.php?id=415"],
+  ["robots", BASE + "robots.txt"], ["sitemap", BASE + "sitemap.xml"]];
+const KEY = /championship|competition|league|standing|fixture|match|result|table|club|team|season|دوري|مباريات|بطولة|نادي/i;
+const SOCIAL = /w3\.org|schema\.org|googleapis|gstatic|google|facebook|twitter|x\.com|instagram|youtube|tiktok|snapchat|linkedin|whatsapp|apple\.com|cloudflare|jsdelivr|unpkg/;
+const log = (...a) => console.log("[saffwatch]", ...a);
+const readJSON = (f, d) => { try { return JSON.parse(fs.readFileSync(f, "utf8")); } catch { return d; } };
+
+async function grab(url) {
+  try {
+    const r = await fetch(url, { headers: { "user-agent": UA, "accept-language": "ar,en;q=0.8" }, redirect: "follow", signal: AbortSignal.timeout(20000) });
+    const body = r.headers.get("content-type")?.match(/text|xml|json|javascript/) ? await r.text() : "";
+    return { status: r.status, url: r.url, type: (r.headers.get("content-type") || "").split(";")[0], body };
+  } catch (e) { return { status: 0, url, type: "", body: "", err: e.name === "TimeoutError" ? "timeout" : e.message }; }
+}
+
+function shape(p) {
+  const b = p.body, abs = (h) => { try { return new URL(h, p.url).href.replace(/#.*$/, ""); } catch { return null; } };
+  const links = [...new Set([...b.matchAll(/href\s*=\s*["']([^"']+)["']/gi)].map((m) => abs(m[1])).filter(Boolean))];
+  const scripts = [...new Set([...b.matchAll(/<script[^>]+src\s*=\s*["']([^"']+)["']/gi)].map((m) => abs(m[1])).filter(Boolean))];
+  const text = b.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, " ").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+  const refresh = b.match(/http-equiv\s*=\s*["']refresh["'][^>]*url=([^"'>]+)/i)?.[1] || null;
+  const title = (b.match(/<title[^>]*>([^<]*)/i)?.[1] || "").trim();
+  const tables = (b.match(/<tr[\s>]/gi) || []).length;
+  return { status: p.status, err: p.err || null, url: p.url, type: p.type, title, refresh, text: text.length, tables,
+    links: links.map((l) => l.replace(/^https?:\/\/(www\.)?saff\.com\.sa/, "")).sort(), scripts: scripts.sort(), raw: b };
+}
+
+// a fingerprint that ignores small text changes (news, dates) and follows structure
+const fp = (s) => crypto.createHash("sha1").update(JSON.stringify(Object.fromEntries(Object.entries(s).map(([k, v]) =>
+  [k, [v.status, v.url, v.title, v.refresh, Math.round(v.text / 2000), v.tables > 0, v.links.filter((l) => KEY.test(l)).length, v.scripts]])))).digest("hex").slice(0, 16);
+
+async function look(now) {
+  // where did things go? collect new hosts and addresses from links, sitemap and the site's own scripts
+  const found = { hosts: new Set(), paths: new Set(), api: new Set() };
+  for (const v of Object.values(now)) for (const l of v.links) {
+    if (/^https?:/.test(l)) { try { const h = new URL(l).host; if (h !== "www.saff.com.sa" && !SOCIAL.test(h)) found.hosts.add(h); } catch {} }
+    else if (KEY.test(l)) found.paths.add(l);
+  }
+  const sm = now.sitemap?.raw || "";
+  for (const m of sm.matchAll(/<loc>([^<]+)<\/loc>/gi)) if (KEY.test(m[1])) found.paths.add(m[1].replace(/^https?:\/\/(www\.)?saff\.com\.sa/, ""));
+  for (const m of (now.robots?.raw || "").matchAll(/sitemap:\s*(\S+)/gi)) found.paths.add("sitemap " + m[1]);
+  const js = [...new Set(Object.values(now).flatMap((v) => v.scripts))].filter((u) => /saff/.test(u)).slice(0, 6);
+  for (const u of js) {
+    const r = await grab(u);
+    for (const m of r.body.matchAll(/https?:\/\/[a-z0-9.-]+\.[a-z]{2,}[^\s"'`)<>]*/gi)) { try { const x = new URL(m[0]); if (!SOCIAL.test(x.host)) found.hosts.add(x.host); if (/api|graphql|v\d\//i.test(x.pathname)) found.api.add(x.host + x.pathname.slice(0, 60)); } catch {} }
+    for (const m of r.body.matchAll(/["'`](\/(?:api|v\d|graphql)[a-z0-9/_-]{2,60})["'`]/gi)) found.api.add(m[1]);
+  }
+  return { hosts: [...found.hosts].slice(0, 12), paths: [...found.paths].slice(0, 15), api: [...found.api].slice(0, 12), scripts: js.length };
+}
+
+async function send(title, message) {
+  if (!SEND) return;
+  if (DRY) { log("ALERT", title, "|", message); return; }
+  try {
+    const r = await fetch("https://ntfy.sh/", { method: "POST", headers: { "content-type": "application/json" },
+      body: JSON.stringify({ topic: `${PREFIX}-admin`, title, message, click: BASE, tags: ["mag"], priority: 4 }) });
+    if (!r.ok) log("alert refused", r.status);
+  } catch (e) { log("alert failed", e.message); }
+}
+
+async function main() {
+  fs.mkdirSync(STATE, { recursive: true });
+  const now = {};
+  for (const [k, u] of PAGES) now[k] = shape(await grab(u));
+  const f = fp(now), prev = readJSON(path.join(STATE, "saff-watch.json"), null);
+  const brief = Object.fromEntries(Object.entries(now).map(([k, v]) => [k, { status: v.status, err: v.err, url: v.url, title: v.title, refresh: v.refresh, text: v.text, tables: v.tables, keyLinks: v.links.filter((l) => KEY.test(l)).length, scripts: v.scripts.length }]));
+  log("fingerprint", f, prev ? (prev.fp === f ? "(same)" : `(was ${prev.fp})`) : "(first run)");
+  for (const [k, v] of Object.entries(brief)) log(k, v.status, v.err || "", "text", v.text, "rows", v.tables, "links", v.keyLinks, "scripts", v.scripts, v.url !== PAGES.find((p) => p[0] === k)[1] ? "→ " + v.url : "");
+  if (prev && prev.fp === f) return;
+
+  const found = await look(now), was = prev?.pages || {};
+  // the same change on several pages is told once, with the pages named
+  const ch = new Map(), add = (k, t) => ch.set(t, [...(ch.get(t) || []), k]);
+  for (const [k, v] of Object.entries(brief)) {
+    const o = was[k]; if (!o) continue;
+    if (o.status !== v.status) add(k, `status ${o.status} → ${v.status}${v.err ? " (" + v.err + ")" : ""}`);
+    if (o.url !== v.url) add(k, `now goes to ${v.url}`);
+    if (o.title !== v.title) add(k, `title "${o.title}" → "${v.title}"`);
+    if (!!o.tables !== !!v.tables) add(k, v.tables ? "tables are back" : "tables gone");
+    if (Math.abs(o.text - v.text) > 2000) add(k, `text ${o.text} → ${v.text} characters`);
+    if (o.keyLinks !== v.keyLinks) add(k, `league/club links ${o.keyLinks} → ${v.keyLinks}`);
+    if (o.scripts !== v.scripts) add(k, `scripts ${o.scripts} → ${v.scripts}`);
+    if (v.refresh && v.refresh !== o.refresh) add(k, `forwards to ${v.refresh}`);
+  }
+  const back = brief.fdl.tables > 0 && brief.spl.tables > 0;
+  const lines = [];
+  if (found.hosts.length) lines.push("Hosts: " + found.hosts.join(", "));
+  if (found.api.length) lines.push("Addresses in scripts: " + found.api.join(", "));
+  if (found.paths.length) lines.push("League links: " + found.paths.slice(0, 8).join(", "));
+  for (const [t, ks] of ch) lines.push(`${ks.join("/")}: ${t}`);
+  const entry = { at: new Date().toISOString(), fp: f, back, changes: lines, found };
+  const hist = readJSON(path.join(STATE, "saff-history.json"), []); hist.unshift(entry);
+  fs.writeFileSync(path.join(STATE, "saff-history.json"), JSON.stringify(hist.slice(0, 60), null, 1) + "\n");
+  fs.writeFileSync(path.join(STATE, "saff-watch.json"), JSON.stringify({ fp: f, at: entry.at, pages: brief }, null, 1) + "\n");
+  if (!prev) { log("first fingerprint stored"); return; }
+  log("changed:", lines.join(" | ") || "structure only");
+  await send(back ? "موقع الاتحاد تغيّر · الجداول رجعت" : "موقع الاتحاد تغيّر",
+    (back ? "صفحات الدوري فيها جداول من جديد، والتحديث بيقرأها لحاله.\n" : "في تغيير على موقع الاتحاد. التفاصيل:\n") +
+    (lines.slice(0, 10).join("\n") || "تغيّر في شكل الصفحات") + "\n— SAFF site changed; details above.");
+}
+
+main().catch((e) => { log("failed:", e.message); process.exitCode = 0; });

@@ -67,50 +67,42 @@ function notice(){
   const d=+day.slice(8),m=+day.slice(5,7)-1, whenE=day===today?hm:`${d} ${ME[m]}, ${hm}`, whenA=day===today?hm:`${d} ${MA[m]} ${hm}`;
   const S=D.seasons&&D.seasons[D.current], prov=S?S.matches.filter(x=>x.provisional||x.manualScore).length:0;
   const lg=/data-spl|league=spl/.test(location.search+([...document.scripts].map(s=>s.src).join(" ")))?"spl":"fdl", w=(window.SOFA_WIDGET||{})[lg];
-  const el=document.createElement("div");el.id="saffdown";el.setAttribute("role","status");
   const ago=Math.max(0,Math.round((Date.now()-new Date(D.saff.since).getTime())/6e4)), H=Math.floor(ago/60),M=ago%60,
     arN=(n,one,two,few,many)=>n===1?one:n===2?two:n<=10?`${n} ${few}`:`${n} ${many}`,
     dur=[H?`${H} h ${M} min`:`${M} min`,(H?arN(H,"ساعة","ساعتين","ساعات","ساعة")+(M?" و":""):"")+(M||!H?arN(M,"دقيقة","دقيقتين","دقائق","دقيقة"):"")];
+  /* SAFF's pulse: a heartbeat for each check until the site went down, then a flat line up to now */
+  const t0=new Date(D.saff.since).getTime(), now=Date.now(), mid=Date.UTC(...new Date(now+3*36e5).toISOString().slice(0,10).split("-").map((x,i)=>i===1?x-1:+x))-3*36e5,
+    start=Math.min(mid,t0-6*36e5), W=1000, X=t=>(t-start)/(now-start)*W, step=Math.max(18e5,(t0-start)/(innerWidth<760?12:40));
+  let pth="M0 14";for(let t=start+step/2;t<t0-step/4;t+=step){const x=X(t);pth+=` L${(x-6).toFixed(1)} 14 L${(x-3).toFixed(1)} 11 L${x.toFixed(1)} 18 L${(x+3).toFixed(1)} 3 L${(x+6).toFixed(1)} 21 L${(x+9).toFixed(1)} 14`;}
+  const xs=X(t0).toFixed(1), hasW=!!(w&&Object.keys(w).length);
+  const el=document.createElement(hasW?"button":"div");el.id="saffdown";if(hasW){el.type="button";el.title="Open the table from Sofascore · افتح الترتيب من Sofascore";}
+  el.setAttribute("aria-label",`SAFF site down since ${whenE} (${dur[0]}) · موقع الاتحاد متوقف منذ ${whenA} (${dur[1]})`);
   el.innerHTML=`<style>
-   #saffdown{position:sticky;top:0;z-index:999;background:#18222c;color:#e9eef2;border-bottom:2px solid #f0b43c;box-shadow:0 6px 18px -10px rgba(0,0,0,.5)}
-   #saffdown .sd-in{max-width:1500px;margin:0 auto;display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;align-items:center;gap:10px 22px;padding:9px 18px}
-   #saffdown .sd-tag{display:inline-flex;align-items:center;gap:8px;background:#f0b43c;color:#1b1406;border-radius:999px;padding:5px 12px 5px 10px;font-weight:800;font-size:11px;letter-spacing:.12em;white-space:nowrap}
-   #saffdown .sd-tag .ar{letter-spacing:0;font-size:12px;font-weight:700}
-   #saffdown .sd-tag i{width:8px;height:8px;border-radius:50%;background:#1b1406;animation:sdp 1.6s ease-in-out infinite}
-   @keyframes sdp{50%{opacity:.25}}
-   #saffdown .sd-tm{display:flex;align-items:baseline;gap:8px;white-space:nowrap;border-inline-start:1px solid rgba(233,238,242,.18);padding-inline-start:18px}
-   #saffdown .sd-tm b{position:static;flex:none;display:inline;font-size:22px;font-weight:800;color:#f0b43c;font-variant-numeric:tabular-nums;letter-spacing:.02em}
-   #saffdown .sd-tm>span{min-width:0}#saffdown .sd-tm small{display:block;position:static;font-size:10.5px;line-height:1.25;color:rgba(233,238,242,.7)}
-   #saffdown .sd-msg{font-size:12.5px;line-height:1.45;color:rgba(233,238,242,.88);min-width:0}
-   #saffdown .sd-msg .ar{display:block;direction:rtl;text-align:left}
-   #saffdown .sd-x{border:1px solid rgba(233,238,242,.25);background:none;color:#e9eef2;width:28px;height:28px;border-radius:50%;font-size:15px;line-height:1;cursor:pointer}
-   #saffdown .sd-x:hover{background:rgba(233,238,242,.1)}
-   #saffdown .sd-open{grid-column:1/-1;justify-self:start;background:none;border:0;padding:0;cursor:pointer;font:inherit;font-size:12.5px;font-weight:700;color:#f0b43c}
-   #saffdown .sd-open .ar{font-weight:600;color:rgba(233,238,242,.85);margin-inline-start:8px}
+   #saffdown{all:unset;box-sizing:border-box;${hasW?"cursor:pointer;":""}display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:14px;flex:1 1 420px;min-width:0;font-family:var(--din,system-ui);color:#e9eef2}
+   #saffdown:focus-visible{outline:2px solid #f0b43c;outline-offset:3px;border-radius:4px}
+   #saffdown .sd-lb{font-size:10.5px;letter-spacing:.14em;color:rgba(233,238,242,.6);white-space:nowrap;line-height:1.25}#saffdown .sd-lb span{display:block;letter-spacing:0;font:600 11px var(--ar,system-ui)}
+   #saffdown svg{display:block;width:100%;height:26px;overflow:visible}
+   #saffdown .sd-ok{fill:none;stroke:#5fd39a;stroke-width:1.4;opacity:.75}
+   #saffdown .sd-end{white-space:nowrap;text-align:end;line-height:1.25}#saffdown .sd-end b{color:#f0b43c;font-size:12.5px;font-weight:700}#saffdown .sd-end small{display:block;font:600 11px var(--ar,system-ui);color:rgba(233,238,242,.75)}
+   #saffdown .sd-end i{font-style:normal;color:rgba(233,238,242,.6);font-size:11px;margin-inline-start:6px}
+   #sdstrip{background:#121a22;border-bottom:1px solid #263340}#sdstrip>div{max-width:1460px;margin:0 auto;padding:7px 24px;display:flex}
+   @media(max-width:760px){#saffdown{grid-template-columns:minmax(0,1fr) auto;gap:4px 10px}#saffdown .sd-lb{display:none}#saffdown .sd-end i{display:none}#sdstrip>div{padding:7px 14px}}
    #sdmodal{position:fixed;inset:0;z-index:1000;background:rgba(10,16,22,.72);display:flex;justify-content:center;align-items:flex-start;overflow-y:auto;padding:4vh 12px}
    #sdmodal .sd-card{width:100%;max-width:800px;background:#18222c;color:#e9eef2;border-radius:16px;padding:14px 16px 12px;box-shadow:0 20px 60px rgba(0,0,0,.5);border-top:3px solid #f0b43c}
    #sdmodal .sd-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
    #sdmodal .sd-head b{font-size:14px;color:#f0b43c}#sdmodal .sd-head .ar{color:#e9eef2;font-weight:600;margin-inline-start:8px}
    #sdmodal .sd-close{border:1px solid rgba(233,238,242,.3);background:none;color:#e9eef2;width:30px;height:30px;border-radius:50%;cursor:pointer;flex:none}
-   #sdmodal .sd-tabs{display:flex;gap:6px;margin-top:12px}#sdmodal .sd-tabs button{border:1px solid rgba(233,238,242,.3);background:none;color:#e9eef2;border-radius:999px;padding:6px 14px;font:inherit;font-size:12.5px;cursor:pointer}#sdmodal .sd-tabs button.on{background:#f0b43c;border-color:#f0b43c;color:#1b1406;font-weight:700}#sdmodal .sd-tabs .ar{margin-inline-start:4px}
+   #sdmodal .sd-tabs{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}#sdmodal .sd-tabs button{border:1px solid rgba(233,238,242,.3);background:none;color:#e9eef2;border-radius:999px;padding:6px 14px;font:inherit;font-size:12.5px;cursor:pointer}#sdmodal .sd-tabs button.on{background:#f0b43c;border-color:#f0b43c;color:#1b1406;font-weight:700}#sdmodal .sd-tabs .ar{margin-inline-start:4px}
    #sdmodal iframe{display:block;width:100%;border:0;margin:10px auto 6px;border-radius:12px;background:#fff}
    #sdmodal .sd-key{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:rgba(233,238,242,.85);margin-top:10px}#sdmodal .sd-key b{color:#f0b43c;margin-inline-end:3px}
    #sdmodal .sd-cr{font-size:11.5px;color:rgba(233,238,242,.7)}#sdmodal .sd-cr a{color:#f0b43c}
-   #saffdown .sd-lang{display:flex;justify-content:center;gap:6px;margin-top:10px}#saffdown .sd-lang button{border:1px solid rgba(233,238,242,.3);background:none;color:#e9eef2;border-radius:999px;padding:4px 14px;font:inherit;font-size:12px;cursor:pointer}#saffdown .sd-lang button.on{background:#f0b43c;border-color:#f0b43c;color:#1b1406;font-weight:700}
-   #saffdown .sd-key{max-width:768px;margin:10px auto 0;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:rgba(233,238,242,.85)}#saffdown .sd-key b{color:#f0b43c;font-weight:700;margin-inline-end:3px}
-   #saffdown .sd-cr{max-width:768px;margin:0 auto 6px;font-size:11.5px;color:rgba(233,238,242,.7)}#saffdown .sd-cr a{color:#f0b43c}
-   @media(max-width:760px){#saffdown .sd-in{grid-template-columns:auto minmax(0,1fr);padding:10px 48px 10px 12px;gap:8px 12px;position:relative}#saffdown .sd-msg{grid-column:1/-1;font-size:12px}#saffdown .sd-tm{grid-column:1/-1;border:0;padding:0;min-width:0;white-space:normal}#saffdown .sd-tm b{font-size:18px}#saffdown .sd-x{position:absolute;top:10px;right:10px}#saffdown .sd-tag{padding:4px 10px 4px 8px;font-size:10px}}
-   @media (prefers-reduced-motion:reduce){#saffdown .sd-tag i{animation:none}}</style>
-   <div class="sd-in">
-    <span class="sd-tag"><i></i>SAFF OFFLINE <span class="ar">الاتحاد متوقف</span></span>
-    <span class="sd-tm"><b>${hm}</b><span><small>Down since ${day===today?"today":whenE.split(",")[0]} · ${dur[0]}</small><small dir="rtl">متوقف منذ ${day===today?"اليوم":whenA.split(" ").slice(0,2).join(" ")} · ${dur[1]}</small></span></span>
-    <span class="sd-msg">New results and schedule changes may arrive late${prov?`. ${prov} result${prov>1?"s are":" is"} provisional until SAFF confirms`:""}.<span class="ar">قد تتأخر النتائج الجديدة وتعديلات المواعيد${prov?(prov>1?`، وفيه ${prov} نتائج مؤقتة إلى أن يؤكدها الاتحاد`:"، وفيه نتيجة واحدة مؤقتة إلى أن يؤكدها الاتحاد"):""}.</span></span>
-    <button class="sd-x" aria-label="Close · إغلاق" title="Close · إغلاق">✕</button>
-    ${w&&Object.keys(w).length?`<button class="sd-open">▸ Live table and matches from Sofascore <span class="ar">الترتيب والمباريات من Sofascore</span></button>`:""}
-   </div>`;
-  el.querySelector(".sd-x").onclick=()=>el.remove();
-  /* the Sofascore table opens in its own window over the page, which scrolls on its own */
-  const ob=el.querySelector(".sd-open");
+   </style>
+   <span class="sd-lb">SAFF PULSE<span>نبض موقع الاتحاد</span></span>
+   <svg viewBox="0 -2 ${W} 30" preserveAspectRatio="none" aria-hidden="true"><path class="sd-ok" vector-effect="non-scaling-stroke" d="${pth} L${xs} 14"/>
+    <line vector-effect="non-scaling-stroke" x1="${xs}" y1="14" x2="${W}" y2="14" stroke="#f0b43c" stroke-width="1.6"/>
+    <line vector-effect="non-scaling-stroke" x1="${xs}" y1="2" x2="${xs}" y2="26" stroke="#f0b43c" stroke-dasharray="2 3"/></svg>
+   <span class="sd-end"><b>Flat since ${whenE} · ${dur[0]}</b>${prov?`<i>${prov} provisional</i>`:""}<small>متوقف منذ ${whenA} · ${dur[1]}${prov?` · ${prov===1?"نتيجة مؤقتة":prov===2?"نتيجتان مؤقتتان":prov+" نتائج مؤقتة"}`:""}</small></span>`;
+  const ob=hasW?el:null;
   if(ob)ob.onclick=()=>{
     const md=document.createElement("div");md.id="sdmodal";md.setAttribute("role","dialog");md.setAttribute("aria-label","Live table · الترتيب المباشر");
     const TAB={standings:["Table","الترتيب","Standings"],fixtures:["Matches","المباريات","Fixtures"],cup:["King's Cup","كأس الملك","Cup tree"],asia:["Asia","آسيا","Fixtures"]};
@@ -125,9 +117,15 @@ function notice(){
     const esc=e=>{if(e.key==="Escape")close();};
     md.onclick=e=>{if(e.target===md)close();};md.querySelector(".sd-close").onclick=close;addEventListener("keydown",esc);
     document.documentElement.style.overflow="hidden";document.body.appendChild(md);md.querySelector(".sd-close").focus();};
-  document.body.prepend(el);
+  const ck=document.querySelector(".tmeta #checked");
+  if(ck){ck.style.display="none";ck.after(el);}
+  else{const st=document.createElement("div");st.id="sdstrip";const inr=document.createElement("div");inr.appendChild(el);st.appendChild(inr);
+    const hd=document.querySelector("header.top")||document.getElementById("hd");if(hd)hd.after(st);else document.body.prepend(st);}
 }
-addEventListener("load",()=>{setTimeout(notice,300);setTimeout(notice,2500);});
+addEventListener("load",()=>{setTimeout(notice,300);setTimeout(notice,2500);
+  /* redraw each minute so the flat line and the time keep growing */
+  setInterval(()=>{const e=document.getElementById("saffdown");if(!e||document.getElementById("sdmodal")||document.activeElement===e)return;
+    const ck=document.querySelector(".tmeta #checked"),st=document.getElementById("sdstrip");(st||e).remove();notice();},60000);});
 })();
 /* label for a provisional result, for tooltips: "" when the result is SAFF's own */
 window.PROV=m=>m.provisional==="wikipedia"?["Provisional · from Wikipedia until SAFF confirms","مؤقتة · من ويكيبيديا إلى أن يؤكدها الاتحاد"]:m.manualScore?["Provisional · entered by hand until SAFF confirms","مؤقتة · أُدخلت يدويًا إلى أن يؤكدها الاتحاد"]:null;

@@ -57,10 +57,16 @@ export function teamMatcher(D) {
   return (s) => {
     const n = norm(s).replace(/^نادي /, "");
     if (byNorm.has(n)) return byNorm.get(n);
+    // clubs from abroad: SAFF may write "العين" or "العين الإماراتي"; compare without the country word
+    // (before the looser rule below, so "شباب الأهلي" is not read as "الأهلي")
+    const b = base(n), hits = [...byNorm].filter(([k]) => base(k) === b && k !== b);
+    if (hits.length === 1 && !byNorm.has(b)) return hits[0][1];
     for (const [k, v] of byNorm) if (n.endsWith(" " + k) || n.startsWith(k + " ")) return v;
     return null;
   };
 }
+const NAT = /\s+(الاماراتي|القطري|الاوزبكي|العماني|الاردني|الايراني|الكويتي|البحريني|العراقي|الهندي|الطاجيكي|التركماني)$/;
+const base = (n) => norm(n).replace(NAT, "");
 
 // Standings rows, with each club's SAFF team id taken from its link.
 export function parseTable(html, teamOf) {
@@ -417,6 +423,16 @@ async function main() {
       await sleep(1200);
     }
     if (read) { ok++; log("team pages read:", read); }
+    // the competition pages themselves (AFC Champions League Elite and Two, Super Cup): every match a Saudi club of this league plays
+    for (const [id, label] of LG.id === 415 ? [[410, "دوري أبطال آسيا للنخبة"], [442, "دوري أبطال آسيا 2"], [455, "كأس السوبر السعودي"]] : []) {
+      try {
+        const html = await get(`https://www.saff.com.sa/championship.php?id=${id}`);
+        const fx = parseFixtures(html, teamOf, `${label} #${id}`).filter((f) => D.clubs[f.home] || D.clubs[f.away]).map((f) => ({ ...f, section: `${label} #${id}` }));
+        for (const f of fx) applyFixture(S, D, f, venueOf, null, changes);
+        log(`competition page ${id}: ${fx.length} matches of our clubs`);
+      } catch (e) { log("competition page failed:", id, e.message); }
+      await sleep(900);
+    }
   }
 
   const manual = applyOverrides(S, D, changes);

@@ -6162,14 +6162,18 @@ window.LEAGUE_DATA = {
      "home": "الوصل الإماراتي",
      "away": "الاتحاد",
      "venue": "استاد زعبيل (دبي)",
-     "status": "upcoming",
-     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "status": "played",
+     "src": "AFC match reports (the-afc.com), 8-9 Dec 2026; SAFF was not read for these",
      "weather": {
       "t": 26,
       "c": "clear",
       "src": "forecast",
       "at": "2026-12-07"
-     }
+     },
+     "score": [
+      4,
+      2
+     ]
     },
     {
      "id": "acle-2026-12-07-AlQadsia",
@@ -6180,14 +6184,18 @@ window.LEAGUE_DATA = {
      "home": "القادسية",
      "away": "الشمال القطري",
      "venue": "استاد الأمير محمد بن فهد (الدمام)",
-     "status": "upcoming",
-     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "status": "played",
+     "src": "AFC match reports (the-afc.com), 8-9 Dec 2026; SAFF was not read for these",
      "weather": {
       "t": 20,
       "c": "cloud",
       "src": "forecast",
       "at": "2026-12-07"
-     }
+     },
+     "score": [
+      3,
+      2
+     ]
     },
     {
      "id": "acle-2026-12-07-AlHilal",
@@ -6198,14 +6206,18 @@ window.LEAGUE_DATA = {
      "home": "الهلال",
      "away": "العين الاماراتي",
      "venue": "المملكة أرينا (الرياض)",
-     "status": "upcoming",
-     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "status": "played",
+     "src": "AFC match reports (the-afc.com), 8-9 Dec 2026; SAFF was not read for these",
      "weather": {
       "t": 20,
       "c": "clear",
       "src": "forecast",
       "at": "2026-12-07"
-     }
+     },
+     "score": [
+      1,
+      0
+     ]
     },
     {
      "id": "acle-2026-12-08-AlGharaf",
@@ -6216,14 +6228,18 @@ window.LEAGUE_DATA = {
      "home": "الغرافة القطري",
      "away": "النصر",
      "venue": "استاد ثاني بن جاسم (الدوحة)",
-     "status": "upcoming",
-     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "status": "played",
+     "src": "AFC match reports (the-afc.com), 8-9 Dec 2026; SAFF was not read for these",
      "weather": {
       "t": 24,
       "c": "partly",
       "src": "forecast",
       "at": "2026-12-08"
-     }
+     },
+     "score": [
+      1,
+      3
+     ]
     },
     {
      "id": "acle-2026-12-08-AlAhli",
@@ -6234,14 +6250,18 @@ window.LEAGUE_DATA = {
      "home": "الأهلي",
      "away": "شباب الأهلي الإماراتي",
      "venue": "مدينة الأمير عبدالله الفيصل الرياضية (جدة)",
-     "status": "upcoming",
-     "src": "SAFF AFC Champions League Elite 2026-27 page (saff.com.sa/championship.php?id=410), checked 2 Dec 2026",
+     "status": "played",
+     "src": "AFC match reports (the-afc.com), 8-9 Dec 2026; SAFF was not read for these",
      "weather": {
       "t": 23,
       "c": "cloud",
       "src": "forecast",
       "at": "2026-12-08"
-     }
+     },
+     "score": [
+      4,
+      0
+     ]
     },
     {
      "id": "acl2-2026-12-09-AlRayyan",

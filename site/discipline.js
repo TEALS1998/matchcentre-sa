@@ -75,7 +75,7 @@ window.DISCIPLINE = window.DISCIPLINE || {   // البيانات التلقائ�
 .dc .dc-stk{position:absolute;inset:0;border-radius:12px;background:var(--yel);box-shadow:0 2px 6px rgba(0,0,0,.15)}
 .dc .dc-stk.dc-r{background:var(--red)}
 .dc-in{position:absolute;inset:0;transition:transform .6s cubic-bezier(.3,.7,.3,1);transform-style:preserve-3d;transform:rotate(var(--t))}
-${P.flip ? `.dc:hover .dc-in,.dc:focus .dc-in,.dc.dc-on .dc-in{transform:rotate(0deg) rotateY(180deg)}` : ""}
+${P.flip ? `.dc.dc-on .dc-in,.dc:focus-visible .dc-in{transform:rotate(0deg) rotateY(180deg)}@media (hover:hover) and (pointer:fine){.dc:hover .dc-in{transform:rotate(0deg) rotateY(180deg)}}` : ""}
 .dc-f,.dc-b{position:absolute;inset:0;border-radius:12px;backface-visibility:hidden;-webkit-backface-visibility:hidden;padding:14px;display:flex;flex-direction:column;box-shadow:0 8px 20px rgba(0,0,0,.2);overflow:hidden}
 .dc-f{color:#fff;background:var(--red)}
 .dc-f:after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,255,255,.22),transparent 45%);pointer-events:none}
@@ -91,7 +91,7 @@ ${P.flip ? `.dc:hover .dc-in,.dc:focus .dc-in,.dc.dc-on .dc-in{transform:rotate(
 .dc-b{background:#fff;color:#1d232b;transform:rotateY(180deg);gap:6px;font-size:12.5px;line-height:1.45;border-top:6px solid var(--red)}
 /* the back of a card grows downward when the decision text is longer than the card, so nothing is cut */
 .dc-b{bottom:auto;min-height:100%;overflow:visible;height:auto}
-.dc:hover,.dc:focus,.dc.dc-on{z-index:6}
+.dc:hover,.dc:focus-visible,.dc.dc-on{z-index:6}
 .dc.dc-yellow .dc-b{border-top-color:var(--yel)}
 .dc.dc-white .dc-b{border-top-color:#9aa3ad}
 .dc-b .dc-why{font-weight:600}
@@ -265,8 +265,18 @@ ${P.flip ? `.dc:hover .dc-in,.dc:focus .dc-in,.dc.dc-on .dc-in{transform:rotate(
   box.innerHTML = html;
 
   // في الجوال: الضغط يقلب البطاقة
+  // one tap opens a card, the next tap on it closes it; a tap anywhere else closes any open card
   box.addEventListener("click", e => {
     const c = e.target.closest(".dc");
-    if (c && !e.target.closest("a")) c.classList.toggle("dc-on");
+    if (!c || e.target.closest("a")) return;
+    const open = !c.classList.contains("dc-on");
+    box.querySelectorAll(".dc.dc-on").forEach(x => { if (x !== c) x.classList.remove("dc-on"); });
+    c.classList.toggle("dc-on", open);
+    if (e.detail) c.blur();
   });
+  box.addEventListener("keydown", e => {
+    const c = e.target.closest(".dc");
+    if (c && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); c.classList.toggle("dc-on"); }
+  });
+  document.addEventListener("click", e => { if (!e.target.closest("#" + box.id + " .dc")) box.querySelectorAll(".dc.dc-on").forEach(x => x.classList.remove("dc-on")); });
 })();

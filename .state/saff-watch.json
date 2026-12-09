@@ -1,6 +1,6 @@
 {
- "fp": "bf7d85dfbfb44588",
- "at": "2026-12-09T16:04:25.221Z",
+ "fp": "cf9060765ea8b846",
+ "at": "2026-12-09T16:06:50.855Z",
  "pages": {
   "home": {
    "status": 200,
@@ -13,7 +13,7 @@
    "keyLinks": 0,
    "scripts": 1,
    "scriptUrls": [
-    "https://www.saff.com.sa/assets/index-0EB6b-Oq.js"
+    "https://www.saff.com.sa/assets/index-CbIdhSle.js"
    ]
   },
   "en": {
@@ -27,7 +27,7 @@
    "keyLinks": 0,
    "scripts": 1,
    "scriptUrls": [
-    "https://www.saff.com.sa/assets/index-0EB6b-Oq.js"
+    "https://www.saff.com.sa/assets/index-CbIdhSle.js"
    ]
   },
   "fdl": {
@@ -41,7 +41,7 @@
    "keyLinks": 0,
    "scripts": 1,
    "scriptUrls": [
-    "https://www.saff.com.sa/assets/index-0EB6b-Oq.js"
+    "https://www.saff.com.sa/assets/index-CbIdhSle.js"
    ]
   },
   "spl": {
@@ -55,7 +55,7 @@
    "keyLinks": 0,
    "scripts": 1,
    "scriptUrls": [
-    "https://www.saff.com.sa/assets/index-0EB6b-Oq.js"
+    "https://www.saff.com.sa/assets/index-CbIdhSle.js"
    ]
   },
   "robots": {
@@ -69,7 +69,7 @@
    "keyLinks": 0,
    "scripts": 1,
    "scriptUrls": [
-    "https://www.saff.com.sa/assets/index-0EB6b-Oq.js"
+    "https://www.saff.com.sa/assets/index-CbIdhSle.js"
    ]
   },
   "sitemap": {
@@ -83,7 +83,7 @@
    "keyLinks": 0,
    "scripts": 1,
    "scriptUrls": [
-    "https://www.saff.com.sa/assets/index-0EB6b-Oq.js"
+    "https://www.saff.com.sa/assets/index-CbIdhSle.js"
    ]
   }
  }

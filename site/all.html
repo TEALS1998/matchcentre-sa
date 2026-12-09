@@ -567,7 +567,7 @@ tr.z1 td.pos::before{animation:glowbar 2.4s ease-in-out infinite}
 window.LG=new URLSearchParams(location.search).get("league")==="spl"?"spl":"fdl";window.LGF=window.LG==="spl"?"-spl":"";window.LGQ=window.LG==="spl"?"league=spl&":"";
 /* Live data: always load the newest data file (one fresh copy a minute, never a stale cache). */
 document.write('<script src="data'+LGF+'.js?v='+Math.floor(Date.now()/60000)+'"><\/script>');</script>
-<script src="comps.js?v=9"></script>
+<script src="comps.js?v=10"></script>
 <script src="predict.js?v=1"></script>
 <script>/* Auto update: every 30 seconds read data.js again; when a result, table or fixture changes, reload in place (same club, same scroll). */
 (()=>{const fp=o=>{const s=JSON.stringify(o);let h=0;for(let i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))|0;return s.length+":"+h;};
@@ -614,6 +614,7 @@ document.getElementById("lgEn").textContent=`${LN.en} · All clubs · ${S.label[
  const lg=document.querySelector(".legend");if(lg&&SPL)lg.innerHTML=`<span><i style="background:var(--promo)"></i>Champion · البطل</span><span><i style="background:var(--loss)"></i>Relegation · الهبوط</span><span><i style="background:var(--win)"></i>Win · فوز</span><span><i style="background:var(--draw)"></i>Draw · تعادل</span><span><i style="background:var(--loss)"></i>Loss · خسارة</span>`;
  const sw=document.getElementById("lgSw");if(sw)sw.innerHTML=`<a href="all.html?league=spl" class="${SPL?"on":""}">دوري روشن<small>Pro League</small></a><a href="all.html" class="${SPL?"":"on"}">دوري الأولى<small>First Division</small></a>`;}
 document.getElementById("lgAr").textContent=`كل الأندية · ${S.label[1]}`;
+if(L.saff&&L.saff.down){const d=document.querySelector("#checked .dot");if(d){d.style.background="#e0a100";d.style.boxShadow="none";d.style.animation="none";}}
 if(L.saff&&L.saff.down)document.getElementById("checked").insertAdjacentHTML("beforeend",`SAFF site down <span class="ar">موقع الاتحاد متوقف</span>`);
 else if(L.lastChecked){const [y,m,x]=L.lastChecked.split("-").map(Number);document.getElementById("checked").insertAdjacentHTML("beforeend",`SAFF checked ${x} ${ME[m-1]} <span class="ar">آخر تحقق ${x} ${MA[m-1]}</span>`);}
 

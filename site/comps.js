@@ -78,11 +78,16 @@ function notice(){
    #saffdown .sd-msg .ar{display:block;direction:rtl;text-align:left}
    #saffdown .sd-x{border:1px solid rgba(233,238,242,.25);background:none;color:#e9eef2;width:28px;height:28px;border-radius:50%;font-size:15px;line-height:1;cursor:pointer}
    #saffdown .sd-x:hover{background:rgba(233,238,242,.1)}
-   #saffdown .sd-sofa{grid-column:1/-1}
-   #saffdown .sd-sofa summary{cursor:pointer;font-size:12.5px;font-weight:700;color:#f0b43c;list-style:none;display:inline-flex;gap:10px;align-items:center}
-   #saffdown .sd-sofa summary::before{content:"▸";transition:transform .2s}#saffdown .sd-sofa[open] summary::before{transform:rotate(90deg)}
-   #saffdown .sd-sofa summary .ar{font-weight:600;color:rgba(233,238,242,.85)}
-   #saffdown iframe{display:block;width:100%;max-width:768px;height:1043px;border:0;margin:10px auto 4px;border-radius:12px;background:#fff}
+   #saffdown .sd-open{grid-column:1/-1;justify-self:start;background:none;border:0;padding:0;cursor:pointer;font:inherit;font-size:12.5px;font-weight:700;color:#f0b43c}
+   #saffdown .sd-open .ar{font-weight:600;color:rgba(233,238,242,.85);margin-inline-start:8px}
+   #sdmodal{position:fixed;inset:0;z-index:1000;background:rgba(10,16,22,.72);display:flex;justify-content:center;align-items:flex-start;overflow-y:auto;padding:4vh 12px}
+   #sdmodal .sd-card{width:100%;max-width:800px;background:#18222c;color:#e9eef2;border-radius:16px;padding:14px 16px 12px;box-shadow:0 20px 60px rgba(0,0,0,.5);border-top:3px solid #f0b43c}
+   #sdmodal .sd-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+   #sdmodal .sd-head b{font-size:14px;color:#f0b43c}#sdmodal .sd-head .ar{color:#e9eef2;font-weight:600;margin-inline-start:8px}
+   #sdmodal .sd-close{border:1px solid rgba(233,238,242,.3);background:none;color:#e9eef2;width:30px;height:30px;border-radius:50%;cursor:pointer;flex:none}
+   #sdmodal iframe{display:block;width:100%;height:1043px;border:0;margin:10px auto 6px;border-radius:12px;background:#fff}
+   #sdmodal .sd-key{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:rgba(233,238,242,.85);margin-top:10px}#sdmodal .sd-key b{color:#f0b43c;margin-inline-end:3px}
+   #sdmodal .sd-cr{font-size:11.5px;color:rgba(233,238,242,.7)}#sdmodal .sd-cr a{color:#f0b43c}
    #saffdown .sd-lang{display:flex;justify-content:center;gap:6px;margin-top:10px}#saffdown .sd-lang button{border:1px solid rgba(233,238,242,.3);background:none;color:#e9eef2;border-radius:999px;padding:4px 14px;font:inherit;font-size:12px;cursor:pointer}#saffdown .sd-lang button.on{background:#f0b43c;border-color:#f0b43c;color:#1b1406;font-weight:700}
    #saffdown .sd-key{max-width:768px;margin:10px auto 0;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:rgba(233,238,242,.85)}#saffdown .sd-key b{color:#f0b43c;font-weight:700;margin-inline-end:3px}
    #saffdown .sd-cr{max-width:768px;margin:0 auto 6px;font-size:11.5px;color:rgba(233,238,242,.7)}#saffdown .sd-cr a{color:#f0b43c}
@@ -93,9 +98,19 @@ function notice(){
     <span class="sd-tm"><b>${hm}</b><span><small>Down since ${day===today?"today":whenE.split(",")[0]} · ${dur[0]}</small><small dir="rtl">متوقف منذ ${day===today?"اليوم":whenA.split(" ").slice(0,2).join(" ")} · ${dur[1]}</small></span></span>
     <span class="sd-msg">New results and schedule changes may arrive late${prov?`. ${prov} result${prov>1?"s are":" is"} provisional until SAFF confirms`:""}.<span class="ar">قد تتأخر النتائج الجديدة وتعديلات المواعيد${prov?(prov>1?`، وفيه ${prov} نتائج مؤقتة إلى أن يؤكدها الاتحاد`:"، وفيه نتيجة واحدة مؤقتة إلى أن يؤكدها الاتحاد"):""}.</span></span>
     <button class="sd-x" aria-label="Close · إغلاق" title="Close · إغلاق">✕</button>
-    ${w&&(w.en||w.ar)?`<details class="sd-sofa"><summary>Live table from Sofascore <span class="ar">الترتيب المباشر من Sofascore</span></summary>${w.en&&w.ar?`<div class="sd-lang"><button data-l="ar" class="on">العربية</button><button data-l="en">English</button></div>`:""}<div class="sd-key" dir="rtl">${[["P","لعب"],["W","فوز"],["D","تعادل"],["L","خسارة"],["DIFF","فارق الأهداف"],["Goals","له : عليه"],["Last 5","آخر 5 مباريات"],["PTS","النقاط"],["ASR","متوسط تقييم Sofascore"]].map(([e,a])=>`<span><b dir="ltr">${e}</b> ${a}</span>`).join("")}</div><iframe src="${w.ar||w.en}" title="Standings · الترتيب" scrolling="no" loading="lazy"></iframe><div class="sd-cr">Standings provided by <a target="_blank" rel="noopener" href="https://sofascore.com/">Sofascore</a> · الترتيب من Sofascore (بالإنجليزي فقط عندهم، ومفتاح الأعمدة بالعربي فوق الجدول)</div></details>`:""}
+    ${w&&(w.en||w.ar)?`<button class="sd-open">▸ Live table from Sofascore <span class="ar">الترتيب المباشر من Sofascore</span></button>`:""}
    </div>`;
   el.querySelector(".sd-x").onclick=()=>el.remove();
+  /* the Sofascore table opens in its own window over the page, which scrolls on its own */
+  const ob=el.querySelector(".sd-open");
+  if(ob)ob.onclick=()=>{
+    const md=document.createElement("div");md.id="sdmodal";md.setAttribute("role","dialog");md.setAttribute("aria-label","Live table · الترتيب المباشر");
+    md.innerHTML=`<div class="sd-card"><div class="sd-head"><b>Live table from Sofascore <span class="ar">الترتيب المباشر من Sofascore</span></b><button class="sd-close" aria-label="Close · إغلاق">✕</button></div>
+      <div class="sd-key" dir="rtl">${[["P","لعب"],["W","فوز"],["D","تعادل"],["L","خسارة"],["DIFF","فارق الأهداف"],["Goals","له : عليه"],["Last 5","آخر 5 مباريات"],["PTS","النقاط"],["ASR","متوسط تقييم Sofascore"]].map(([e,a])=>`<span><b dir="ltr">${e}</b> ${a}</span>`).join("")}</div><iframe src="${w.ar||w.en}" title="Standings · الترتيب" scrolling="no" loading="lazy"></iframe><div class="sd-cr">Standings provided by <a target="_blank" rel="noopener" href="https://sofascore.com/">Sofascore</a> · الترتيب من Sofascore (بالإنجليزي فقط عندهم، ومفتاح الأعمدة بالعربي فوق الجدول)</div></div>`;
+    const close=()=>{md.remove();document.documentElement.style.overflow="";removeEventListener("keydown",esc);};
+    const esc=e=>{if(e.key==="Escape")close();};
+    md.onclick=e=>{if(e.target===md)close();};md.querySelector(".sd-close").onclick=close;addEventListener("keydown",esc);
+    document.documentElement.style.overflow="hidden";document.body.appendChild(md);md.querySelector(".sd-close").focus();};
   el.querySelectorAll(".sd-lang button").forEach(b=>b.onclick=()=>{el.querySelectorAll(".sd-lang button").forEach(x=>x.classList.toggle("on",x===b));el.querySelector("iframe").src=w[b.dataset.l];});
   document.body.prepend(el);
 }

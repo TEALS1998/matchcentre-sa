@@ -51,7 +51,7 @@ const fp = (s) => crypto.createHash("sha1").update(JSON.stringify(Object.fromEnt
 
 async function look(now) {
   // where did things go? collect new hosts and addresses from links, sitemap and the site's own scripts
-  const found = { hosts: new Set(), paths: new Set(), api: new Set() };
+  const found = { hosts: new Set(), paths: new Set(), api: new Set(), scripts: 0 };
   for (const v of Object.values(now)) for (const l of v.links) {
     if (/^https?:/.test(l)) { try { const h = new URL(l).host; if (h !== "www.saff.com.sa" && !SOCIAL.test(h)) found.hosts.add(h); } catch {} }
     else if (KEY.test(l)) found.paths.add(l);
@@ -59,13 +59,16 @@ async function look(now) {
   const sm = now.sitemap?.raw || "";
   for (const m of sm.matchAll(/<loc>([^<]+)<\/loc>/gi)) if (KEY.test(m[1])) found.paths.add(m[1].replace(/^https?:\/\/(www\.)?saff\.com\.sa/, ""));
   for (const m of (now.robots?.raw || "").matchAll(/sitemap:\s*(\S+)/gi)) found.paths.add("sitemap " + m[1]);
-  const js = [...new Set(Object.values(now).flatMap((v) => v.scripts))].filter((u) => /saff/.test(u)).slice(0, 6);
-  for (const u of js) {
+  const js = [...new Set(Object.values(now).flatMap((v) => v.scripts))].filter((u) => !SOCIAL.test(new URL(u).host)).slice(0, 6);
+  for (let i = 0; i < js.length && i < 10; i++) { const u = js[i];
     const r = await grab(u);
     for (const m of r.body.matchAll(/https?:\/\/[a-z0-9.-]+\.[a-z]{2,}[^\s"'`)<>]*/gi)) { try { const x = new URL(m[0]); if (!SOCIAL.test(x.host)) found.hosts.add(x.host); if (/api|graphql|v\d\//i.test(x.pathname)) found.api.add(x.host + x.pathname.slice(0, 60)); } catch {} }
     for (const m of r.body.matchAll(/["'`](\/(?:api|v\d|graphql)[a-z0-9/_-]{2,60})["'`]/gi)) found.api.add(m[1]);
+    for (const m of r.body.matchAll(/(?:baseURL|baseUrl|apiUrl|API_URL|endpoint)["']?\s*[:=]\s*["'`]([^"'`]{4,120})["'`]/g)) found.api.add("base " + m[1]);
+    // a bundle that loads other chunks: follow up to 4 of them
+    if (found.scripts < 10) for (const m of [...r.body.matchAll(/["'`]((?:\.?\/)?(?:assets|static|_next|js)\/[A-Za-z0-9._/-]+\.js)["'`]/g)].slice(0, 4)) { const c = new URL(m[1], u).href; if (!js.includes(c)) { js.push(c); found.scripts++; } }
   }
-  return { hosts: [...found.hosts].slice(0, 12), paths: [...found.paths].slice(0, 15), api: [...found.api].slice(0, 12), scripts: js.length };
+  return { hosts: [...found.hosts].slice(0, 12), paths: [...found.paths].slice(0, 15), api: [...found.api].slice(0, 20), scripts: js };
 }
 
 async function send(title, message) {
@@ -83,10 +86,10 @@ async function main() {
   const now = {};
   for (const [k, u] of PAGES) now[k] = shape(await grab(u));
   const f = fp(now), prev = readJSON(path.join(STATE, "saff-watch.json"), null);
-  const brief = Object.fromEntries(Object.entries(now).map(([k, v]) => [k, { status: v.status, err: v.err, url: v.url, title: v.title, refresh: v.refresh, text: v.text, tables: v.tables, keyLinks: v.links.filter((l) => KEY.test(l)).length, scripts: v.scripts.length }]));
+  const brief = Object.fromEntries(Object.entries(now).map(([k, v]) => [k, { status: v.status, err: v.err, url: v.url, title: v.title, refresh: v.refresh, text: v.text, tables: v.tables, keyLinks: v.links.filter((l) => KEY.test(l)).length, scripts: v.scripts.length, scriptUrls: v.scripts.slice(0, 6) }]));
   log("fingerprint", f, prev ? (prev.fp === f ? "(same)" : `(was ${prev.fp})`) : "(first run)");
   for (const [k, v] of Object.entries(brief)) log(k, v.status, v.err || "", "text", v.text, "rows", v.tables, "links", v.keyLinks, "scripts", v.scripts, v.url !== PAGES.find((p) => p[0] === k)[1] ? "→ " + v.url : "");
-  if (prev && prev.fp === f) return;
+  if (prev && prev.fp === f && !process.env.DEEP) return;
 
   const found = await look(now), was = prev?.pages || {};
   // the same change on several pages is told once, with the pages named
@@ -112,7 +115,8 @@ async function main() {
   const hist = readJSON(path.join(STATE, "saff-history.json"), []); hist.unshift(entry);
   fs.writeFileSync(path.join(STATE, "saff-history.json"), JSON.stringify(hist.slice(0, 60), null, 1) + "\n");
   fs.writeFileSync(path.join(STATE, "saff-watch.json"), JSON.stringify({ fp: f, at: entry.at, pages: brief }, null, 1) + "\n");
-  if (!prev) { log("first fingerprint stored"); return; }
+  log("found", JSON.stringify(found));
+  if (!prev || prev.fp === f) { log(prev ? "deep look only" : "first fingerprint stored"); return; }
   log("changed:", lines.join(" | ") || "structure only");
   await send(back ? "موقع الاتحاد تغيّر · الجداول رجعت" : "موقع الاتحاد تغيّر",
     (back ? "صفحات الدوري فيها جداول من جديد، والتحديث بيقرأها لحاله.\n" : "في تغيير على موقع الاتحاد. التفاصيل:\n") +

@@ -2072,7 +2072,7 @@ window.AUTHOR={en:"Tareem Alsaggaf",ar:"تريم إياد السقاف"};</scrip
 window.LG=new URLSearchParams(location.search).get("league")==="spl"?"spl":"fdl";window.LGN=window.LG==="spl"?{en:"Saudi Pro League",ar:"دوري روشن"}:{en:"First Division League",ar:"دوري الأولى"};window.LGF=window.LG==="spl"?"-spl":"";window.LGQ=window.LG==="spl"?"league=spl&":"";
 /* Live data: always load the newest data file (one fresh copy a minute, never a stale cache). */
 document.write('<script src="data'+LGF+'.js?v='+Math.floor(Date.now()/60000)+'"><\/script>');</script>
-<script src="comps.js?v=3"></script>
+<script src="comps.js?v=4"></script>
 <script src="predict.js?v=1"></script>
 <script>/* Auto update: every 30 seconds read data.js again; when a result, table or fixture changes, reload in place (same club, same scroll). */
 (()=>{const fp=o=>{const s=JSON.stringify(o);let h=0;for(let i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))|0;return s.length+":"+h;};
@@ -2333,7 +2333,7 @@ function bindTip(root){root.querySelectorAll("[data-tip]").forEach(el=>{
 const tipFor=m=>{const r=resultOf(m),opp=m.home===US?m.away:m.home,c=m.comp!=="league"?CMP(m).full:[`Round ${m.round}`,`الجولة ${m.round}`];
   const s=m.status==="played"?`${(m.score||m.scoreText).join(" : ")}${m.pens?` (pens ${m.pens.join("-")})`:m.aet?" a.e.t.":""} ${RES[r][0]}`:m.status==="postponed"?"Postponed":`${dEn(m)}${m.time?" at "+m.time:""}`;
   const sa=m.status==="played"?RES[r][1]:m.status==="postponed"?"مؤجلة":dAr(m);
-  return esc(`<b>${c[0]} · ${tEn(m.home)} v ${tEn(m.away)}</b><br>${s}`).replace(/&lt;(\/?b|br)&gt;/g,"<$1>")+`<span class='ar'>${c[1]} · ${m.home} × ${m.away} · ${sa}</span>`;};
+  return esc(`<b>${c[0]} · ${tEn(m.home)} v ${tEn(m.away)}</b><br>${s}`).replace(/&lt;(\/?b|br)&gt;/g,"<$1>")+`<span class='ar'>${c[1]} · ${m.home} × ${m.away} · ${sa}</span>`+(PROV(m)?`<br><i>${PROV(m)[0]}</i><span class='ar'>${PROV(m)[1]}</span>`:"");};
 
 /* visit tracking */
 
@@ -2375,7 +2375,7 @@ try{const prev=JSON.parse(localStorage.getItem("yelo-fx-"+US+"-"+SKEY)||"null");
   document.getElementById("seaEn").textContent=`${US_EN} · ${window.LGN.en} · ${SEA.label[0]}`;document.title=`${US_EN} · ${window.LGN.en} Match Centre | ${US} · لوحة مركز المباريات · ${window.LGN.ar}`;
   document.getElementById("seaAr").textContent=`نادي ${US} · ${window.LGN.ar} · ${SEA.label[1]}`;
   const lc=DATA.lastChecked||"",t=lc?D(lc):null;
-  document.getElementById("checked").innerHTML=t?`<i></i>SAFF checked ${t.getUTCDate()} ${MON_EN[t.getUTCMonth()]} ${t.getUTCFullYear()} <span class="ar">آخر تحقق ${t.getUTCDate()} ${MON_AR[t.getUTCMonth()]}</span>`:"";})();
+  document.getElementById("checked").innerHTML=DATA.saff&&DATA.saff.down?`<i style="background:#e0a100;box-shadow:none"></i>SAFF site down · <span class="ar">موقع الاتحاد متوقف</span>`:t?`<i></i>SAFF checked ${t.getUTCDate()} ${MON_EN[t.getUTCMonth()]} ${t.getUTCFullYear()} <span class="ar">آخر تحقق ${t.getUTCDate()} ${MON_AR[t.getUTCMonth()]}</span>`:"";})();
 
 /* second half: published rounds plus expected opponents (reverse of the first half) */
 const BYR={};MATCHES.filter(m=>m.comp==="league").forEach(m=>BYR[m.round]=m);

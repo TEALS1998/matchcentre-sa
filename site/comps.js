@@ -46,3 +46,32 @@ window.CMPLIGHT=(m,x,y,k=1)=>{const c=CMPCOL(m.comp),gid="fl"+String(m.id||m.com
    `<path d="M${t(-4,-8)} L${t(-17,-46)} L${t(17,-46)} L${t(4,-8)} Z" fill="url(#${gid})"/>`+
    `<rect x="${(x-9*k).toFixed(1)}" y="${(y-50*k).toFixed(1)}" width="${(18*k).toFixed(1)}" height="${(4*k).toFixed(1)}" rx="${(2*k).toFixed(1)}" fill="${c}"/>`+
    [-6,-2,2,6].map(o=>`<circle cx="${(x+o*k).toFixed(1)}" cy="${(y-48*k).toFixed(1)}" r="${(1.1*k).toFixed(2)}" fill="#fff"/>`).join("");};
+/* SAFF status notice: when the updater could not read saff.com.sa, say so at the top of the page,
+   and say which results are provisional (from Wikipedia or entered by hand) until SAFF confirms them. */
+window.SOFA_WIDGET = { spl: "", fdl: "" }; // Sofascore's own standings widget (iframe src from widgets.sofascore.com), shown only while SAFF is down
+(()=>{
+function notice(){
+  const D=window.LEAGUE_DATA; if(!D||!D.saff||!D.saff.down||document.getElementById("saffdown"))return;
+  const t=new Date(new Date(D.saff.since).getTime()+3*36e5), hm=t.toISOString().slice(11,16), day=t.toISOString().slice(0,10);
+  const today=new Date(Date.now()+3*36e5).toISOString().slice(0,10);
+  const ME=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],MA=["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"];
+  const d=+day.slice(8),m=+day.slice(5,7)-1, whenE=day===today?hm:`${d} ${ME[m]}, ${hm}`, whenA=day===today?hm:`${d} ${MA[m]} ${hm}`;
+  const S=D.seasons&&D.seasons[D.current], prov=S?S.matches.filter(x=>x.provisional||x.manualScore).length:0;
+  const lg=/data-spl|league=spl/.test(location.search+([...document.scripts].map(s=>s.src).join(" ")))?"spl":"fdl", w=(window.SOFA_WIDGET||{})[lg];
+  const el=document.createElement("div");el.id="saffdown";el.setAttribute("role","status");
+  el.innerHTML=`<style>#saffdown{position:sticky;top:0;z-index:999;background:#fff4dc;border-bottom:1px solid #e9c46a;color:#5b4200;font:13px/1.5 inherit;padding:8px 44px 8px 16px}
+   #saffdown .r{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 18px;max-width:1500px;margin:0 auto}
+   #saffdown b{font-weight:700}#saffdown .a{direction:rtl;text-align:right}
+   #saffdown .x{position:absolute;top:6px;right:10px;border:0;background:none;font-size:20px;line-height:1;color:#5b4200;cursor:pointer}
+   #saffdown iframe{display:block;width:100%;max-width:720px;height:520px;border:0;margin:10px auto 2px;border-radius:8px;background:#fff}</style>
+   <div class="r"><span><b>SAFF's website has been down since ${whenE}.</b> New results and schedule changes may be late${prov?`; ${prov} result${prov>1?"s are":" is"} provisional until SAFF confirms ${prov>1?"them":"it"}`:""}.</span>
+   <span class="a"><b>موقع الاتحاد متوقف منذ ${whenA}.</b> قد تتأخر النتائج الجديدة وتعديلات المواعيد${prov?(prov>1?`، وفيه ${prov} نتائج مؤقتة إلى أن يؤكدها الاتحاد`:"، وفيه نتيجة واحدة مؤقتة إلى أن يؤكدها الاتحاد"):""}.</span></div>
+   ${w?`<iframe src="${w}" title="Standings from Sofascore · الترتيب من Sofascore" loading="lazy"></iframe>`:""}
+   <button class="x" aria-label="Close · إغلاق" title="Close · إغلاق">×</button>`;
+  el.querySelector(".x").onclick=()=>el.remove();
+  document.body.prepend(el);
+}
+addEventListener("load",()=>{setTimeout(notice,300);setTimeout(notice,2500);});
+})();
+/* label for a provisional result, for tooltips: "" when the result is SAFF's own */
+window.PROV=m=>m.provisional==="wikipedia"?["Provisional · from Wikipedia until SAFF confirms","مؤقتة · من ويكيبيديا إلى أن يؤكدها الاتحاد"]:m.manualScore?["Provisional · entered by hand until SAFF confirms","مؤقتة · أُدخلت يدويًا إلى أن يؤكدها الاتحاد"]:null;

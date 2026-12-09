@@ -6,6 +6,7 @@
 // Rules: never delete a match, never blank a score or venue, never guess a result,
 // and leave data.js untouched when the pages look wrong.
 import fs from "node:fs";
+import { wikiFallback, addToTable } from "./fallback.mjs";
 import path from "node:path";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
@@ -174,6 +175,7 @@ export function applyFixture(S, D, f, venueOf, round, changes) {
   if (round && comp === "league" && !x.roundExact) { x.round = round; x.roundExact = true; }
   if (x.status === "played") {
     if (f.score && JSON.stringify(f.score) !== JSON.stringify(x.score)) { x.score = f.score; changes.push(`score corrected ${x.home} ${f.score.join("-")} ${x.away}`); }
+    if (f.score && (x.provisional || x.manualScore)) { delete x.provisional; delete x.manualScore; changes.push(`result confirmed by SAFF ${x.home} v ${x.away}`); }
     return x;
   }
   if (f.score && over(f)) { x.status = "played"; x.score = f.score; changes.push(`result ${x.home} ${f.score.join("-")} ${x.away}`); return x; }
@@ -305,6 +307,15 @@ export function applyOverrides(S, D, changes, file = path.join(ROOT, "overrides.
   for (const o of list) {
     const x = S.matches.find((m) => m.id === o.match);
     if (!x) { log("override: no match with id", o.match); continue; }
+    // a result entered by hand while SAFF is down: { "match": "...", "score": "2-1" }
+    if (o.score && x.status !== "played") {
+      const sc = String(o.score).match(/^\s*(\d+)\s*[-–:]\s*(\d+)\s*$/);
+      if (!sc) { log("override: score not understood", o.score); continue; }
+      x.status = "played"; x.score = [+sc[1], +sc[2]]; x.manualScore = { note: o.note || null, at: today };
+      if (x.comp === "league") S.table.rows = addToTable(S.table.rows, [{ home: x.home, away: x.away, score: x.score }]), S.table.provisional ||= "manual";
+      changes.push(`manual result ${x.home} ${x.score.join("-")} ${x.away}`); n++;
+      continue;
+    }
     if (x.status === "played") continue;
     const want = {};
     if (o.date && o.date !== x.date) want.date = o.date;
@@ -344,6 +355,7 @@ async function main() {
     if (rows.length >= 16) {
       ok++;
       rows.sort((a, b) => a[1] - b[1]);
+      if (S.table.provisional) { delete S.table.provisional; changes.push("table back from SAFF"); }
       if (JSON.stringify(rows) !== JSON.stringify(S.table.rows)) {
         S.table.rows = rows; S.table.asOfRound = Math.max(...rows.map((r) => r[3]));
         changes.push(`table updated (leader ${rows[0][0]}, ${rows[0][2]} pts)`);
@@ -408,7 +420,17 @@ async function main() {
   }
 
   const manual = applyOverrides(S, D, changes);
-  if (!ok && !manual) { log("no SAFF page could be read; data left unchanged"); return; }
+  // SAFF's website status, shown to visitors as a notice while it is down
+  const wasDown = !!(D.saff && D.saff.down);
+  if (!ok) {
+    if (!wasDown) D.saff = { down: true, since: new Date().toISOString() };
+    const wiki = await wikiFallback(S, D, LKEY, changes, riyadhToday);
+    if (wasDown && !manual && !wiki) { log("no SAFF page could be read; data left unchanged"); return; }
+    saveData(header, D);
+    log("SAFF unreadable since", D.saff.since, "·", changes.length ? changes.join("; ") : "notice switched on");
+    return;
+  }
+  if (wasDown) { D.saff = { down: false, back: new Date().toISOString(), since: D.saff.since }; changes.push("SAFF readable again"); }
   if (ok) {
     fillRounds(S);
     S.matches.sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : (a.time || "").localeCompare(b.time || "")));
@@ -416,7 +438,6 @@ async function main() {
     D.lastChecked = riyadhToday();
   }
   saveData(header, D);
-  if (!ok) { log("SAFF unreadable; manual corrections saved:", changes.join("; ")); return; }
   fs.writeFileSync(path.join(ROOT, LG.id === 415 ? "last-run-spl.json" : "last-run.json"), JSON.stringify({ at: new Date().toISOString(), changes }, null, 1) + "\n");
   log(changes.length ? changes.join("; ") : "no changes");
 }

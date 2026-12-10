@@ -142,6 +142,8 @@ async function main() {
       return false;
     }
     d.kind = m.comp === "cup" ? "cup" : "league";
+    // a cup tie against a club of the other league: only decisions about our own clubs belong here
+    if (d.kind === "cup" && !D.clubs[d.club]) return false;
     return true;
   };
   const prev = loadOut() || { source: INDEX, batches: {}, decisions: [] };
@@ -185,6 +187,7 @@ async function main() {
 }
 
 function finish(D, known, prev, read, added, source) {
+  for (const [no, d] of known) if (d.kind === "cup" && !D.clubs[d.club]) known.delete(no); // saved by mistake: another league's club
   // which league matches each suspension covers (worked out again every run, fixtures move)
   const S = D.seasons[D.current];
   const L = S.matches.filter((m) => m.comp === "league" && m.status !== "postponed").sort((x, y) => (x.date < y.date ? -1 : 1));

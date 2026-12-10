@@ -10555,6 +10555,9 @@ window.LEAGUE_DATA = {
  },
  "saff": {
   "down": true,
-  "since": "2026-12-09T09:00:39Z"
+  "since": "2026-12-09T09:00:39Z",
+  "relaunch": "2026-12-09T14:00:00Z",
+  "newSite": "https://www.saff.com.sa/",
+  "api": "https://saff.com.sa/api/v1"
  }
 };

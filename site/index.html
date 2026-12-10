@@ -5545,6 +5545,10 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 }
 /* iPhone and iPad (Safari) print with their own page margins and ignore margin:0, so a full A4 page
    spills onto a second, almost empty sheet. There each page is scaled to fit inside those margins. */
+/* small version tag in the report bar, so it is clear which print layout a phone has loaded */
+#rpOv .rpv{flex-basis:100%;font-size:11px;color:rgba(255,255,255,.55);letter-spacing:.04em}
+#rpOv .rpv::after{content:"print layout v2"}
+@supports (-webkit-touch-callout:none){#rpOv .rpv::after{content:"print layout v2 · iPhone fit on"}}
 @media print{@supports (-webkit-touch-callout:none){
   #rpOv .rps{zoom:.86}
   #rpOv .rps.fix{height:295mm}
@@ -5565,7 +5569,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 </style>
 <div class="rpov" id="rpOv" role="dialog" aria-label="Reports · التقارير">
   <div class="rpmenu" id="rpMenu"></div>
-  <div class="rpbar" id="rpBar" hidden><button class="bk" id="rpBack">Back · رجوع</button><span class="hint">Choose Save as PDF in the print window · اختاري حفظ بصيغة PDF من نافذة الطباعة</span><button class="pr" id="rpPrint">Print or save PDF · طباعة أو حفظ PDF</button></div>
+  <div class="rpbar" id="rpBar" hidden><button class="bk" id="rpBack">Back · رجوع</button><span class="hint">Choose Save as PDF in the print window · اختاري حفظ بصيغة PDF من نافذة الطباعة</span><button class="pr" id="rpPrint">Print or save PDF · طباعة أو حفظ PDF</button><small class="rpv" aria-hidden="true"></small></div>
   <div id="rpPaper"></div>
 </div>
 <script>

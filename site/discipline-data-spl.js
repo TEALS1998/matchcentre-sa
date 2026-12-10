@@ -1,9 +1,9 @@
 /* سجل الانضباط: قرارات لجنة الانضباط والأخلاق في دوري الدرجة الأولى للمحترفين.
    يحدّثه scripts/discipline.mjs تلقائياً من موقع الاتحاد السعودي لكرة القدم. */
 window.DISCIPLINE = {
- "source": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4",
+ "source": "https://saff.com.sa/api/v1/committees/13/documents",
  "parser": 5,
- "checked": "2026-12-08",
+ "checked": "2026-12-10",
  "batches": {
   "2026-11-24": 4,
   "2026-11-22": 8,
@@ -58,7 +58,7 @@ window.DISCIPLINE = {
    "reason": "حصول 6 من لاعبي فريق النادي الأهلي على إنذارات أثناء المباراة",
    "ban": 0,
    "fine": 10000,
-   "url": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4&mdate=2026-11-28",
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
    "kind": "league",
    "appeal": false
   },
@@ -76,7 +76,7 @@ window.DISCIPLINE = {
    "reason": "بطاقة حمراء مباشرة لقيامه بالسلوك المشين تجاه لاعب الفريق المنافس",
    "ban": 2,
    "fine": 20000,
-   "url": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4&mdate=2026-10-28",
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
    "kind": "league",
    "appeal": false,
    "out": [
@@ -108,7 +108,7 @@ window.DISCIPLINE = {
    "reason": "قيام جمهور نادي الاتحاد برمي عدد 20 علبة مياه وأداة تجاه أرضية الملعب ولم تصب أحد، وذلك وفقًا لما ورد في تقرير مراقب المباراة",
    "ban": 0,
    "fine": 100000,
-   "url": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4&mdate=2026-10-16",
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
    "kind": "league",
    "appeal": false
   },
@@ -126,7 +126,7 @@ window.DISCIPLINE = {
    "reason": "قيام جمهور نادي التعاون بترديد عبارات وهتافات مخالفة لأحكام لائحة الانضباط والأخلاق، كما قررت اللجنة تشديد العقوبة وفقاً للمادة (39-4) من لائحة الانضباط والأخلاق",
    "ban": 0,
    "fine": 100000,
-   "url": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4&mdate=2026-09-15",
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
    "kind": "league",
    "appeal": false
   },
@@ -144,7 +144,7 @@ window.DISCIPLINE = {
    "reason": "قيام بأفعال بذيئة ومهينة تجاه مقاعد بدلاء الفريق المنافس",
    "ban": 3,
    "fine": 30000,
-   "url": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4&mdate=2026-09-15",
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
    "kind": "league",
    "appeal": false,
    "out": [
@@ -182,7 +182,7 @@ window.DISCIPLINE = {
    "reason": "قيام بارتكاب سلوك غير رياضي تجاه أحد جامعي الكرات، وذلك وفقاً لما أظهره الناقل الرسمي",
    "ban": 1,
    "fine": 10000,
-   "url": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4&mdate=2026-09-15",
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
    "kind": "league",
    "appeal": false,
    "out": [
@@ -208,7 +208,7 @@ window.DISCIPLINE = {
    "reason": "بطاقة حمراء مباشرة لقيامه بالسلوك المشين تجاه لاعب الفريق المنافس",
    "ban": 2,
    "fine": 20000,
-   "url": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4&mdate=2026-09-07",
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
    "kind": "league",
    "appeal": false,
    "out": [
@@ -240,7 +240,7 @@ window.DISCIPLINE = {
    "reason": "قيام بأفعال عدوانية والتلفظ بألفاظ بذيئة تجاه الحكم المساعد",
    "ban": 4,
    "fine": 40000,
-   "url": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4&mdate=2026-09-07",
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
    "kind": "league",
    "appeal": false,
    "out": [
@@ -284,7 +284,7 @@ window.DISCIPLINE = {
    "reason": "بطاقة حمراء مباشرة لقيامه بالسلوك المشين تجاه لاعب الفريق المنافس",
    "ban": 2,
    "fine": 20000,
-   "url": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4&mdate=2026-08-27",
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
    "kind": "league",
    "appeal": false,
    "out": [
@@ -303,6 +303,42 @@ window.DISCIPLINE = {
    ]
   },
   {
+   "no": "8/ل ض/2026",
+   "date": "2026-08-24",
+   "match": {
+    "home": "الأنوار",
+    "away": "الأهلي",
+    "date": "2026-08-17"
+   },
+   "person": "عيسى المحياني",
+   "role": "مدرب",
+   "club": "الأنوار",
+   "reason": "غياب عن المؤتمر الصحفي بعد نهاية المباراة",
+   "ban": 0,
+   "fine": 22500,
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
+   "kind": "cup",
+   "appeal": false
+  },
+  {
+   "no": "7/ل ض/2026",
+   "date": "2026-08-24",
+   "match": {
+    "home": "جدة",
+    "away": "الخلود",
+    "date": "2026-08-19"
+   },
+   "person": "ريان فلاتة",
+   "role": "لاعب",
+   "club": "جدة",
+   "reason": "بطاقة حمراء مباشرة لقيامه باللعب العنيف تجاه لاعب الفريق المنافس",
+   "ban": 1,
+   "fine": 7500,
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
+   "kind": "cup",
+   "appeal": false
+  },
+  {
    "no": "2/ل ض/2026",
    "date": "2026-08-17",
    "match": {
@@ -316,7 +352,7 @@ window.DISCIPLINE = {
    "reason": "بطاقة حمراء مباشرة لقيامه باللعب العنيف تجاه لاعب الفريق المنافس",
    "ban": 1,
    "fine": 10000,
-   "url": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4&mdate=2026-08-17",
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
    "kind": "league",
    "appeal": false,
    "out": [
@@ -342,7 +378,7 @@ window.DISCIPLINE = {
    "reason": "بطاقة حمراء مباشرة لقيامه باللعب العنيف تجاه لاعب الفريق المنافس",
    "ban": 1,
    "fine": 10000,
-   "url": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4&mdate=2026-08-17",
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
    "kind": "league",
    "appeal": false,
    "out": [

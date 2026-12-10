@@ -1,9 +1,9 @@
 /* سجل الانضباط: قرارات لجنة الانضباط والأخلاق في دوري الدرجة الأولى للمحترفين.
    يحدّثه scripts/discipline.mjs تلقائياً من موقع الاتحاد السعودي لكرة القدم. */
 window.DISCIPLINE = {
- "source": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4",
+ "source": "https://saff.com.sa/api/v1/committees/13/documents",
  "parser": 5,
- "checked": "2026-12-08",
+ "checked": "2026-12-10",
  "batches": {
   "2026-11-24": 4,
   "2026-11-22": 8,
@@ -58,7 +58,7 @@ window.DISCIPLINE = {
    "reason": "قيام بأفعال عدوانية تجاه لاعب الفريق المنافس",
    "ban": 2,
    "fine": 15000,
-   "url": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4&mdate=2026-12-03",
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
    "kind": "league",
    "appeal": false,
    "out": [
@@ -90,7 +90,7 @@ window.DISCIPLINE = {
    "reason": "بطاقة حمراء مباشرة لقيامه باللعب العنيف تجاه لاعب الفريق المنافس",
    "ban": 1,
    "fine": 7500,
-   "url": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4&mdate=2026-11-30",
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
    "kind": "league",
    "appeal": false,
    "out": [
@@ -116,7 +116,7 @@ window.DISCIPLINE = {
    "reason": "بطاقة حمراء مباشرة لقيامه بالسلوك المشين تجاه لاعب الفريق المنافس",
    "ban": 2,
    "fine": 15000,
-   "url": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4&mdate=2026-11-30",
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
    "kind": "league",
    "appeal": false,
    "out": [
@@ -148,7 +148,7 @@ window.DISCIPLINE = {
    "reason": "بطاقة حمراء مباشرة لقيامه باللعب العنيف تجاه لاعب الفريق المنافس",
    "ban": 1,
    "fine": 7500,
-   "url": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4&mdate=2026-11-28",
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
    "kind": "league",
    "appeal": false,
    "out": [
@@ -174,7 +174,7 @@ window.DISCIPLINE = {
    "reason": "بطاقة حمراء مباشرة لقيامه بالسلوك المشين تجاه لاعب الفريق المنافس",
    "ban": 2,
    "fine": 15000,
-   "url": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4&mdate=2026-11-28",
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
    "kind": "league",
    "appeal": false,
    "out": [
@@ -206,7 +206,7 @@ window.DISCIPLINE = {
    "reason": "بطاقة حمراء مباشرة لقيامه بالسلوك المشين تجاه لاعب الفريق المنافس",
    "ban": 2,
    "fine": 15000,
-   "url": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4&mdate=2026-11-28",
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
    "kind": "league",
    "appeal": false,
    "out": [
@@ -238,7 +238,7 @@ window.DISCIPLINE = {
    "reason": "بطاقة حمراء مباشرة لقيامه باللعب العنيف تجاه لاعب الفريق المنافس",
    "ban": 1,
    "fine": 7500,
-   "url": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4&mdate=2026-11-24",
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
    "kind": "league",
    "appeal": false,
    "out": [
@@ -264,7 +264,7 @@ window.DISCIPLINE = {
    "reason": "بطاقة حمراء مباشرة لقيامه باللعب العنيف تجاه لاعب الفريق المنافس",
    "ban": 1,
    "fine": 7500,
-   "url": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4&mdate=2026-11-17",
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
    "kind": "league",
    "appeal": false,
    "out": [
@@ -290,7 +290,7 @@ window.DISCIPLINE = {
    "reason": "حصول 7 من لاعبي فريق نادي العدالة على إنذارات أثناء المباراة",
    "ban": 0,
    "fine": 7500,
-   "url": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4&mdate=2026-11-04",
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
    "kind": "league",
    "appeal": false
   },
@@ -308,7 +308,7 @@ window.DISCIPLINE = {
    "reason": "قيام نادي الزلفي بتقديم احتجاج بشأن عدم نظامية مشاركة لاعب نادي النجمة/ سليماني سيسيه في المباراة",
    "ban": 0,
    "fine": 0,
-   "url": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4&mdate=2026-11-04",
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
    "kind": "league",
    "appeal": true
   },
@@ -326,7 +326,7 @@ window.DISCIPLINE = {
    "reason": "بطاقة حمراء مباشرة لقيامه باللعب العنيف تجاه لاعب الفريق المنافس",
    "ban": 1,
    "fine": 7500,
-   "url": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4&mdate=2026-10-19",
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
    "kind": "league",
    "appeal": false,
    "out": [
@@ -352,7 +352,7 @@ window.DISCIPLINE = {
    "reason": "بطاقة حمراء مباشرة لقيامه باللعب العنيف تجاه لاعب الفريق المنافس",
    "ban": 1,
    "fine": 7500,
-   "url": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4&mdate=2026-10-19",
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
    "kind": "league",
    "appeal": false,
    "out": [
@@ -378,7 +378,7 @@ window.DISCIPLINE = {
    "reason": "حصول 6 من لاعبي فريق نادي الطائي على إنذارات وطرد أثناء المباراة",
    "ban": 0,
    "fine": 7500,
-   "url": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4&mdate=2026-09-10",
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
    "kind": "league",
    "appeal": false
   },
@@ -396,7 +396,7 @@ window.DISCIPLINE = {
    "reason": "بطاقة حمراء مباشرة لقيامه باللعب العنيف تجاه لاعب الفريق المنافس",
    "ban": 1,
    "fine": 7500,
-   "url": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4&mdate=2026-09-10",
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
    "kind": "league",
    "appeal": false,
    "out": [
@@ -422,7 +422,7 @@ window.DISCIPLINE = {
    "reason": "بطاقة حمراء مباشرة لقيامه باللعب العنيف تجاه لاعب الفريق المنافس",
    "ban": 1,
    "fine": 7500,
-   "url": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4&mdate=2026-09-03",
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
    "kind": "league",
    "appeal": false,
    "out": [
@@ -448,7 +448,7 @@ window.DISCIPLINE = {
    "reason": "بطاقة حمراء مباشرة لقيامه باللعب العنيف تجاه لاعب الفريق المنافس",
    "ban": 1,
    "fine": 7500,
-   "url": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4&mdate=2026-08-25",
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
    "kind": "league",
    "appeal": false,
    "out": [
@@ -474,7 +474,7 @@ window.DISCIPLINE = {
    "reason": "بطاقة حمراء مباشرة لقيامه باللعب العنيف تجاه لاعب الفريق المنافس",
    "ban": 1,
    "fine": 7500,
-   "url": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4&mdate=2026-08-25",
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
    "kind": "league",
    "appeal": false,
    "out": [
@@ -500,7 +500,7 @@ window.DISCIPLINE = {
    "reason": "غياب عن المؤتمر الصحفي بعد نهاية المباراة",
    "ban": 0,
    "fine": 22500,
-   "url": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4&mdate=2026-08-24",
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
    "kind": "cup",
    "appeal": false
   },
@@ -518,7 +518,7 @@ window.DISCIPLINE = {
    "reason": "بطاقة حمراء مباشرة لقيامه باللعب العنيف تجاه لاعب الفريق المنافس",
    "ban": 1,
    "fine": 7500,
-   "url": "https://www.saff.com.sa/about.php?id=3&type=13&menu=4&mdate=2026-08-24",
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
    "kind": "cup",
    "appeal": false
   }

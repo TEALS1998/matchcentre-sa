@@ -6341,8 +6341,11 @@ window.LEAGUE_DATA = {
      "home": "الدرعية",
      "away": "الفيحاء",
      "venue": "الأول بارك (الرياض)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      1,
+      1
+     ],
      "roundExact": true,
      "weather": {
       "t": 11,

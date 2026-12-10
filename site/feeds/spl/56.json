@@ -397,8 +397,11 @@
    "away": "التعاون",
    "venue": "استاد أحمد بن علي (الريان)",
    "venueEn": "Ahmad bin Ali Stadium, Al Rayyan",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    1,
+    3
+   ],
    "changes": []
   },
   {

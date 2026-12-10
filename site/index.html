@@ -5540,7 +5540,15 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
   #rpOv .rps.fix{height:295mm;min-height:0}
   #rpOv .rps.fix .rpB{overflow:hidden;min-height:0}
   #rpOv .rps.fix .rpB>*{flex-shrink:0}
+  /* the soft glows on the cover print as solid discs on iPhone; leave them out of print */
+  #rpOv .mpbg ellipse{display:none}
 }
+/* iPhone and iPad (Safari) print with their own page margins and ignore margin:0, so a full A4 page
+   spills onto a second, almost empty sheet. There each page is scaled to fit inside those margins. */
+@media print{@supports (-webkit-touch-callout:none){
+  #rpOv .rps{zoom:.86}
+  #rpOv .rps.fix{height:295mm}
+}}
 #rpOv .rpE{background:transparent;color:#1b2d4a;padding:9mm 12mm 0;position:relative}
 #rpOv .rpE .eTop{display:flex;justify-content:space-between;align-items:center;font-family:var(--dinc);font-size:8px;letter-spacing:.26em;text-transform:uppercase;color:#5a6b78;padding-bottom:2.4mm;border-bottom:.25mm solid rgba(27,45,74,.35)}
 #rpOv .rpE .eTop span:first-child{display:flex;align-items:center;gap:2.4mm}

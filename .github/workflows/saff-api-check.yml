@@ -1,0 +1,16 @@
+# First Division League Match Centre · Author and rights holder: Tareem Alsaggaf · © 2026
+# One-off, by hand: check whether the new SAFF data service answers the public (read-only).
+name: SAFF data service check
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/saffapi-check.mjs

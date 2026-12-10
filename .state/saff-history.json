@@ -1,5 +1,81 @@
 [
  {
+  "at": "2026-12-10T19:30:15.928Z",
+  "fp": "ac3986e9a057f6c2",
+  "back": false,
+  "changes": [
+   "Hosts: saff-ti.com, saff.com.sa, reactjs.org, reactrouter.com, github.com, www.i18next.com, motion.dev, saff.cloud, www.saffcare.sa, www.saffplus.sa, saudi2034.com.sa, www.saff.com.sa",
+   "Addresses in scripts: saff-ti.com/SAFF-Backend/public/api/v1, saff.com.sa/api/v1, ui-avatars.com/api/",
+   "League links: http://127.0.0.1:8000/api/v1, https://saff-ti.com/SAFF-Backend/public/api/v1, https://saff.com.sa/api/v1, /Media-Center/Archived-News, /cms/news, /cms/news/categories, /MatchDetails/${e}, /National-Teams/${e}"
+  ],
+  "found": {
+   "hosts": [
+    "saff-ti.com",
+    "saff.com.sa",
+    "reactjs.org",
+    "reactrouter.com",
+    "github.com",
+    "www.i18next.com",
+    "motion.dev",
+    "saff.cloud",
+    "www.saffcare.sa",
+    "www.saffplus.sa",
+    "saudi2034.com.sa",
+    "www.saff.com.sa"
+   ],
+   "paths": [
+    "http://127.0.0.1:8000/api/v1",
+    "https://saff-ti.com/SAFF-Backend/public/api/v1",
+    "https://saff.com.sa/api/v1",
+    "/Media-Center/Archived-News",
+    "/cms/news",
+    "/cms/news/categories",
+    "/MatchDetails/${e}",
+    "/National-Teams/${e}",
+    "/Championships/${e}",
+    "application/json",
+    "/locales/{{lng}}/{{ns}}.json",
+    "news.php",
+    "news_details.php",
+    "news-details.php",
+    "newsdetail.php",
+    "news_detail.php",
+    "article.php",
+    "all_news.php",
+    "news_list.php",
+    "latest_news.php",
+    "archive.php",
+    "archived_news.php",
+    "championship.php",
+    "championships.php",
+    "competition.php",
+    "competitions.php",
+    "league.php",
+    "calendar.php",
+    "matches.php",
+    "fixtures.php",
+    "results.php",
+    "index.php",
+    "home.php",
+    "default.php",
+    "main.php",
+    "match.php",
+    "match_details.php",
+    "game.php",
+    "team.php",
+    "teams.php"
+   ],
+   "api": [
+    "saff-ti.com/SAFF-Backend/public/api/v1",
+    "saff.com.sa/api/v1",
+    "ui-avatars.com/api/"
+   ],
+   "scripts": [
+    "https://www.saff.com.sa/assets/index-DAkkgQMH.js"
+   ]
+  }
+ },
+ {
   "at": "2026-12-10T18:46:45.662Z",
   "fp": "d4379de0805da359",
   "back": false,

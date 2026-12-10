@@ -1,6 +1,6 @@
 {
- "fp": "7f6b7b41c50939b4",
- "at": "2026-12-10T19:59:11.314Z",
+ "fp": "46fac95b26e70d38",
+ "at": "2026-12-10T20:04:52.927Z",
  "pages": {
   "home": {
    "status": 200,
@@ -17,40 +17,46 @@
    ]
   },
   "en": {
-   "status": 0,
-   "err": "timeout",
+   "status": 200,
+   "err": null,
    "url": "https://www.saff.com.sa/en/",
-   "title": "",
+   "title": "الاتحاد السعودي لكرة القدم",
    "refresh": null,
-   "text": 0,
+   "text": 26,
    "tables": 0,
    "keyLinks": 0,
-   "scripts": 0,
-   "scriptUrls": []
+   "scripts": 1,
+   "scriptUrls": [
+    "https://www.saff.com.sa/assets/index-zlpvv7nn.js"
+   ]
   },
   "fdl": {
-   "status": 0,
-   "err": "fetch failed",
+   "status": 200,
+   "err": null,
    "url": "https://www.saff.com.sa/championship.php?id=416",
-   "title": "",
+   "title": "الاتحاد السعودي لكرة القدم",
    "refresh": null,
-   "text": 0,
+   "text": 26,
    "tables": 0,
    "keyLinks": 0,
-   "scripts": 0,
-   "scriptUrls": []
+   "scripts": 1,
+   "scriptUrls": [
+    "https://www.saff.com.sa/assets/index-zlpvv7nn.js"
+   ]
   },
   "spl": {
-   "status": 0,
-   "err": "fetch failed",
+   "status": 200,
+   "err": null,
    "url": "https://www.saff.com.sa/championship.php?id=415",
-   "title": "",
+   "title": "الاتحاد السعودي لكرة القدم",
    "refresh": null,
-   "text": 0,
+   "text": 26,
    "tables": 0,
    "keyLinks": 0,
-   "scripts": 0,
-   "scriptUrls": []
+   "scripts": 1,
+   "scriptUrls": [
+    "https://www.saff.com.sa/assets/index-zlpvv7nn.js"
+   ]
   },
   "robots": {
    "status": 200,

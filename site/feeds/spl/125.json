@@ -324,8 +324,11 @@
    "away": "الرياض",
    "venue": "استاد مدينة الأمير سلطان بن عبدالعزيز الرياضية (أبها)",
    "venueEn": "Prince Sultan bin Abdulaziz Sports City, Abha",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    0,
+    0
+   ],
    "changes": []
   },
   {

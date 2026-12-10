@@ -1,5 +1,23 @@
 [
  {
+  "at": "2026-12-10T14:56:57.301Z",
+  "fp": "7dfddcf33d34a667",
+  "back": false,
+  "changes": [
+   "sitemap: status 0 → 200",
+   "sitemap: title \"\" → \"الاتحاد السعودي لكرة القدم\"",
+   "sitemap: scripts 0 → 1"
+  ],
+  "found": {
+   "hosts": [],
+   "paths": [],
+   "api": [],
+   "scripts": [
+    "https://www.saff.com.sa/assets/index-DMc-V8Cd.js"
+   ]
+  }
+ },
+ {
   "at": "2026-12-10T14:42:15.800Z",
   "fp": "ce4014700eb39765",
   "back": false,

@@ -6295,8 +6295,11 @@ window.LEAGUE_DATA = {
      "home": "أبها",
      "away": "الرياض",
      "venue": "استاد مدينة الأمير سلطان بن عبدالعزيز الرياضية (أبها)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      0,
+      0
+     ],
      "roundExact": true,
      "weather": {
       "t": 20,
@@ -10602,7 +10605,8 @@ window.LEAGUE_DATA = {
   }
  },
  "saff": {
-  "down": true,
+  "down": false,
+  "back": "2026-12-10T14:54:42.705Z",
   "since": "2026-12-10T14:47:49.527Z"
  }
 };

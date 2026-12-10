@@ -373,7 +373,9 @@ export async function readService(D, teamOf) {
     const home = teamOf(m.home?.name_ar), away = teamOf(m.away?.name_ar);
     const [date, tm] = String(m.played_at || "").split("T");
     if (!home || !away || !/^\d{4}-\d\d-\d\d$/.test(date || "")) { if (m.home?.name_ar) log("SAFF service: match not placed", m.home?.name_ar, "v", m.away?.name_ar, m.played_at); continue; }
-    const score = m.status === "previous" && Number.isInteger(m.goal_home) && Number.isInteger(m.goal_away) ? [m.goal_home, m.goal_away] : null;
+    const rs = String(m.result || "").match(/^(\d+)\*(\d+)$/), gl = Number.isInteger(m.goal_home) && Number.isInteger(m.goal_away) ? [m.goal_home, m.goal_away] : null;
+    const score = m.status === "previous" ? (rs ? [+rs[1], +rs[2]] : gl) : null;
+    if (rs && gl && (+rs[1] !== gl[0] || +rs[2] !== gl[1])) log("SAFF service: result and goals disagree", m.home?.name_ar, m.result, gl.join("-"), m.away?.name_ar);
     if (score) played++;
     fixtures.push({ saffId: "L" + m.source_id, section: LG.section, date, time: /^\d\d:\d\d/.test(tm || "") ? tm.slice(0, 5) : null,
       home, away, homeId: null, awayId: null, score, venueText: m.stadium_ar || null, round: Number.isInteger(m.round) && m.round > 0 ? m.round : null });

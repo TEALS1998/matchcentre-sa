@@ -97,6 +97,34 @@ function loadOut() {
 
 
 
+// ---------- the new SAFF data service ----------
+const SERVICE = "https://saff.com.sa/api/v1/committees/13/documents";
+async function readService(teamOf, known = new Map(), seasonStart = "2026-07-01") {
+  const out = []; let pages = 0;
+  for (let page = 1; page <= 40; page++) {
+    let j;
+    try {
+      const r = await fetch(`${SERVICE}?page=${page}&limit=50`, { headers: { accept: "application/json", "user-agent": "Mozilla/5.0 (First Division League match centre updater)" }, signal: AbortSignal.timeout(60000) });
+      if (!r.ok) { log("service HTTP", r.status); return page === 1 ? null : Object.assign(out, { pages }); }
+      j = await r.json();
+    } catch (e) { log("service failed:", e.name === "TimeoutError" ? "timeout" : e.message); return page === 1 ? null : Object.assign(out, { pages }); }
+    const recs = j?.data?.records || [];
+    if (!recs.length) break;
+    pages++;
+    let fresh = 0, old = 0;
+    for (const x of recs) {
+      if (x.kind && x.kind !== "discipline") continue;
+      if ((x.decided_on || "") < seasonStart) { old++; continue; }
+      const matchTxt = String(x.match_ar || "").replace(/\s*\((\d{4}-\d\d-\d\d)\)\s*$/, "\n$1");
+      const d = toDecision([`${x.number || ""}\n${x.decided_on || ""}`, x.competition_ar || "", matchTxt, x.against_ar || "", x.subject_ar || "", x.body_ar || ""], teamOf, SERVICE);
+      if (!known.has(d.no)) fresh++;
+      out.push(d);
+    }
+    if (!fresh || old) break; // the rest is already saved, or older than this season
+  }
+  return Object.assign(out, { pages });
+}
+
 async function main() {
   const { D } = loadData();
   const teamOf = teamMatcher(D);
@@ -117,13 +145,23 @@ async function main() {
     return true;
   };
   const prev = loadOut() || { source: INDEX, batches: {}, decisions: [] };
+  const known = new Map(prev.decisions.map((d) => [d.no, d]));
+  let added = 0, read = 0;
+  // The new SAFF site (9 Dec 2026) lists the committee's decisions in its public data service, newest first:
+  // saff.com.sa/api/v1/committees/13/documents. Pages are read until one holds only decisions already saved
+  // or decisions from before this season.
+  const svc = await readService(teamOf, known, `${String(D.current).slice(0, 4)}-07-01`);
+  if (svc) {
+    for (const d of svc.filter((x) => ours(x))) { if (!known.has(d.no)) added++; known.set(d.no, tidy(d)); }
+    read = svc.pages;
+    log(`service: ${svc.length} decisions read on ${svc.pages} page(s), ours ${svc.filter((x) => x.kind).length}`);
+    return finish(D, known, prev, read, added, SERVICE);
+  }
   let html;
   try { html = await get(INDEX); } catch (e) { log("index failed:", e.message); return; }
   const batches = parseIndex(html);
   if (!batches.length) { log("no batches found on the index page; file left unchanged"); return; }
   if (prev.parser !== PARSER) { log("reading rules changed: every batch is read again"); prev.batches = {}; }
-  const known = new Map(prev.decisions.map((d) => [d.no, d]));
-  let added = 0, read = 0;
   for (const b of batches) {
     if (prev.batches[b.date] === b.count) continue;             // already read with the same number of decisions
     const url = `${INDEX}&mdate=${b.date}`;
@@ -143,6 +181,10 @@ async function main() {
     } catch (e) { log("batch failed:", b.date, e.message); }
     await sleep(700);
   }
+  return finish(D, known, prev, read, added, INDEX);
+}
+
+function finish(D, known, prev, read, added, source) {
   // which league matches each suspension covers (worked out again every run, fixtures move)
   const S = D.seasons[D.current];
   const L = S.matches.filter((m) => m.comp === "league" && m.status !== "postponed").sort((x, y) => (x.date < y.date ? -1 : 1));
@@ -154,7 +196,7 @@ async function main() {
     if (next.length) d.out = next.map((m) => ({ date: m.date, home: m.home, away: m.away, round: m.round || null }));
   }
   const decisions = [...known.values()].sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : parseInt(b.no) - parseInt(a.no)));
-  const out = { source: INDEX, parser: PARSER, checked: new Date().toISOString().slice(0, 10), batches: prev.batches, decisions };
+  const out = { source, parser: PARSER, checked: new Date().toISOString().slice(0, 10), batches: prev.batches, decisions };
   const body = "/* سجل الانضباط: قرارات لجنة الانضباط والأخلاق في دوري الدرجة الأولى للمحترفين.\n   يحدّثه scripts/discipline.mjs تلقائياً من موقع الاتحاد السعودي لكرة القدم. */\nwindow.DISCIPLINE = " + JSON.stringify(out, null, 1) + ";\n";
   const before = fs.existsSync(OUT) ? fs.readFileSync(OUT, "utf8").replace(/"checked": "[^"]*",?\n?/, "") : "";
   if (before === body.replace(/"checked": "[^"]*",?\n?/, "")) { log("no changes"); return; }

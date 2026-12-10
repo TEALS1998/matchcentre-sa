@@ -324,8 +324,11 @@
    "away": "الخليج",
    "venue": "مدينة المجمعة الرياضية (المجمعة)",
    "venueEn": "Al Majmaah Sports City Stadium",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    3,
+    1
+   ],
    "changes": []
   },
   {

@@ -6318,8 +6318,11 @@ window.LEAGUE_DATA = {
      "home": "الفيصلي",
      "away": "الخليج",
      "venue": "مدينة المجمعة الرياضية (المجمعة)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      3,
+      1
+     ],
      "roundExact": true,
      "weather": {
       "t": 13,

@@ -1,5 +1,5 @@
 # First Division League Match Centre · Author and rights holder: Tareem Alsaggaf · © 2026
-# One-off, by hand: check the new SAFF data service (read-only).
+# By hand: dry check of the updater's SAFF service reader against the board (reads only, writes nothing).
 name: SAFF data service check
 on:
   workflow_dispatch:
@@ -8,9 +8,14 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        league: [fdl, spl]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
       - run: node scripts/saffapi-check.mjs
+        env:
+          LEAGUE: ${{ matrix.league }}

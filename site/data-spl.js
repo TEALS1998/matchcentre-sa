@@ -6272,8 +6272,12 @@ window.LEAGUE_DATA = {
      "home": "الريان القطري",
      "away": "التعاون",
      "venue": "استاد أحمد بن علي (الريان)",
-     "status": "upcoming",
-     "src": "SAFF AFC Champions League Two 2026-27 page (saff.com.sa/championship.php?id=442), checked 2 Dec 2026",
+     "status": "played",
+     "score": [
+      1,
+      3
+     ],
+     "src": "Match reports 9 Dec 2026 (Asharq Sports, SABQ): Al Rayyan 1-3 Al Taawoun; SAFF's new site had no result yet",
      "weather": {
       "t": 19,
       "c": "cloud",

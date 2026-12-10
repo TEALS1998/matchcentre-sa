@@ -13,8 +13,8 @@ const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..")
 // LEAGUE=spl reads the Saudi Pro League (دوري روشن, SAFF championship 415) into site/data-spl.js;
 // anything else reads the First Division League (championship 416) into site/data.js.
 const LG = process.env.LEAGUE === "spl"
-  ? { id: 415, file: "data-spl.js", section: "دوري روشن السعودي #415", sections: ["روشن", "كأس خادم الحرمين", "آسيا", "السوبر"] }
-  : { id: 416, file: "data.js", section: "دوري الدرجة الأولى #416", sections: ["الدرجة الأولى", "كأس خادم الحرمين"] };
+  ? { id: 415, live: 361, file: "data-spl.js", section: "دوري روشن السعودي #415", sections: ["روشن", "كأس خادم الحرمين", "آسيا", "السوبر"] }
+  : { id: 416, live: 362, file: "data.js", section: "دوري الدرجة الأولى #416", sections: ["الدرجة الأولى", "كأس خادم الحرمين"] };
 const DATA = path.join(ROOT, "site", LG.file);
 const LEAGUE_URL = `https://www.saff.com.sa/championship.php?id=${LG.id}`;
 const TEAM_URL = (id) => `https://saff.com.sa/team.php?id=${id}`;
@@ -347,6 +347,42 @@ export function applyOverrides(S, D, changes, file = path.join(ROOT, "overrides.
   return n;
 }
 
+// ---------- the new SAFF data service ----------
+const SERVICE = `https://saff.com.sa/api/v1/competitions/${LG.live}/matches`;
+export async function readService(D, teamOf) {
+  let j = null;
+  for (const q of ["?type=upcoming&limit=20", ""]) {
+    try {
+      const r = await fetch(SERVICE + q, { headers: { accept: "application/json", "user-agent": "Mozilla/5.0 (First Division League match centre updater)" }, signal: AbortSignal.timeout(60000) });
+      if (!r.ok) { log("SAFF service", q || "(plain)", "HTTP", r.status); continue; }
+      j = await r.json(); if (j?.data) break;
+    } catch (e) { log("SAFF service", q || "(plain)", "failed:", e.name === "TimeoutError" ? "timeout" : e.message); }
+  }
+  const d = j?.data; if (!d) return null;
+  const rows = [];
+  for (const x of d.standings?.[0]?.rows || []) {
+    const t = teamOf(x.team_ar); if (!t) { log("SAFF service: team not recognised", x.team_ar); continue; }
+    if (x.won + x.drawn + x.lost !== x.played || x.won * 3 + x.drawn !== x.points) { log("SAFF service: table row does not add up", x.team_ar); continue; }
+    rows.push([t, x.rank, x.points, x.played, x.won, x.drawn, x.lost, x.goals_for, x.goals_against]);
+  }
+  rows.sort((a, b) => a[1] - b[1]);
+  const seen = new Set(), fixtures = [];
+  let played = 0;
+  for (const m of [...(d.previous || []), ...(d.upcoming || []), ...(d.records || [])]) {
+    if (!m || seen.has(m.source_id)) continue; seen.add(m.source_id);
+    const home = teamOf(m.home?.name_ar), away = teamOf(m.away?.name_ar);
+    const [date, tm] = String(m.played_at || "").split("T");
+    if (!home || !away || !/^\d{4}-\d\d-\d\d$/.test(date || "")) { if (m.home?.name_ar) log("SAFF service: match not placed", m.home?.name_ar, "v", m.away?.name_ar, m.played_at); continue; }
+    const rs = String(m.result || "").match(/^(\d+)\*(\d+)$/), gl = Number.isInteger(m.goal_home) && Number.isInteger(m.goal_away) ? [m.goal_home, m.goal_away] : null;
+    const score = m.status === "previous" ? (rs ? [+rs[1], +rs[2]] : gl) : null;
+    if (rs && gl && (+rs[1] !== gl[0] || +rs[2] !== gl[1])) log("SAFF service: result and goals disagree", m.home?.name_ar, m.result, gl.join("-"), m.away?.name_ar);
+    if (score) played++;
+    fixtures.push({ saffId: "L" + m.source_id, section: LG.section, date, time: /^\d\d:\d\d/.test(tm || "") ? tm.slice(0, 5) : null,
+      home, away, homeId: null, awayId: null, score, venueText: m.stadium_ar || null, round: Number.isInteger(m.round) && m.round > 0 ? m.round : null });
+  }
+  return { rows, fixtures, played };
+}
+
 async function main() {
   const { header, D } = loadData();
   const S = D.seasons[D.current];
@@ -373,8 +409,35 @@ async function main() {
     } else log("standings not recognised, rows:", rows.length);
   } catch (e) { log("league page failed:", e.message); }
 
+  // 1b. the new SAFF site (launched 9 Dec 2026) reads everything from its public data service:
+  //     saff.com.sa/api/v1/competitions/<361 Roshn | 362 First Division>/matches gives the table, every played
+  //     match with its score and every coming match with date, time (Riyadh), round and stadium.
+  const api = await readService(D, teamOf);
+  if (api) {
+    ok++;
+    if (api.rows.length >= 16) {
+      if (S.table.provisional) { delete S.table.provisional; changes.push("table back from SAFF"); }
+      if (JSON.stringify(api.rows) !== JSON.stringify(S.table.rows)) {
+        S.table.rows = api.rows; S.table.asOfRound = Math.max(...api.rows.map((r) => r[3]));
+        changes.push(`table updated (leader ${api.rows[0][0]}, ${api.rows[0][2]} pts)`);
+      }
+    }
+    // The service's own table matches the board, but on its launch some of its match scores did not (18 Roshn
+    // matches, e.g. 10-0 where the result and its own table say 5-0). So it adds results the board does not have
+    // yet and never rewrites a score already on the board; disagreements are only written to the log.
+    let differ = 0;
+    for (const f of api.fixtures) {
+      const x = S.matches.find((m) => m.home === f.home && m.away === f.away && (m.comp || "league") === "league" && m.status === "played");
+      if (x && f.score && x.score && x.score.join("-") !== f.score.join("-")) { differ++; f.score = null; }
+      applyFixture(S, D, f, venueOf, f.round, changes);
+    }
+    if (differ) log(`SAFF service: ${differ} played matches show a different score there; board kept`);
+    log(`SAFF service: ${api.rows.length} table rows, ${api.fixtures.length} matches (${api.played} played)`);
+  }
+
   // 2. every round page and every club's team page, every FULL_EVERY_MIN minutes
-  const due = process.env.FULL === "1" || new Date().getUTCMinutes() % FULL_EVERY_MIN < 2; // one run in each half hour window
+  // (the old pages are gone since the new site; while the service answers they are not read at all)
+  const due = !api && (process.env.FULL === "1" || new Date().getUTCMinutes() % FULL_EVERY_MIN < 2); // one run in each half hour window
   if (due) {
     let weeks = 0, failed = 0, lastListed = "";
     const seen = new Set();

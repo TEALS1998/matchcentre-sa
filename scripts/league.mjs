@@ -422,7 +422,16 @@ async function main() {
         changes.push(`table updated (leader ${api.rows[0][0]}, ${api.rows[0][2]} pts)`);
       }
     }
-    for (const f of api.fixtures) applyFixture(S, D, f, venueOf, f.round, changes);
+    // The service's own table matches the board, but on its launch some of its match scores did not (18 Roshn
+    // matches, e.g. 10-0 where the result and its own table say 5-0). So it adds results the board does not have
+    // yet and never rewrites a score already on the board; disagreements are only written to the log.
+    let differ = 0;
+    for (const f of api.fixtures) {
+      const x = S.matches.find((m) => m.home === f.home && m.away === f.away && (m.comp || "league") === "league" && m.status === "played");
+      if (x && f.score && x.score && x.score.join("-") !== f.score.join("-")) { differ++; f.score = null; }
+      applyFixture(S, D, f, venueOf, f.round, changes);
+    }
+    if (differ) log(`SAFF service: ${differ} played matches show a different score there; board kept`);
     log(`SAFF service: ${api.rows.length} table rows, ${api.fixtures.length} matches (${api.played} played)`);
   }
 

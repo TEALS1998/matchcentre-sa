@@ -127,4 +127,29 @@ async function main() {
     (lines.slice(0, 10).join("\n") || "تغيّر في شكل الصفحات") + "\n— SAFF site changed; details above.");
 }
 
-main().catch((e) => { log("failed:", e.message); process.exitCode = 0; });
+// The new SAFF site (launched 9 Dec 2026) serves its data from saff.com.sa/api/v1. On launch its results
+// stopped in early November, behind the board. Each run compares the latest league round the board has
+// results for with the same round in that service, and tells the admin channel once when it has caught up
+// (that is when the updater can be moved onto it).
+async function apiCatchUp() {
+  const vm = await import("node:vm");
+  const ours = (file) => { const c = { window: {} }; vm.createContext(c); vm.runInContext(fs.readFileSync(path.join(ROOT, "site", file), "utf8"), c);
+    const S = c.window.LEAGUE_DATA.seasons[c.window.LEAGUE_DATA.current], L = S.matches.filter((m) => (m.comp || "league") === "league" && m.status === "played");
+    const last = Math.max(...L.map((m) => +m.round)); return { last, n: L.filter((m) => +m.round === last).length }; };
+  const f = path.join(STATE, "saff-api.json"), st = readJSON(f, {}); let changed = false;
+  for (const [id, file, name] of [[416, "data.js", "دوري الأولى"], [415, "data-spl.js", "دوري روشن"]]) {
+    try {
+      const o = ours(file);
+      const r = await fetch(`https://saff.com.sa/api/v1/championships/${id}/matches?week=${o.last}&limit=50`, { headers: { accept: "application/json", "user-agent": UA }, signal: AbortSignal.timeout(20000) });
+      const recs = (await r.json())?.data?.records || [], got = recs.filter((m) => m.result).length;
+      const ok = got >= o.n && o.n > 0;
+      log(`api ${id}: round ${o.last} has ${got} results there, ${o.n} here`, ok ? "(caught up)" : "(behind)");
+      if (ok && !st[id]) { st[id] = new Date().toISOString(); changed = true;
+        await send(`خدمة الاتحاد الجديدة لحقت · ${name}`, `صار فيها نتائج الجولة ${o.last} (${got} مباريات). نقدر ننقل التحديث عليها الحين.\n— The new SAFF data service now has round ${o.last} results for ${name}.`); }
+      if (!ok && st[id]) { delete st[id]; changed = true; }
+    } catch (e) { log(`api ${id} check failed:`, e.message); }
+  }
+  if (changed) fs.writeFileSync(f, JSON.stringify(st, null, 1) + "\n");
+}
+
+main().then(apiCatchUp).catch((e) => { log("failed:", e.message); process.exitCode = 0; });

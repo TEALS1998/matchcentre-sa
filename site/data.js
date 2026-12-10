@@ -4,7 +4,7 @@
 /* weather per match: t = °C at kick off, c = sun|clear|partly|cloud|rain|storm|dust|fog,
    src = typical (same date last year) | forecast (within 14 days) | observed (after the match). Source: Open-Meteo. */
 window.LEAGUE_DATA = {
- "lastChecked": "2026-12-09",
+ "lastChecked": "2026-12-10",
  "source": "https://www.saff.com.sa/championship.php?id=416",
  "current": "2026/27",
  "teams": {
@@ -4742,10 +4742,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 16,
+      "t": 17,
       "c": "sun",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      },
      "roundExact": true,
      "changes": [
@@ -4779,10 +4779,10 @@ window.LEAGUE_DATA = {
     {
      "id": "l7",
      "weather": {
-      "t": 24,
-      "c": "partly",
+      "t": 25,
+      "c": "sun",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      },
      "comp": "league",
      "round": 7,
@@ -4872,7 +4872,7 @@ window.LEAGUE_DATA = {
       "t": 15,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      },
      "roundExact": true,
      "changes": [
@@ -4916,32 +4916,12 @@ window.LEAGUE_DATA = {
      ]
     },
     {
-     "id": "m33612",
-     "saffId": "33612",
-     "comp": "league",
-     "round": 15,
-     "date": "2026-12-14",
-     "time": "15:20",
-     "home": "الطائي",
-     "away": "النجمة",
-     "venue": "استاد الأمير عبدالعزيز بن مساعد بن جلوي (حائل)",
-     "status": "upcoming",
-     "score": null,
-     "weather": {
-      "t": 19,
-      "c": "partly",
-      "src": "forecast",
-      "at": "2026-12-09"
-     },
-     "roundExact": true
-    },
-    {
      "id": "m33615",
      "saffId": "33615",
      "comp": "league",
      "round": 15,
      "date": "2026-12-14",
-     "time": "17:50",
+     "time": "15:15",
      "home": "الصقر",
      "away": "الزلفي",
      "venue": "استاد مدينة الملك عبدالله الرياضية (بريدة)",
@@ -4960,14 +4940,46 @@ window.LEAGUE_DATA = {
         "استاد مدينة الملك عبدالله الرياضية (بريدة)"
        ],
        "at": "2026-11-29"
+      },
+      {
+       "field": "time",
+       "from": [
+        "Mon 14 Dec 2026 17:50",
+        "الاثنين 14 ديسمبر 17:50"
+       ],
+       "to": [
+        "Mon 14 Dec 2026 15:15",
+        "الاثنين 14 ديسمبر 15:15"
+       ],
+       "at": "2026-12-10"
       }
      ],
      "weather": {
-      "t": 20,
-      "c": "clear",
+      "t": 26,
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      }
+    },
+    {
+     "id": "m33612",
+     "saffId": "33612",
+     "comp": "league",
+     "round": 15,
+     "date": "2026-12-14",
+     "time": "15:20",
+     "home": "الطائي",
+     "away": "النجمة",
+     "venue": "استاد الأمير عبدالعزيز بن مساعد بن جلوي (حائل)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 20,
+      "c": "sun",
+      "src": "forecast",
+      "at": "2026-12-10"
+     },
+     "roundExact": true
     },
     {
      "id": "m33611",
@@ -4982,10 +4994,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 20,
+      "t": 21,
       "c": "partly",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      },
      "roundExact": true
     },
@@ -5017,10 +5029,10 @@ window.LEAGUE_DATA = {
       }
      ],
      "weather": {
-      "t": 22,
+      "t": 23,
       "c": "cloud",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      }
     },
     {
@@ -5036,10 +5048,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 28,
-      "c": "cloud",
+      "t": 24,
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      },
      "roundExact": true
     },
@@ -5056,10 +5068,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 18,
-      "c": "sun",
+      "t": 16,
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      },
      "roundExact": true,
      "changes": [
@@ -5102,10 +5114,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 23,
+      "t": 22,
       "c": "cloud",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      },
      "roundExact": true
     },
@@ -5122,10 +5134,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 25,
-      "c": "partly",
+      "t": 24,
+      "c": "clear",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      },
      "roundExact": true,
      "changes": [
@@ -5146,10 +5158,10 @@ window.LEAGUE_DATA = {
     {
      "id": "l15",
      "weather": {
-      "t": 27,
+      "t": 25,
       "c": "partly",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      },
      "comp": "league",
      "round": 15,
@@ -5192,17 +5204,17 @@ window.LEAGUE_DATA = {
       "t": 16,
       "c": "sun",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      },
      "roundExact": true
     },
     {
      "id": "l16",
      "weather": {
-      "t": 26,
-      "c": "sun",
+      "t": 27,
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      },
      "comp": "league",
      "round": 16,
@@ -5242,10 +5254,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 21,
+      "t": 17,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      },
      "roundExact": true
     },
@@ -5262,10 +5274,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 24,
+      "t": 21,
       "c": "sun",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      },
      "roundExact": true
     },
@@ -5282,10 +5294,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 23,
+      "t": 22,
       "c": "sun",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      },
      "roundExact": true
     },
@@ -5302,10 +5314,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 27,
+      "t": 29,
       "c": "partly",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      },
      "roundExact": true
     },
@@ -5322,10 +5334,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 20,
-      "c": "cloud",
+      "t": 22,
+      "c": "sun",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      },
      "roundExact": true
     },
@@ -5342,10 +5354,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 17,
-      "c": "partly",
+      "t": 24,
+      "c": "sun",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      },
      "roundExact": true
     },
@@ -5362,10 +5374,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 18,
+      "t": 19,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      },
      "roundExact": true
     },
@@ -5590,6 +5602,63 @@ window.LEAGUE_DATA = {
      "roundExact": true
     },
     {
+     "id": "mL48876",
+     "saffId": "L48876",
+     "comp": "league",
+     "round": 19,
+     "date": "2027-01-03",
+     "time": "15:30",
+     "home": "الطائي",
+     "away": "العدالة",
+     "venue": "استاد الأمير عبدالعزيز بن مساعد بن جلوي (حائل)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 16,
+      "c": "sun",
+      "src": "typical",
+      "at": "2026-12-10"
+     }
+    },
+    {
+     "id": "mL48875",
+     "saffId": "L48875",
+     "comp": "league",
+     "round": 19,
+     "date": "2027-01-03",
+     "time": "15:40",
+     "home": "الأخدود",
+     "away": "البكيرية",
+     "venue": "استاد مدينة الملك فهد الرياضية (الطائف)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 24,
+      "c": "sun",
+      "src": "typical",
+      "at": "2026-12-10"
+     }
+    },
+    {
+     "id": "mL49278",
+     "saffId": "L49278",
+     "comp": "league",
+     "round": 19,
+     "date": "2027-01-03",
+     "time": "18:30",
+     "home": "الوحدة",
+     "away": "الزلفي",
+     "venue": "استاد مدينة الملك عبدالعزيز الرياضية (مكة المكرمة)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 28,
+      "c": "clear",
+      "src": "typical",
+      "at": "2026-12-10"
+     }
+    },
+    {
      "id": "m33634",
      "saffId": "33634",
      "comp": "league",
@@ -5643,7 +5712,7 @@ window.LEAGUE_DATA = {
      "home": "العلا",
      "away": "الأنوار",
      "venue": "استاد الأمير محمد بن عبدالعزيز (المدينة المنورة)",
-     "status": "postponed",
+     "status": "upcoming",
      "orig": "2027-01-04",
      "changes": [
       {
@@ -5669,9 +5738,21 @@ window.LEAGUE_DATA = {
         "مؤجلة · لم يُحدد الموعد الجديد"
        ],
        "at": "2026-11-22"
+      },
+      {
+       "field": "status",
+       "from": [
+        "Postponed",
+        "مؤجلة"
+       ],
+       "to": [
+        "Back on: Mon 4 Jan 2027 15:50",
+        "عادت للجدول: الاثنين 4 يناير 15:50"
+       ],
+       "at": "2026-12-10"
       }
      ],
-     "saffId": null,
+     "saffId": "L48878",
      "roundExact": true
     },
     {
@@ -5693,6 +5774,44 @@ window.LEAGUE_DATA = {
       "at": "2026-11-18"
      },
      "roundExact": true
+    },
+    {
+     "id": "mL48879",
+     "saffId": "L48879",
+     "comp": "league",
+     "round": 19,
+     "date": "2027-01-04",
+     "time": "17:40",
+     "home": "هجر",
+     "away": "الرائد",
+     "venue": "ملعب نادي هجر (الأحساء)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 16,
+      "c": "clear",
+      "src": "typical",
+      "at": "2026-12-10"
+     }
+    },
+    {
+     "id": "mL48880",
+     "saffId": "L48880",
+     "comp": "league",
+     "round": 19,
+     "date": "2027-01-04",
+     "time": "18:05",
+     "home": "النجمة",
+     "away": "جدة",
+     "venue": "ملعب إدارة التعليم (عنيزة)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 13,
+      "c": "clear",
+      "src": "typical",
+      "at": "2026-12-10"
+     }
     },
     {
      "id": "m33638",
@@ -5735,6 +5854,44 @@ window.LEAGUE_DATA = {
      "roundExact": true
     },
     {
+     "id": "mL48881",
+     "saffId": "L48881",
+     "comp": "league",
+     "round": 19,
+     "date": "2027-01-05",
+     "time": "15:30",
+     "home": "الصقر",
+     "away": "الجندل",
+     "venue": "استاد مدينة الملك عبدالله الرياضية (بريدة)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 16,
+      "c": "sun",
+      "src": "typical",
+      "at": "2026-12-10"
+     }
+    },
+    {
+     "id": "mL48882",
+     "saffId": "L48882",
+     "comp": "league",
+     "round": 19,
+     "date": "2027-01-05",
+     "time": "15:40",
+     "home": "العروبة",
+     "away": "ضمك",
+     "venue": "ملعب نادي العروبة (الجوف)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 17,
+      "c": "sun",
+      "src": "typical",
+      "at": "2026-12-10"
+     }
+    },
+    {
      "id": "m33639",
      "saffId": "33639",
      "comp": "league",
@@ -5753,6 +5910,25 @@ window.LEAGUE_DATA = {
       "at": "2026-11-18"
      },
      "roundExact": true
+    },
+    {
+     "id": "mL48883",
+     "saffId": "L48883",
+     "comp": "league",
+     "round": 19,
+     "date": "2027-01-05",
+     "time": "17:45",
+     "home": "الجيل",
+     "away": "العدالة",
+     "venue": "ملعب مدينة الأمير عبدالله بن جلوي الرياضية (الأحساء)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 14,
+      "c": "cloud",
+      "src": "typical",
+      "at": "2026-12-10"
+     }
     },
     {
      "id": "l18",
@@ -5837,19 +6013,45 @@ window.LEAGUE_DATA = {
      "comp": "league",
      "round": 18,
      "date": "2027-01-06",
-     "time": "18:30",
+     "time": "18:35",
      "home": "جدة",
      "away": "هجر",
-     "venue": "استاد مدينة الملك عبدالعزيز الرياضية (مكة المكرمة)",
+     "venue": "ملعب نادي جدة (جدة)",
      "status": "upcoming",
      "score": null,
+     "roundExact": true,
+     "changes": [
+      {
+       "field": "time",
+       "from": [
+        "Wed 6 Jan 2027 18:30",
+        "الأربعاء 6 يناير 18:30"
+       ],
+       "to": [
+        "Wed 6 Jan 2027 18:35",
+        "الأربعاء 6 يناير 18:35"
+       ],
+       "at": "2026-12-10"
+      },
+      {
+       "field": "venue",
+       "from": [
+        "استاد مدينة الملك عبدالعزيز الرياضية (مكة المكرمة)",
+        "استاد مدينة الملك عبدالعزيز الرياضية (مكة المكرمة)"
+       ],
+       "to": [
+        "ملعب نادي جدة (جدة)",
+        "ملعب نادي جدة (جدة)"
+       ],
+       "at": "2026-12-10"
+      }
+     ],
      "weather": {
       "t": 28,
       "c": "clear",
       "src": "typical",
-      "at": "2026-11-18"
-     },
-     "roundExact": true
+      "at": "2026-12-10"
+     }
     },
     {
      "id": "m33550",
@@ -6053,10 +6255,8 @@ window.LEAGUE_DATA = {
   }
  },
  "saff": {
-  "down": true,
-  "since": "2026-12-09T09:00:39Z",
-  "relaunch": "2026-12-09T14:00:00Z",
-  "newSite": "https://www.saff.com.sa/",
-  "api": "https://saff.com.sa/api/v1"
+  "down": false,
+  "back": "2026-12-10T10:44:22.215Z",
+  "since": "2026-12-09T09:00:39Z"
  }
 };

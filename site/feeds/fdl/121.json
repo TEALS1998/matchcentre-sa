@@ -3,7 +3,7 @@
  "en": "AlUla",
  "league": "fdl",
  "season": "2026/27",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "home": "استاد الأمير محمد بن عبدالعزيز (المدينة المنورة)",
  "homeEn": "Prince Mohammed bin Abdulaziz Stadium, Madinah",
  "city": "المدينة المنورة",
@@ -396,7 +396,7 @@
    "away": "الأنوار",
    "venue": "استاد الأمير محمد بن عبدالعزيز (المدينة المنورة)",
    "venueEn": "Prince Mohammed bin Abdulaziz Stadium, Madinah",
-   "status": "postponed",
+   "status": "upcoming",
    "score": null,
    "changes": [
     {
@@ -410,6 +410,12 @@
      "from": "الاثنين 4 يناير 15:50",
      "to": "مؤجلة · لم يُحدد الموعد الجديد",
      "at": "2026-11-22"
+    },
+    {
+     "field": "status",
+     "from": "مؤجلة",
+     "to": "عادت للجدول: الاثنين 4 يناير 15:50",
+     "at": "2026-12-10"
     }
    ]
   },

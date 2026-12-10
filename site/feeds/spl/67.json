@@ -3,7 +3,7 @@
  "en": "Al Kholood",
  "league": "spl",
  "season": "2026/27",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "home": "ملعب نادي الحزم (الرس)",
  "homeEn": "Al Hazem Club Stadium, Ar Rass",
  "city": "الرس",
@@ -371,6 +371,27 @@
    "changes": []
   },
   {
+   "id": "m33224",
+   "comp": "league",
+   "round": 25,
+   "date": "2027-01-02",
+   "time": "20:30",
+   "home": "القادسية",
+   "away": "الخلود",
+   "venue": "استاد الأمير محمد بن فهد (الدمام)",
+   "venueEn": "Prince Mohamed bin Fahd Stadium, Dammam",
+   "status": "upcoming",
+   "score": null,
+   "changes": [
+    {
+     "field": "date",
+     "from": "الخميس 8 أبريل 21:00",
+     "to": "السبت 2 يناير 20:30",
+     "at": "2026-12-10"
+    }
+   ]
+  },
+  {
    "id": "m33162",
    "comp": "league",
    "round": 18,
@@ -478,20 +499,6 @@
    "away": "الرياض",
    "venue": "ملعب نادي الحزم (الرس)",
    "venueEn": "Al Hazem Club Stadium, Ar Rass",
-   "status": "upcoming",
-   "score": null,
-   "changes": []
-  },
-  {
-   "id": "m33224",
-   "comp": "league",
-   "round": 25,
-   "date": "2027-04-08",
-   "time": "21:00",
-   "home": "القادسية",
-   "away": "الخلود",
-   "venue": "استاد الأمير محمد بن فهد (الدمام)",
-   "venueEn": "Prince Mohamed bin Fahd Stadium, Dammam",
    "status": "upcoming",
    "score": null,
    "changes": []

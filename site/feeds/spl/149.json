@@ -3,7 +3,7 @@
  "en": "NEOM",
  "league": "spl",
  "season": "2026/27",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "home": "استاد مدينة الملك خالد الرياضية (تبوك)",
  "homeEn": "King Khalid Sports City Stadium, Tabuk",
  "city": "تبوك",
@@ -373,6 +373,27 @@
    "changes": []
   },
   {
+   "id": "m33291",
+   "comp": "league",
+   "round": 32,
+   "date": "2027-01-15",
+   "time": "15:40",
+   "home": "التعاون",
+   "away": "نيوم",
+   "venue": "ملعب نادي التعاون (بريدة)",
+   "venueEn": "Al Taawoun Club Stadium, Buraydah",
+   "status": "upcoming",
+   "score": null,
+   "changes": [
+    {
+     "field": "date",
+     "from": "الخميس 20 مايو 21:00",
+     "to": "الجمعة 15 يناير 15:40",
+     "at": "2026-12-10"
+    }
+   ]
+  },
+  {
    "id": "m33174",
    "comp": "league",
    "round": 19,
@@ -550,20 +571,6 @@
    "away": "نيوم",
    "venue": "ملعب نادي الحزم (الرس)",
    "venueEn": "Al Hazem Club Stadium, Ar Rass",
-   "status": "upcoming",
-   "score": null,
-   "changes": []
-  },
-  {
-   "id": "m33291",
-   "comp": "league",
-   "round": 32,
-   "date": "2027-05-20",
-   "time": "21:00",
-   "home": "التعاون",
-   "away": "نيوم",
-   "venue": "ملعب نادي التعاون (بريدة)",
-   "venueEn": "Al Taawoun Club Stadium, Buraydah",
    "status": "upcoming",
    "score": null,
    "changes": []

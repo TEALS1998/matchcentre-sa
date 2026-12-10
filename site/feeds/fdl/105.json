@@ -3,7 +3,7 @@
  "en": "Jeddah",
  "league": "fdl",
  "season": "2026/27",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "home": "ملعب نادي جدة (جدة)",
  "homeEn": "Jeddah Club Stadium, Jeddah",
  "city": "جدة",
@@ -317,18 +317,45 @@
    "changes": []
   },
   {
+   "id": "mL48880",
+   "comp": "league",
+   "round": 19,
+   "date": "2027-01-04",
+   "time": "18:05",
+   "home": "النجمة",
+   "away": "جدة",
+   "venue": "ملعب إدارة التعليم (عنيزة)",
+   "venueEn": "Education Department Stadium, Unaizah",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
+  },
+  {
    "id": "m33642",
    "comp": "league",
    "round": 18,
    "date": "2027-01-06",
-   "time": "18:30",
+   "time": "18:35",
    "home": "جدة",
    "away": "هجر",
-   "venue": "استاد مدينة الملك عبدالعزيز الرياضية (مكة المكرمة)",
-   "venueEn": "King Abdulaziz Sports City, Makkah",
+   "venue": "ملعب نادي جدة (جدة)",
+   "venueEn": "Jeddah Club Stadium, Jeddah",
    "status": "upcoming",
    "score": null,
-   "changes": []
+   "changes": [
+    {
+     "field": "time",
+     "from": "الأربعاء 6 يناير 18:30",
+     "to": "الأربعاء 6 يناير 18:35",
+     "at": "2026-12-10"
+    },
+    {
+     "field": "venue",
+     "from": "استاد مدينة الملك عبدالعزيز الرياضية (مكة المكرمة)",
+     "to": "ملعب نادي جدة (جدة)",
+     "at": "2026-12-10"
+    }
+   ]
   }
  ]
 }

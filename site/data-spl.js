@@ -1,7 +1,7 @@
 /* Saudi Pro League (دوري روشن) match centre data: every club's fixtures, the table, venues and weather.
    Updated by scripts/league.mjs (LEAGUE=spl) from the SAFF website, championship 415. Same rules as data.js. */
 window.LEAGUE_DATA = {
- "lastChecked": "2026-12-09",
+ "lastChecked": "2026-12-10",
  "source": "https://www.saff.com.sa/championship.php?id=415",
  "current": "2026/27",
  "teams": {
@@ -1493,19 +1493,8 @@ window.LEAGUE_DATA = {
       29
      ],
      [
-      "الخليج",
-      10,
-      16,
-      14,
-      3,
-      7,
-      4,
-      17,
-      23
-     ],
-     [
       "الدرعية",
-      11,
+      10,
       16,
       14,
       4,
@@ -1513,6 +1502,17 @@ window.LEAGUE_DATA = {
       6,
       12,
       18
+     ],
+     [
+      "الخليج",
+      11,
+      16,
+      14,
+      3,
+      7,
+      4,
+      17,
+      23
      ],
      [
       "الفيحاء",
@@ -5963,10 +5963,10 @@ window.LEAGUE_DATA = {
      ],
      "roundExact": true,
      "weather": {
-      "t": 19,
+      "t": 21,
       "c": "cloud",
-      "src": "forecast",
-      "at": "2026-12-04"
+      "src": "observed",
+      "at": "2026-12-10"
      }
     },
     {
@@ -5988,8 +5988,8 @@ window.LEAGUE_DATA = {
      "weather": {
       "t": 24,
       "c": "partly",
-      "src": "forecast",
-      "at": "2026-12-04"
+      "src": "observed",
+      "at": "2026-12-10"
      }
     },
     {
@@ -6009,10 +6009,10 @@ window.LEAGUE_DATA = {
      ],
      "roundExact": true,
      "weather": {
-      "t": 27,
+      "t": 28,
       "c": "clear",
-      "src": "forecast",
-      "at": "2026-12-04"
+      "src": "observed",
+      "at": "2026-12-10"
      }
     },
     {
@@ -6032,10 +6032,10 @@ window.LEAGUE_DATA = {
      ],
      "roundExact": true,
      "weather": {
-      "t": 19,
+      "t": 20,
       "c": "partly",
-      "src": "forecast",
-      "at": "2026-12-04"
+      "src": "observed",
+      "at": "2026-12-10"
      }
     },
     {
@@ -6295,10 +6295,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 19,
-      "c": "cloud",
+      "t": 20,
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      }
     },
     {
@@ -6318,7 +6318,7 @@ window.LEAGUE_DATA = {
       "t": 13,
       "c": "partly",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      }
     },
     {
@@ -6338,7 +6338,7 @@ window.LEAGUE_DATA = {
       "t": 11,
       "c": "partly",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      }
     },
     {
@@ -6358,7 +6358,7 @@ window.LEAGUE_DATA = {
       "t": 19,
       "c": "partly",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      }
     },
     {
@@ -6376,9 +6376,9 @@ window.LEAGUE_DATA = {
      "roundExact": true,
      "weather": {
       "t": 16,
-      "c": "partly",
+      "c": "clear",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      }
     },
     {
@@ -6398,7 +6398,7 @@ window.LEAGUE_DATA = {
       "t": 25,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      }
     },
     {
@@ -6415,10 +6415,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 14,
-      "c": "rain",
+      "t": 17,
+      "c": "cloud",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      }
     },
     {
@@ -6438,7 +6438,7 @@ window.LEAGUE_DATA = {
       "t": 19,
       "c": "partly",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      }
     },
     {
@@ -6458,7 +6458,7 @@ window.LEAGUE_DATA = {
       "t": 16,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      }
     },
     {
@@ -6475,10 +6475,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 20,
+      "t": 21,
       "c": "partly",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      }
     },
     {
@@ -6498,7 +6498,7 @@ window.LEAGUE_DATA = {
       "t": 25,
       "c": "partly",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      }
     },
     {
@@ -6515,10 +6515,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 25,
-      "c": "partly",
+      "t": 24,
+      "c": "clear",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      }
     },
     {
@@ -6535,10 +6535,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 27,
+      "t": 23,
       "c": "partly",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      }
     },
     {
@@ -6555,10 +6555,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 21,
+      "t": 19,
       "c": "partly",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      }
     },
     {
@@ -6575,10 +6575,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 28,
-      "c": "partly",
+      "t": 22,
+      "c": "cloud",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      }
     },
     {
@@ -6595,10 +6595,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 23,
+      "t": 20,
       "c": "cloud",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      }
     },
     {
@@ -6615,10 +6615,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 21,
-      "c": "sun",
+      "t": 19,
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      }
     },
     {
@@ -6635,10 +6635,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 14,
+      "t": 10,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      }
     },
     {
@@ -6654,10 +6654,10 @@ window.LEAGUE_DATA = {
      "neutral": true,
      "src": "SAFF Saudi Super Cup page (saff.com.sa/championship.php?id=455), checked 2 Dec 2026",
      "weather": {
-      "t": 16,
+      "t": 14,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      }
     },
     {
@@ -6673,10 +6673,10 @@ window.LEAGUE_DATA = {
      "neutral": true,
      "src": "SAFF Saudi Super Cup page (saff.com.sa/championship.php?id=455), checked 2 Dec 2026",
      "weather": {
-      "t": 16,
+      "t": 14,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      }
     },
     {
@@ -6693,10 +6693,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 23,
+      "t": 20,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      },
      "changes": [
       {
@@ -6757,10 +6757,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 25,
+      "t": 28,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-09"
+      "at": "2026-12-10"
      },
      "changes": [
       {
@@ -7034,6 +7034,41 @@ window.LEAGUE_DATA = {
       "c": "clear",
       "src": "typical",
       "at": "2026-11-25"
+     }
+    },
+    {
+     "id": "m33224",
+     "saffId": "33224",
+     "comp": "league",
+     "round": 25,
+     "date": "2027-01-02",
+     "time": "20:30",
+     "home": "القادسية",
+     "away": "الخلود",
+     "venue": "استاد الأمير محمد بن فهد (الدمام)",
+     "status": "upcoming",
+     "score": null,
+     "roundExact": true,
+     "orig": "2027-04-08",
+     "changes": [
+      {
+       "field": "date",
+       "from": [
+        "Thu 8 Apr 2027 21:00",
+        "الخميس 8 أبريل 21:00"
+       ],
+       "to": [
+        "Sat 2 Jan 2027 20:30",
+        "السبت 2 يناير 20:30"
+       ],
+       "at": "2026-12-10"
+      }
+     ],
+     "weather": {
+      "t": 18,
+      "c": "clear",
+      "src": "typical",
+      "at": "2026-12-10"
      }
     },
     {
@@ -7503,6 +7538,41 @@ window.LEAGUE_DATA = {
      }
     },
     {
+     "id": "m33291",
+     "saffId": "33291",
+     "comp": "league",
+     "round": 32,
+     "date": "2027-01-15",
+     "time": "15:40",
+     "home": "التعاون",
+     "away": "نيوم",
+     "venue": "ملعب نادي التعاون (بريدة)",
+     "status": "upcoming",
+     "score": null,
+     "roundExact": true,
+     "orig": "2027-05-20",
+     "changes": [
+      {
+       "field": "date",
+       "from": [
+        "Thu 20 May 2027 21:00",
+        "الخميس 20 مايو 21:00"
+       ],
+       "to": [
+        "Fri 15 Jan 2027 15:40",
+        "الجمعة 15 يناير 15:40"
+       ],
+       "at": "2026-12-10"
+      }
+     ],
+     "weather": {
+      "t": 16,
+      "c": "sun",
+      "src": "typical",
+      "at": "2026-12-10"
+     }
+    },
+    {
      "id": "m33170",
      "saffId": "33170",
      "comp": "league",
@@ -7848,18 +7918,32 @@ window.LEAGUE_DATA = {
      "comp": "league",
      "round": 21,
      "date": "2027-01-29",
-     "time": "15:40",
+     "time": "18:15",
      "home": "التعاون",
      "away": "النصر",
      "venue": "ملعب نادي التعاون (بريدة)",
      "status": "upcoming",
      "score": null,
      "roundExact": true,
+     "changes": [
+      {
+       "field": "time",
+       "from": [
+        "Fri 29 Jan 2027 15:40",
+        "الجمعة 29 يناير 15:40"
+       ],
+       "to": [
+        "Fri 29 Jan 2027 18:15",
+        "الجمعة 29 يناير 18:15"
+       ],
+       "at": "2026-12-10"
+      }
+     ],
      "weather": {
-      "t": 20,
-      "c": "sun",
+      "t": 18,
+      "c": "clear",
       "src": "typical",
-      "at": "2026-11-25"
+      "at": "2026-12-10"
      }
     },
     {
@@ -8712,26 +8796,6 @@ window.LEAGUE_DATA = {
      "home": "الفيصلي",
      "away": "أبها",
      "venue": "مدينة المجمعة الرياضية (المجمعة)",
-     "status": "upcoming",
-     "score": null,
-     "roundExact": true,
-     "weather": {
-      "t": 23,
-      "c": "clear",
-      "src": "typical",
-      "at": "2026-11-25"
-     }
-    },
-    {
-     "id": "m33224",
-     "saffId": "33224",
-     "comp": "league",
-     "round": 25,
-     "date": "2027-04-08",
-     "time": "21:00",
-     "home": "القادسية",
-     "away": "الخلود",
-     "venue": "استاد الأمير محمد بن فهد (الدمام)",
      "status": "upcoming",
      "score": null,
      "roundExact": true,
@@ -10083,26 +10147,6 @@ window.LEAGUE_DATA = {
      }
     },
     {
-     "id": "m33291",
-     "saffId": "33291",
-     "comp": "league",
-     "round": 32,
-     "date": "2027-05-20",
-     "time": "21:00",
-     "home": "التعاون",
-     "away": "نيوم",
-     "venue": "ملعب نادي التعاون (بريدة)",
-     "status": "upcoming",
-     "score": null,
-     "roundExact": true,
-     "weather": {
-      "t": 33,
-      "c": "partly",
-      "src": "typical",
-      "at": "2026-11-25"
-     }
-    },
-    {
      "id": "m33285",
      "saffId": "33285",
      "comp": "league",
@@ -10554,10 +10598,8 @@ window.LEAGUE_DATA = {
   }
  },
  "saff": {
-  "down": true,
-  "since": "2026-12-09T09:00:39Z",
-  "relaunch": "2026-12-09T14:00:00Z",
-  "newSite": "https://www.saff.com.sa/",
-  "api": "https://saff.com.sa/api/v1"
+  "down": false,
+  "back": "2026-12-10T10:44:32.239Z",
+  "since": "2026-12-09T09:00:39Z"
  }
 };

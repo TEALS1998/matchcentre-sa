@@ -1,12 +1,12 @@
 {
  "fdl": {
-  "ok": false,
-  "lastRead": "2026-12-08T21:04:04.802Z",
+  "ok": true,
+  "lastRead": "2026-12-10T10:44:28.971Z",
   "missing": []
  },
  "spl": {
-  "ok": false,
-  "lastRead": "2026-12-08T21:04:13.065Z",
+  "ok": true,
+  "lastRead": "2026-12-10T10:44:38.146Z",
   "missing": [
    "acl2-2026-12-09-AlRayyan"
   ]

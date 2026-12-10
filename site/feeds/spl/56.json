@@ -3,7 +3,7 @@
  "en": "Al Taawoun",
  "league": "spl",
  "season": "2026/27",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "home": "ملعب نادي التعاون (بريدة)",
  "homeEn": "Al Taawoun Club Stadium, Buraydah",
  "city": "بريدة",
@@ -492,6 +492,27 @@
    "changes": []
   },
   {
+   "id": "m33291",
+   "comp": "league",
+   "round": 32,
+   "date": "2027-01-15",
+   "time": "15:40",
+   "home": "التعاون",
+   "away": "نيوم",
+   "venue": "ملعب نادي التعاون (بريدة)",
+   "venueEn": "Al Taawoun Club Stadium, Buraydah",
+   "status": "upcoming",
+   "score": null,
+   "changes": [
+    {
+     "field": "date",
+     "from": "الخميس 20 مايو 21:00",
+     "to": "الجمعة 15 يناير 15:40",
+     "at": "2026-12-10"
+    }
+   ]
+  },
+  {
    "id": "m33177",
    "comp": "league",
    "round": 20,
@@ -510,14 +531,21 @@
    "comp": "league",
    "round": 21,
    "date": "2027-01-29",
-   "time": "15:40",
+   "time": "18:15",
    "home": "التعاون",
    "away": "النصر",
    "venue": "ملعب نادي التعاون (بريدة)",
    "venueEn": "Al Taawoun Club Stadium, Buraydah",
    "status": "upcoming",
    "score": null,
-   "changes": []
+   "changes": [
+    {
+     "field": "time",
+     "from": "الجمعة 29 يناير 15:40",
+     "to": "الجمعة 29 يناير 18:15",
+     "at": "2026-12-10"
+    }
+   ]
   },
   {
    "id": "m33194",
@@ -655,20 +683,6 @@
    "away": "التعاون",
    "venue": "استاد مدينة الأمير سلطان بن عبدالعزيز الرياضية (أبها)",
    "venueEn": "Prince Sultan bin Abdulaziz Sports City, Abha",
-   "status": "upcoming",
-   "score": null,
-   "changes": []
-  },
-  {
-   "id": "m33291",
-   "comp": "league",
-   "round": 32,
-   "date": "2027-05-20",
-   "time": "21:00",
-   "home": "التعاون",
-   "away": "نيوم",
-   "venue": "ملعب نادي التعاون (بريدة)",
-   "venueEn": "Al Taawoun Club Stadium, Buraydah",
    "status": "upcoming",
    "score": null,
    "changes": []

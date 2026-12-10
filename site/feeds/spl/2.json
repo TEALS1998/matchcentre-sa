@@ -3,7 +3,7 @@
  "en": "Al Nassr",
  "league": "spl",
  "season": "2026/27",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "home": "الأول بارك (الرياض)",
  "homeEn": "Al-Awwal Park, Riyadh",
  "city": "الرياض",
@@ -549,14 +549,21 @@
    "comp": "league",
    "round": 21,
    "date": "2027-01-29",
-   "time": "15:40",
+   "time": "18:15",
    "home": "التعاون",
    "away": "النصر",
    "venue": "ملعب نادي التعاون (بريدة)",
    "venueEn": "Al Taawoun Club Stadium, Buraydah",
    "status": "upcoming",
    "score": null,
-   "changes": []
+   "changes": [
+    {
+     "field": "time",
+     "from": "الجمعة 29 يناير 15:40",
+     "to": "الجمعة 29 يناير 18:15",
+     "at": "2026-12-10"
+    }
+   ]
   },
   {
    "id": "acle-2027-02-08-AlNassr",

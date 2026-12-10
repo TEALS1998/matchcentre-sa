@@ -3,7 +3,7 @@
  "en": "Al Zulfi",
  "league": "fdl",
  "season": "2026/27",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "home": "ملعب نادي الزلفي (الزلفي)",
  "homeEn": "Al Zulfi Club Stadium",
  "city": "الزلفي",
@@ -279,7 +279,7 @@
    "comp": "league",
    "round": 15,
    "date": "2026-12-14",
-   "time": "17:50",
+   "time": "15:15",
    "home": "الصقر",
    "away": "الزلفي",
    "venue": "استاد مدينة الملك عبدالله الرياضية (بريدة)",
@@ -292,6 +292,12 @@
      "from": "ملعب نادي الرائد (بريدة)",
      "to": "استاد مدينة الملك عبدالله الرياضية (بريدة)",
      "at": "2026-11-29"
+    },
+    {
+     "field": "time",
+     "from": "الاثنين 14 ديسمبر 17:50",
+     "to": "الاثنين 14 ديسمبر 15:15",
+     "at": "2026-12-10"
     }
    ]
   },
@@ -319,6 +325,20 @@
    "away": "الزلفي",
    "venue": "ملعب مدينة الأمير عبدالله بن جلوي الرياضية (الأحساء)",
    "venueEn": "Prince Abdullah bin Jalawi Sports City Stadium, Al Ahsa",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
+  },
+  {
+   "id": "mL49278",
+   "comp": "league",
+   "round": 19,
+   "date": "2027-01-03",
+   "time": "18:30",
+   "home": "الوحدة",
+   "away": "الزلفي",
+   "venue": "استاد مدينة الملك عبدالعزيز الرياضية (مكة المكرمة)",
+   "venueEn": "King Abdulaziz Sports City, Makkah",
    "status": "upcoming",
    "score": null,
    "changes": []

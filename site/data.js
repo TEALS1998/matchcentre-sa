@@ -4872,8 +4872,11 @@ window.LEAGUE_DATA = {
      "home": "هجر",
      "away": "العروبة",
      "venue": "ملعب مدينة الأمير عبدالله بن جلوي الرياضية (الأحساء)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      0,
+      0
+     ],
      "weather": {
       "t": 16,
       "c": "clear",

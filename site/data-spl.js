@@ -1,7 +1,7 @@
 /* Saudi Pro League (دوري روشن) match centre data: every club's fixtures, the table, venues and weather.
    Updated by scripts/league.mjs (LEAGUE=spl) from the SAFF website, championship 415. Same rules as data.js. */
 window.LEAGUE_DATA = {
- "lastChecked": "2026-12-11",
+ "lastChecked": "2026-12-12",
  "source": "https://www.saff.com.sa/championship.php?id=415",
  "current": "2026/27",
  "teams": {
@@ -6437,10 +6437,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 15,
-      "c": "cloud",
+      "t": 16,
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-12-11"
+      "at": "2026-12-12"
      }
     },
     {
@@ -6460,7 +6460,7 @@ window.LEAGUE_DATA = {
       "t": 19,
       "c": "partly",
       "src": "forecast",
-      "at": "2026-12-11"
+      "at": "2026-12-12"
      }
     },
     {
@@ -6480,7 +6480,7 @@ window.LEAGUE_DATA = {
       "t": 16,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-11"
+      "at": "2026-12-12"
      }
     },
     {
@@ -6497,10 +6497,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 21,
-      "c": "partly",
+      "t": 19,
+      "c": "clear",
       "src": "forecast",
-      "at": "2026-12-11"
+      "at": "2026-12-12"
      }
     },
     {
@@ -6517,10 +6517,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 25,
+      "t": 24,
       "c": "partly",
       "src": "forecast",
-      "at": "2026-12-11"
+      "at": "2026-12-12"
      }
     },
     {
@@ -6540,7 +6540,7 @@ window.LEAGUE_DATA = {
       "t": 24,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-11"
+      "at": "2026-12-12"
      }
     },
     {
@@ -6577,10 +6577,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 19,
+      "t": 22,
       "c": "partly",
       "src": "forecast",
-      "at": "2026-12-11"
+      "at": "2026-12-12"
      }
     },
     {
@@ -6597,10 +6597,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 25,
+      "t": 20,
       "c": "cloud",
       "src": "forecast",
-      "at": "2026-12-11"
+      "at": "2026-12-12"
      }
     },
     {
@@ -6617,10 +6617,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 22,
-      "c": "cloud",
+      "t": 17,
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-12-11"
+      "at": "2026-12-12"
      }
     },
     {
@@ -6637,10 +6637,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 18,
-      "c": "rain",
+      "t": 24,
+      "c": "sun",
       "src": "forecast",
-      "at": "2026-12-11"
+      "at": "2026-12-12"
      }
     },
     {
@@ -6657,10 +6657,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 13,
+      "t": 14,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-11"
+      "at": "2026-12-12"
      }
     },
     {
@@ -6676,10 +6676,10 @@ window.LEAGUE_DATA = {
      "neutral": true,
      "src": "SAFF Saudi Super Cup page (saff.com.sa/championship.php?id=455), checked 2 Dec 2026",
      "weather": {
-      "t": 15,
+      "t": 11,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-11"
+      "at": "2026-12-12"
      }
     },
     {
@@ -6695,10 +6695,10 @@ window.LEAGUE_DATA = {
      "neutral": true,
      "src": "SAFF Saudi Super Cup page (saff.com.sa/championship.php?id=455), checked 2 Dec 2026",
      "weather": {
-      "t": 14,
+      "t": 12,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-11"
+      "at": "2026-12-12"
      }
     },
     {
@@ -6715,10 +6715,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 16,
+      "t": 15,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-11"
+      "at": "2026-12-12"
      },
      "changes": [
       {
@@ -6779,10 +6779,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 26,
+      "t": 28,
       "c": "partly",
       "src": "forecast",
-      "at": "2026-12-11"
+      "at": "2026-12-12"
      },
      "changes": [
       {

@@ -295,8 +295,11 @@
    "away": "الجيل",
    "venue": "استاد الأمير محمد بن عبدالعزيز (المدينة المنورة)",
    "venueEn": "Prince Mohammed bin Abdulaziz Stadium, Madinah",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    0,
+    0
+   ],
    "changes": [
     {
      "field": "date",

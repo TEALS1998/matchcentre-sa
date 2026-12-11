@@ -4794,8 +4794,11 @@ window.LEAGUE_DATA = {
      "home": "العلا",
      "away": "الجيل",
      "venue": "استاد الأمير محمد بن عبدالعزيز (المدينة المنورة)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      0,
+      0
+     ],
      "changes": [
       {
        "field": "date",
@@ -6266,7 +6269,8 @@ window.LEAGUE_DATA = {
   }
  },
  "saff": {
-  "down": true,
+  "down": false,
+  "back": "2026-12-11T14:58:27.263Z",
   "since": "2026-12-11T14:41:56.276Z"
  }
 };

@@ -6387,8 +6387,11 @@ window.LEAGUE_DATA = {
      "home": "الخلود",
      "away": "الهلال",
      "venue": "ملعب نادي الحزم (الرس)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      2,
+      2
+     ],
      "roundExact": true,
      "weather": {
       "t": 16,
@@ -10614,7 +10617,8 @@ window.LEAGUE_DATA = {
   }
  },
  "saff": {
-  "down": true,
+  "down": false,
+  "back": "2026-12-11T17:23:07.386Z",
   "since": "2026-12-11T17:12:19.812Z"
  }
 };

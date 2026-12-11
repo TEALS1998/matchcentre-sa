@@ -390,8 +390,11 @@
    "away": "الهلال",
    "venue": "ملعب نادي الحزم (الرس)",
    "venueEn": "Al Hazem Club Stadium, Ar Rass",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    2,
+    2
+   ],
    "changes": []
   },
   {

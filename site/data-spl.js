@@ -6364,8 +6364,11 @@ window.LEAGUE_DATA = {
      "home": "القادسية",
      "away": "الفتح",
      "venue": "استاد الأمير محمد بن فهد (الدمام)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      2,
+      1
+     ],
      "roundExact": true,
      "weather": {
       "t": 19,

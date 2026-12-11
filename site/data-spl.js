@@ -6410,8 +6410,11 @@ window.LEAGUE_DATA = {
      "home": "الاتحاد",
      "away": "الأهلي",
      "venue": "ملعب الإنماء بمدينة الملك عبدالله الرياضية (جدة)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      1,
+      1
+     ],
      "roundExact": true,
      "weather": {
       "t": 25,

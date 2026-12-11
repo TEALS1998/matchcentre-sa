@@ -283,14 +283,21 @@
    "comp": "league",
    "round": 15,
    "date": "2026-12-12",
-   "time": "20:30",
+   "time": "19:00",
    "home": "النصر",
    "away": "الشباب",
    "venue": "الأول بارك (الرياض)",
    "venueEn": "Al-Awwal Park, Riyadh",
    "status": "upcoming",
    "score": null,
-   "changes": []
+   "changes": [
+    {
+     "field": "time",
+     "from": "السبت 12 ديسمبر 20:30",
+     "to": "السبت 12 ديسمبر 19:00",
+     "at": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "m33146",

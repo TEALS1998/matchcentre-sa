@@ -6469,15 +6469,29 @@ window.LEAGUE_DATA = {
      "comp": "league",
      "round": 15,
      "date": "2026-12-12",
-     "time": "20:30",
+     "time": "19:00",
      "home": "النصر",
      "away": "الشباب",
      "venue": "الأول بارك (الرياض)",
      "status": "upcoming",
      "score": null,
      "roundExact": true,
+     "changes": [
+      {
+       "field": "time",
+       "from": [
+        "Sat 12 Dec 2026 20:30",
+        "السبت 12 ديسمبر 20:30"
+       ],
+       "to": [
+        "Sat 12 Dec 2026 19:00",
+        "السبت 12 ديسمبر 19:00"
+       ],
+       "at": "2026-12-12"
+      }
+     ],
      "weather": {
-      "t": 16,
+      "t": 17,
       "c": "clear",
       "src": "forecast",
       "at": "2026-12-12"

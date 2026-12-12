@@ -318,8 +318,11 @@
    "away": "الحزم",
    "venue": "استاد الأمير محمد بن فهد (الدمام)",
    "venueEn": "Prince Mohamed bin Fahd Stadium, Dammam",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    1,
+    1
+   ],
    "changes": []
   },
   {

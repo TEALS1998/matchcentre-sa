@@ -6457,15 +6457,19 @@ window.LEAGUE_DATA = {
      "home": "الاتفاق",
      "away": "الحزم",
      "venue": "استاد الأمير محمد بن فهد (الدمام)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      1,
+      1
+     ],
      "roundExact": true,
      "weather": {
       "t": 19,
       "c": "partly",
       "src": "forecast",
       "at": "2026-12-12"
-     }
+     },
+     "svc": true
     },
     {
      "id": "m33135",
@@ -10640,7 +10644,6 @@ window.LEAGUE_DATA = {
  "saff": {
   "down": false,
   "back": "2026-12-12T14:24:36.380Z",
-  "since": "2026-12-12T14:09:10.447Z",
-  "failing": "2026-12-12T16:44:27.761Z"
+  "since": "2026-12-12T14:09:10.447Z"
  }
 };

@@ -10,13 +10,13 @@
  "table": {
   "team": "الحزم",
   "pos": 14,
-  "pts": 14,
+  "pts": 13,
   "p": 15,
   "w": 3,
-  "d": 5,
-  "l": 7,
+  "d": 4,
+  "l": 8,
   "gf": 21,
-  "ga": 24
+  "ga": 25
  },
  "matches": [
   {
@@ -320,7 +320,7 @@
    "venueEn": "Prince Mohamed bin Fahd Stadium, Dammam",
    "status": "played",
    "score": [
-    1,
+    2,
     1
    ],
    "changes": []

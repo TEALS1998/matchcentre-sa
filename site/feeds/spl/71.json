@@ -10,12 +10,12 @@
  "table": {
   "team": "الاتفاق",
   "pos": 8,
-  "pts": 20,
+  "pts": 22,
   "p": 15,
-  "w": 5,
-  "d": 5,
+  "w": 6,
+  "d": 4,
   "l": 5,
-  "gf": 20,
+  "gf": 21,
   "ga": 22
  },
  "matches": [
@@ -314,7 +314,7 @@
    "venueEn": "Prince Mohamed bin Fahd Stadium, Dammam",
    "status": "played",
    "score": [
-    1,
+    2,
     1
    ],
    "changes": []

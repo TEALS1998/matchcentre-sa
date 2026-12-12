@@ -6278,7 +6278,8 @@ window.LEAGUE_DATA = {
   }
  },
  "saff": {
-  "down": true,
+  "down": false,
+  "back": "2026-12-12T13:21:40.292Z",
   "since": "2026-12-12T13:13:44.029Z"
  }
 };

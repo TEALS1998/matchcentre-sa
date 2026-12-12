@@ -36,7 +36,10 @@ jobs:
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
     steps:
+      # read on top of the newest main, not the commit that was current when this run was queued
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -78,7 +81,13 @@ jobs:
             if [ -f site/discipline-data-spl.js ]; then git add site/discipline-data-spl.js; fi
             git commit -m "Live update from SAFF $(date -u +%Y-%m-%dT%H:%MZ)"
             # a code push may have landed while this run was reading SAFF: put the data commit on top of it
-            for i in 1 2 3; do git pull --rebase -q origin main && git push && break; sleep 5; done
+            # data files: this run's reading is the newest, so it wins a conflict (-X theirs = the commit being replayed)
+            pushed=no
+            for i in 1 2 3; do
+              if git pull --rebase -X theirs -q origin main && git push -q; then pushed=yes; break; fi
+              git rebase --abort 2>/dev/null || true; sleep 5
+            done
+            if [ "$pushed" != yes ]; then echo "::error::the data commit could not be pushed; the next run will read SAFF again"; exit 1; fi
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 

@@ -510,14 +510,26 @@ async function main() {
   // SAFF's website status, shown to visitors as a notice while it is down
   const wasDown = !!(D.saff && D.saff.down);
   if (!ok) {
-    // went down: the time of the first check that failed (checks run every 2 minutes)
-    if (!wasDown) D.saff = { down: true, since: new Date().toISOString() };
+    /* SAFF's service often times out once and answers on the next check. The notice goes up only after every
+       read has failed for DOWN_AFTER minutes; until then the first failure is kept in saff.failing. */
+    const DOWN_AFTER = 15, nowIso = new Date().toISOString();
+    if (!wasDown) {
+      const first = D.saff?.failing || nowIso;
+      if (Date.now() - Date.parse(first) >= DOWN_AFTER * 6e4) D.saff = { down: true, since: first };
+      else {
+        D.saff = { ...(D.saff || {}), down: false, failing: first };
+        saveData(header, D);
+        log(`SAFF unreadable on this check (failing since ${first}); notice only after ${DOWN_AFTER} min of failures`);
+        return;
+      }
+    }
     const wiki = await wikiFallback(S, D, LKEY, changes, riyadhToday);
     if (wasDown && !manual && !wiki) { log("no SAFF page could be read; data left unchanged"); return; }
     saveData(header, D);
     log("SAFF unreadable since", D.saff.since, "·", changes.length ? changes.join("; ") : "notice switched on");
     return;
   }
+  if (D.saff?.failing) delete D.saff.failing;
   if (wasDown) { D.saff = { down: false, back: new Date().toISOString(), since: D.saff.since }; changes.push("SAFF readable again"); }
   if (ok) {
     fillRounds(S);

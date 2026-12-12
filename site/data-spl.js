@@ -6433,15 +6433,19 @@ window.LEAGUE_DATA = {
      "home": "نيوم",
      "away": "التعاون",
      "venue": "استاد مدينة الملك خالد الرياضية (تبوك)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      0,
+      0
+     ],
      "roundExact": true,
      "weather": {
       "t": 16,
       "c": "partly",
       "src": "forecast",
       "at": "2026-12-12"
-     }
+     },
+     "svc": true
     },
     {
      "id": "m33131",
@@ -10636,7 +10640,6 @@ window.LEAGUE_DATA = {
  "saff": {
   "down": false,
   "back": "2026-12-12T14:24:36.380Z",
-  "since": "2026-12-12T14:09:10.447Z",
-  "failing": "2026-12-12T14:57:26.644Z"
+  "since": "2026-12-12T14:09:10.447Z"
  }
 };

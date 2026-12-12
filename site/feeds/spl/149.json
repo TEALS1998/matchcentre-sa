@@ -312,8 +312,11 @@
    "away": "التعاون",
    "venue": "استاد مدينة الملك خالد الرياضية (تبوك)",
    "venueEn": "King Khalid Sports City Stadium, Tabuk",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    0,
+    0
+   ],
    "changes": []
   },
   {

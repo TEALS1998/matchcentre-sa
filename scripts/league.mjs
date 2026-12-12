@@ -425,11 +425,19 @@ async function main() {
     // The service's own table matches the board, but on its launch some of its match scores did not (18 Roshn
     // matches, e.g. 10-0 where the result and its own table say 5-0). So it adds results the board does not have
     // yet and never rewrites a score already on the board; disagreements are only written to the log.
+    // A score the service itself put on the board can be corrected by the service: on 11 Dec 2026 it showed
+    // 0*0 as "previous" for three matches more than two hours after kick-off and only later the real results
+    // (AlUla 5-0 Al Jeel, Al Anwar 2-1 Al Akhdoud, Hajer 0-1 Al Orobah). Such scores are marked svc.
     let differ = 0;
     for (const f of api.fixtures) {
       const x = S.matches.find((m) => m.home === f.home && m.away === f.away && (m.comp || "league") === "league" && m.status === "played");
-      if (x && f.score && x.score && x.score.join("-") !== f.score.join("-")) { differ++; f.score = null; }
-      applyFixture(S, D, f, venueOf, f.round, changes);
+      if (x && f.score && x.score && x.score.join("-") !== f.score.join("-")) {
+        if (x.svc) { log(`SAFF service corrected its own score: ${x.home} ${x.score.join("-")} -> ${f.score.join("-")} ${x.away}`); }
+        else { differ++; log(`SAFF service differs, board kept: ${x.home} board ${x.score.join("-")} SAFF ${f.score.join("-")} ${x.away}`); f.score = null; }
+      }
+      const wasPlayed = !!x;
+      const y = applyFixture(S, D, f, venueOf, f.round, changes);
+      if (y && !wasPlayed && y.status === "played" && f.score) y.svc = true;
     }
     if (differ) log(`SAFF service: ${differ} played matches show a different score there; board kept`);
     log(`SAFF service: ${api.rows.length} table rows, ${api.fixtures.length} matches (${api.played} played)`);

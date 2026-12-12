@@ -4741,8 +4741,8 @@ window.LEAGUE_DATA = {
      "venue": "ملعب نادي الأنوار (حوطة بني تميم)",
      "status": "played",
      "score": [
-      0,
-      0
+      2,
+      1
      ],
      "weather": {
       "t": 17,
@@ -4777,7 +4777,9 @@ window.LEAGUE_DATA = {
        ],
        "src": "saff.com.sa/championship.php?id=416"
       }
-     ]
+     ],
+     "svc": true,
+     "scoreSrc": "Saudi Press Agency via Ahwal, Sah24, Akhbaar24; Arriyadiyah; Ajel (11 Dec 2026), agrees with the SAFF table"
     },
     {
      "id": "l7",
@@ -4796,7 +4798,7 @@ window.LEAGUE_DATA = {
      "venue": "استاد الأمير محمد بن عبدالعزيز (المدينة المنورة)",
      "status": "played",
      "score": [
-      0,
+      5,
       0
      ],
      "changes": [
@@ -4860,7 +4862,9 @@ window.LEAGUE_DATA = {
      ],
      "orig": "2026-10-13",
      "saffId": "33536",
-     "roundExact": true
+     "roundExact": true,
+     "svc": true,
+     "scoreSrc": "Saudi Press Agency via Ahwal, Sah24, Akhbaar24; Arriyadiyah; Ajel (11 Dec 2026), agrees with the SAFF table"
     },
     {
      "id": "m33537",
@@ -4875,7 +4879,7 @@ window.LEAGUE_DATA = {
      "status": "played",
      "score": [
       0,
-      0
+      1
      ],
      "weather": {
       "t": 16,
@@ -4922,7 +4926,9 @@ window.LEAGUE_DATA = {
        ],
        "src": "saff.com.sa/championship.php?id=416"
       }
-     ]
+     ],
+     "svc": true,
+     "scoreSrc": "Saudi Press Agency via Ahwal, Sah24, Akhbaar24; Arriyadiyah; Ajel (11 Dec 2026), agrees with the SAFF table"
     },
     {
      "id": "m33615",

@@ -10,12 +10,12 @@
  "table": {
   "team": "النصر",
   "pos": 2,
-  "pts": 35,
+  "pts": 37,
   "p": 15,
-  "w": 11,
-  "d": 2,
+  "w": 12,
+  "d": 1,
   "l": 2,
-  "gf": 32,
+  "gf": 33,
   "ga": 15
  },
  "matches": [
@@ -417,7 +417,7 @@
    "venueEn": "Al-Awwal Park, Riyadh",
    "status": "played",
    "score": [
-    1,
+    2,
     1
    ],
    "changes": [

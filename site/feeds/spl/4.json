@@ -10,13 +10,13 @@
  "table": {
   "team": "الشباب",
   "pos": 7,
-  "pts": 21,
+  "pts": 20,
   "p": 14,
   "w": 5,
-  "d": 6,
-  "l": 3,
+  "d": 5,
+  "l": 4,
   "gf": 23,
-  "ga": 16
+  "ga": 17
  },
  "matches": [
   {
@@ -290,7 +290,7 @@
    "venueEn": "Al-Awwal Park, Riyadh",
    "status": "played",
    "score": [
-    1,
+    2,
     1
    ],
    "changes": [

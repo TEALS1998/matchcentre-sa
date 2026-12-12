@@ -1,6 +1,6 @@
 {
- "fp": "98283c4df6a70428",
- "at": "2026-12-12T16:17:22.991Z",
+ "fp": "b15c90a68b40c4e8",
+ "at": "2026-12-12T16:24:10.592Z",
  "pages": {
   "home": {
    "status": 200,
@@ -59,16 +59,18 @@
    ]
   },
   "robots": {
-   "status": 0,
-   "err": "timeout",
+   "status": 200,
+   "err": null,
    "url": "https://www.saff.com.sa/robots.txt",
-   "title": "",
+   "title": "الاتحاد السعودي لكرة القدم",
    "refresh": null,
-   "text": 0,
+   "text": 26,
    "tables": 0,
    "keyLinks": 0,
-   "scripts": 0,
-   "scriptUrls": []
+   "scripts": 1,
+   "scriptUrls": [
+    "https://www.saff.com.sa/assets/index-CNFqZLfz.js"
+   ]
   },
   "sitemap": {
    "status": 200,

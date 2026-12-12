@@ -174,7 +174,23 @@ async function main() {
         `${SITE_URL}/${L.page}`, ["warning"]);
       log(L.key, "matches over without a result:", ids.join(", ") || "none");
     }
-    health[L.key] = { ok, lastRead: at ? new Date(at).toISOString() : null, missing: ids };
+    // watch the scores: the results on the board must add up to SAFF's own table (played, goals for, goals against).
+    // On 11 Dec 2026 three matches sat at 0-0 while the table already had AlUla 5-0 Al Jeel; this catches that.
+    const g = {};
+    for (const m of S.matches) {
+      if ((m.comp || "league") !== "league" || m.status !== "played" || !m.score) continue;
+      for (const [t, a, b] of [[m.home, 0, 1], [m.away, 1, 0]]) { const r = (g[t] ||= { p: 0, f: 0, a: 0 }); r.p++; r.f += m.score[a]; r.a += m.score[b]; }
+    }
+    const off = (S.table?.rows || []).filter((r) => { const x = g[r[0]] || { p: 0, f: 0, a: 0 }; return x.p === r[3] && (x.f !== r[7] || x.a !== r[8]); }) // a match not yet on the board is the missing-results watch's job
+      .map((r) => { const x = g[r[0]] || { p: 0, f: 0, a: 0 }; return `${r[0]}: الجدول ${r[3]} م ${r[7]}-${r[8]} · اللوحة ${x.p} م ${x.f}-${x.a}`; });
+    const offKey = off.join("|");
+    if (offKey !== (health[L.key]?.offKey || "")) {
+      healthChanged = true;
+      if (off.length) await send(`${PREFIX}-admin`, `نتائج لا تطابق جدول الاتحاد: ${L.ar} (${off.length})`,
+        off.slice(0, 8).join("\n") + "\nفي نتيجة على اللوحة لا تطابق جدول الاتحاد. راجعي النتائج.", `${SITE_URL}/${L.page}`, ["warning"]);
+      log(L.key, "table vs results:", off.length ? off.join("; ") : "all agree");
+    }
+    health[L.key] = { ok, lastRead: at ? new Date(at).toISOString() : null, missing: ids, offKey };
   }
   if (healthChanged || !fs.existsSync(path.join(STATE_DIR, "health.json"))) writeIfChanged(path.join(STATE_DIR, "health.json"), JSON.stringify(health, null, 1) + "\n");
   log("alerts sent:", alerts);

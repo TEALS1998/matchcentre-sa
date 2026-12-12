@@ -4,7 +4,7 @@
 /* weather per match: t = °C at kick off, c = sun|clear|partly|cloud|rain|storm|dust|fog,
    src = typical (same date last year) | forecast (within 14 days) | observed (after the match). Source: Open-Meteo. */
 window.LEAGUE_DATA = {
- "lastChecked": "2026-12-12",
+ "lastChecked": "2026-12-13",
  "source": "https://www.saff.com.sa/championship.php?id=416",
  "current": "2026/27",
  "teams": {
@@ -4580,8 +4580,8 @@ window.LEAGUE_DATA = {
      "weather": {
       "t": 22,
       "c": "sun",
-      "src": "forecast",
-      "at": "2026-12-07"
+      "src": "observed",
+      "at": "2026-12-13"
      },
      "roundExact": true
     },
@@ -4601,10 +4601,10 @@ window.LEAGUE_DATA = {
       1
      ],
      "weather": {
-      "t": 21,
-      "c": "cloud",
-      "src": "forecast",
-      "at": "2026-12-07"
+      "t": 25,
+      "c": "clear",
+      "src": "observed",
+      "at": "2026-12-13"
      },
      "roundExact": true
     },

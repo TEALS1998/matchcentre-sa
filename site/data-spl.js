@@ -1,7 +1,7 @@
 /* Saudi Pro League (دوري روشن) match centre data: every club's fixtures, the table, venues and weather.
    Updated by scripts/league.mjs (LEAGUE=spl) from the SAFF website, championship 415. Same rules as data.js. */
 window.LEAGUE_DATA = {
- "lastChecked": "2026-12-12",
+ "lastChecked": "2026-12-13",
  "source": "https://www.saff.com.sa/championship.php?id=415",
  "current": "2026/27",
  "teams": {
@@ -6119,8 +6119,8 @@ window.LEAGUE_DATA = {
      "weather": {
       "t": 18,
       "c": "rain",
-      "src": "forecast",
-      "at": "2026-12-07"
+      "src": "observed",
+      "at": "2026-12-13"
      },
      "changes": [
       {
@@ -6165,10 +6165,10 @@ window.LEAGUE_DATA = {
      "status": "played",
      "src": "AFC match reports (the-afc.com), 8-9 Dec 2026; SAFF was not read for these",
      "weather": {
-      "t": 26,
+      "t": 25,
       "c": "clear",
-      "src": "forecast",
-      "at": "2026-12-07"
+      "src": "observed",
+      "at": "2026-12-13"
      },
      "score": [
       4,
@@ -6187,10 +6187,10 @@ window.LEAGUE_DATA = {
      "status": "played",
      "src": "AFC match reports (the-afc.com), 8-9 Dec 2026; SAFF was not read for these",
      "weather": {
-      "t": 20,
-      "c": "cloud",
-      "src": "forecast",
-      "at": "2026-12-07"
+      "t": 23,
+      "c": "partly",
+      "src": "observed",
+      "at": "2026-12-13"
      },
      "score": [
       3,
@@ -6210,9 +6210,9 @@ window.LEAGUE_DATA = {
      "src": "AFC match reports (the-afc.com), 8-9 Dec 2026; SAFF was not read for these",
      "weather": {
       "t": 20,
-      "c": "clear",
-      "src": "forecast",
-      "at": "2026-12-07"
+      "c": "partly",
+      "src": "observed",
+      "at": "2026-12-13"
      },
      "score": [
       1,

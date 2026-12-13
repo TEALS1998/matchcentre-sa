@@ -1,12 +1,12 @@
 {
  "fdl": {
   "ok": true,
-  "lastRead": "2026-12-13T18:03:10.896Z",
+  "lastRead": "2026-12-13T19:01:26.157Z",
   "missing": [],
   "offKey": ""
  },
  "spl": {
-  "ok": true,
+  "ok": false,
   "lastRead": "2026-12-13T18:03:15.745Z",
   "missing": [],
   "offKey": ""

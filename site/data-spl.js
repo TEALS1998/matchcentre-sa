@@ -6583,10 +6583,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 23,
+      "t": 24,
       "c": "partly",
       "src": "forecast",
-      "at": "2026-12-13"
+      "at": "2026-12-14"
      }
     },
     {

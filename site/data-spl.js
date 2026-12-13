@@ -6526,7 +6526,7 @@ window.LEAGUE_DATA = {
       "t": 19,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-13"
+      "at": "2026-12-14"
      }
     },
     {
@@ -6543,10 +6543,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 24,
-      "c": "clear",
+      "t": 23,
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-12-13"
+      "at": "2026-12-14"
      }
     },
     {
@@ -6564,9 +6564,9 @@ window.LEAGUE_DATA = {
      "roundExact": true,
      "weather": {
       "t": 23,
-      "c": "partly",
+      "c": "clear",
       "src": "forecast",
-      "at": "2026-12-13"
+      "at": "2026-12-14"
      }
     },
     {
@@ -6606,7 +6606,7 @@ window.LEAGUE_DATA = {
       "t": 22,
       "c": "cloud",
       "src": "forecast",
-      "at": "2026-12-13"
+      "at": "2026-12-14"
      }
     },
     {
@@ -6623,10 +6623,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 23,
-      "c": "cloud",
+      "t": 24,
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-12-13"
+      "at": "2026-12-14"
      }
     },
     {
@@ -6644,9 +6644,9 @@ window.LEAGUE_DATA = {
      "roundExact": true,
      "weather": {
       "t": 20,
-      "c": "cloud",
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-12-13"
+      "at": "2026-12-14"
      }
     },
     {
@@ -6663,10 +6663,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 19,
-      "c": "sun",
+      "t": 21,
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-12-13"
+      "at": "2026-12-14"
      }
     },
     {
@@ -6683,10 +6683,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 13,
+      "t": 12,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-13"
+      "at": "2026-12-14"
      }
     },
     {
@@ -6702,10 +6702,10 @@ window.LEAGUE_DATA = {
      "neutral": true,
      "src": "SAFF Saudi Super Cup page (saff.com.sa/championship.php?id=455), checked 2 Dec 2026",
      "weather": {
-      "t": 12,
+      "t": 11,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-13"
+      "at": "2026-12-14"
      }
     },
     {
@@ -6721,10 +6721,10 @@ window.LEAGUE_DATA = {
      "neutral": true,
      "src": "SAFF Saudi Super Cup page (saff.com.sa/championship.php?id=455), checked 2 Dec 2026",
      "weather": {
-      "t": 13,
+      "t": 12,
       "c": "cloud",
       "src": "forecast",
-      "at": "2026-12-13"
+      "at": "2026-12-14"
      }
     },
     {
@@ -6741,10 +6741,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 17,
-      "c": "cloud",
+      "t": 16,
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-12-13"
+      "at": "2026-12-14"
      },
      "changes": [
       {
@@ -6805,10 +6805,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 27,
-      "c": "clear",
+      "t": 24,
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-12-13"
+      "at": "2026-12-14"
      },
      "changes": [
       {
@@ -6898,10 +6898,10 @@ window.LEAGUE_DATA = {
       "مباراة الجولة 3 تأجلت، والاتحاد يدرجها الآن في 27 ديسمبر"
      ],
      "weather": {
-      "t": 19,
+      "t": 21,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-13"
+      "at": "2026-12-14"
      }
     },
     {

@@ -510,14 +510,21 @@
    "comp": "league",
    "round": 19,
    "date": "2027-01-15",
-   "time": "20:30",
+   "time": "20:00",
    "home": "الاتحاد",
    "away": "القادسية",
    "venue": "ملعب الإنماء بمدينة الملك عبدالله الرياضية (جدة)",
    "venueEn": "Alinma Stadium, King Abdullah Sports City, Jeddah",
    "status": "upcoming",
    "score": null,
-   "changes": []
+   "changes": [
+    {
+     "field": "time",
+     "from": "الجمعة 15 يناير 20:30",
+     "to": "الجمعة 15 يناير 20:00",
+     "at": "2026-12-14"
+    }
+   ]
   },
   {
    "id": "m33178",

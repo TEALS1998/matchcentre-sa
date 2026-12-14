@@ -373,14 +373,21 @@
    "comp": "league",
    "round": 19,
    "date": "2027-01-14",
-   "time": "20:30",
+   "time": "19:30",
    "home": "الاتفاق",
    "away": "الفتح",
    "venue": "ملعب نادي الاتفاق (الدمام)",
    "venueEn": "Al Ettifaq Club Stadium (EGO Stadium), Dammam",
    "status": "upcoming",
    "score": null,
-   "changes": []
+   "changes": [
+    {
+     "field": "time",
+     "from": "الخميس 14 يناير 20:30",
+     "to": "الخميس 14 يناير 19:30",
+     "at": "2026-12-14"
+    }
+   ]
   },
   {
    "id": "m33181",

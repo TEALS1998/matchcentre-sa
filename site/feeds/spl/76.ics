@@ -358,14 +358,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:m33169-spl@match-centre
 DTSTAMP:20261214T000000Z
-SEQUENCE:0
-DTSTART:20270115T173000Z
-DTEND:20270115T193000Z
+SEQUENCE:1
+DTSTART:20270115T170000Z
+DTEND:20270115T190000Z
 SUMMARY:الاتحاد × القادسية
 LOCATION:ملعب الإنماء بمدينة الملك عبدالله 
  الرياضية (جدة)
 DESCRIPTION:دوري روشن · الجولة 19\nضد الاتحاد · 
- خارج أرضنا
+ خارج أرضنا\nتعديل 2026-12-14: الجمعة 15 يناير 2
+ 0:30 ← الجمعة 15 يناير 20:00
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

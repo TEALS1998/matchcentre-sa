@@ -7701,18 +7701,32 @@ window.LEAGUE_DATA = {
      "comp": "league",
      "round": 19,
      "date": "2027-01-14",
-     "time": "20:30",
+     "time": "19:30",
      "home": "الاتفاق",
      "away": "الفتح",
      "venue": "ملعب نادي الاتفاق (الدمام)",
      "status": "upcoming",
      "score": null,
      "roundExact": true,
+     "changes": [
+      {
+       "field": "time",
+       "from": [
+        "Thu 14 Jan 2027 20:30",
+        "الخميس 14 يناير 20:30"
+       ],
+       "to": [
+        "Thu 14 Jan 2027 19:30",
+        "الخميس 14 يناير 19:30"
+       ],
+       "at": "2026-12-14"
+      }
+     ],
      "weather": {
-      "t": 18,
+      "t": 19,
       "c": "partly",
       "src": "typical",
-      "at": "2026-11-25"
+      "at": "2026-12-14"
      }
     },
     {
@@ -7796,18 +7810,32 @@ window.LEAGUE_DATA = {
      "comp": "league",
      "round": 19,
      "date": "2027-01-15",
-     "time": "20:30",
+     "time": "20:00",
      "home": "الاتحاد",
      "away": "القادسية",
      "venue": "ملعب الإنماء بمدينة الملك عبدالله الرياضية (جدة)",
      "status": "upcoming",
      "score": null,
      "roundExact": true,
+     "changes": [
+      {
+       "field": "time",
+       "from": [
+        "Fri 15 Jan 2027 20:30",
+        "الجمعة 15 يناير 20:30"
+       ],
+       "to": [
+        "Fri 15 Jan 2027 20:00",
+        "الجمعة 15 يناير 20:00"
+       ],
+       "at": "2026-12-14"
+      }
+     ],
      "weather": {
       "t": 24,
       "c": "partly",
       "src": "typical",
-      "at": "2026-11-25"
+      "at": "2026-12-14"
      }
     },
     {
@@ -7856,18 +7884,32 @@ window.LEAGUE_DATA = {
      "comp": "league",
      "round": 19,
      "date": "2027-01-16",
-     "time": "20:30",
+     "time": "19:30",
      "home": "الهلال",
      "away": "الفيحاء",
      "venue": "المملكة أرينا (الرياض)",
      "status": "upcoming",
      "score": null,
      "roundExact": true,
+     "changes": [
+      {
+       "field": "time",
+       "from": [
+        "Sat 16 Jan 2027 20:30",
+        "السبت 16 يناير 20:30"
+       ],
+       "to": [
+        "Sat 16 Jan 2027 19:30",
+        "السبت 16 يناير 19:30"
+       ],
+       "at": "2026-12-14"
+      }
+     ],
      "weather": {
-      "t": 13,
-      "c": "partly",
+      "t": 14,
+      "c": "cloud",
       "src": "typical",
-      "at": "2026-11-25"
+      "at": "2026-12-14"
      }
     },
     {

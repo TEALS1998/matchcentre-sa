@@ -331,14 +331,21 @@
    "comp": "league",
    "round": 16,
    "date": "2026-12-16",
-   "time": "20:30",
+   "time": "19:00",
    "home": "الفيحاء",
    "away": "النصر",
    "venue": "مدينة المجمعة الرياضية (المجمعة)",
    "venueEn": "Al Majmaah Sports City Stadium",
    "status": "upcoming",
    "score": null,
-   "changes": []
+   "changes": [
+    {
+     "field": "time",
+     "from": "الأربعاء 16 ديسمبر 20:30",
+     "to": "الأربعاء 16 ديسمبر 19:00",
+     "at": "2026-12-14"
+    }
+   ]
   },
   {
    "id": "m33149",

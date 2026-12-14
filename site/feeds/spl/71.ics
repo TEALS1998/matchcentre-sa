@@ -213,14 +213,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:m33139-spl@match-centre
 DTSTAMP:20261214T000000Z
-SEQUENCE:0
-DTSTART:20261215T173000Z
-DTEND:20261215T193000Z
+SEQUENCE:1
+DTSTART:20261215T170000Z
+DTEND:20261215T190000Z
 SUMMARY:الأهلي × الاتفاق
 LOCATION:مدينة الأمير عبدالله الفيصل الرياض
  ية (جدة)
 DESCRIPTION:دوري روشن · الجولة 16\nضد الأهلي · خ
- ارج أرضنا
+ ارج أرضنا\nتعديل 2026-12-14: الثلاثاء 15 ديسمب
+ ر 20:30 ← الثلاثاء 15 ديسمبر 20:00
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

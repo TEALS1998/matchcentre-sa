@@ -336,14 +336,21 @@
    "comp": "league",
    "round": 16,
    "date": "2026-12-18",
-   "time": "20:30",
+   "time": "17:45",
    "home": "التعاون",
    "away": "الفيصلي",
    "venue": "ملعب نادي التعاون (بريدة)",
    "venueEn": "Al Taawoun Club Stadium, Buraydah",
    "status": "upcoming",
    "score": null,
-   "changes": []
+   "changes": [
+    {
+     "field": "time",
+     "from": "الجمعة 18 ديسمبر 20:30",
+     "to": "الجمعة 18 ديسمبر 17:45",
+     "at": "2026-12-14"
+    }
+   ]
   },
   {
    "id": "m33152",

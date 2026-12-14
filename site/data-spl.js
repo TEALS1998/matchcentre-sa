@@ -6535,16 +6535,30 @@ window.LEAGUE_DATA = {
      "comp": "league",
      "round": 16,
      "date": "2026-12-15",
-     "time": "20:30",
+     "time": "20:00",
      "home": "الأهلي",
      "away": "الاتفاق",
      "venue": "مدينة الأمير عبدالله الفيصل الرياضية (جدة)",
      "status": "upcoming",
      "score": null,
      "roundExact": true,
+     "changes": [
+      {
+       "field": "time",
+       "from": [
+        "Tue 15 Dec 2026 20:30",
+        "الثلاثاء 15 ديسمبر 20:30"
+       ],
+       "to": [
+        "Tue 15 Dec 2026 20:00",
+        "الثلاثاء 15 ديسمبر 20:00"
+       ],
+       "at": "2026-12-14"
+      }
+     ],
      "weather": {
-      "t": 23,
-      "c": "partly",
+      "t": 24,
+      "c": "clear",
       "src": "forecast",
       "at": "2026-12-14"
      }
@@ -6595,13 +6609,27 @@ window.LEAGUE_DATA = {
      "comp": "league",
      "round": 16,
      "date": "2026-12-16",
-     "time": "20:30",
+     "time": "19:00",
      "home": "الفيحاء",
      "away": "النصر",
      "venue": "مدينة المجمعة الرياضية (المجمعة)",
      "status": "upcoming",
      "score": null,
      "roundExact": true,
+     "changes": [
+      {
+       "field": "time",
+       "from": [
+        "Wed 16 Dec 2026 20:30",
+        "الأربعاء 16 ديسمبر 20:30"
+       ],
+       "to": [
+        "Wed 16 Dec 2026 19:00",
+        "الأربعاء 16 ديسمبر 19:00"
+       ],
+       "at": "2026-12-14"
+      }
+     ],
      "weather": {
       "t": 22,
       "c": "cloud",
@@ -6635,16 +6663,30 @@ window.LEAGUE_DATA = {
      "comp": "league",
      "round": 16,
      "date": "2026-12-17",
-     "time": "20:30",
+     "time": "19:00",
      "home": "الهلال",
      "away": "أبها",
      "venue": "المملكة أرينا (الرياض)",
      "status": "upcoming",
      "score": null,
      "roundExact": true,
+     "changes": [
+      {
+       "field": "time",
+       "from": [
+        "Thu 17 Dec 2026 20:30",
+        "الخميس 17 ديسمبر 20:30"
+       ],
+       "to": [
+        "Thu 17 Dec 2026 19:00",
+        "الخميس 17 ديسمبر 19:00"
+       ],
+       "at": "2026-12-14"
+      }
+     ],
      "weather": {
-      "t": 20,
-      "c": "partly",
+      "t": 21,
+      "c": "cloud",
       "src": "forecast",
       "at": "2026-12-14"
      }
@@ -6675,15 +6717,29 @@ window.LEAGUE_DATA = {
      "comp": "league",
      "round": 16,
      "date": "2026-12-18",
-     "time": "20:30",
+     "time": "17:45",
      "home": "التعاون",
      "away": "الفيصلي",
      "venue": "ملعب نادي التعاون (بريدة)",
      "status": "upcoming",
      "score": null,
      "roundExact": true,
+     "changes": [
+      {
+       "field": "time",
+       "from": [
+        "Fri 18 Dec 2026 20:30",
+        "الجمعة 18 ديسمبر 20:30"
+       ],
+       "to": [
+        "Fri 18 Dec 2026 17:45",
+        "الجمعة 18 ديسمبر 17:45"
+       ],
+       "at": "2026-12-14"
+      }
+     ],
      "weather": {
-      "t": 12,
+      "t": 14,
       "c": "clear",
       "src": "forecast",
       "at": "2026-12-14"

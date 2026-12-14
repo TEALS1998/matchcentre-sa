@@ -445,14 +445,21 @@
    "comp": "league",
    "round": 16,
    "date": "2026-12-15",
-   "time": "20:30",
+   "time": "20:00",
    "home": "الأهلي",
    "away": "الاتفاق",
    "venue": "مدينة الأمير عبدالله الفيصل الرياضية (جدة)",
    "venueEn": "Prince Abdullah Al-Faisal Sports City, Jeddah",
    "status": "upcoming",
    "score": null,
-   "changes": []
+   "changes": [
+    {
+     "field": "time",
+     "from": "الثلاثاء 15 ديسمبر 20:30",
+     "to": "الثلاثاء 15 ديسمبر 20:00",
+     "at": "2026-12-14"
+    }
+   ]
   },
   {
    "id": "super-2026-12-19-AlQadsia",

@@ -7273,18 +7273,32 @@ window.LEAGUE_DATA = {
      "comp": "league",
      "round": 18,
      "date": "2027-01-07",
-     "time": "20:30",
+     "time": "19:30",
      "home": "الفتح",
      "away": "النصر",
      "venue": "ميدان تمويل الأولى (الأحساء)",
      "status": "upcoming",
      "score": null,
      "roundExact": true,
+     "changes": [
+      {
+       "field": "time",
+       "from": [
+        "Thu 7 Jan 2027 20:30",
+        "الخميس 7 يناير 20:30"
+       ],
+       "to": [
+        "Thu 7 Jan 2027 19:30",
+        "الخميس 7 يناير 19:30"
+       ],
+       "at": "2026-12-14"
+      }
+     ],
      "weather": {
       "t": 14,
       "c": "clear",
       "src": "typical",
-      "at": "2026-11-25"
+      "at": "2026-12-14"
      }
     },
     {

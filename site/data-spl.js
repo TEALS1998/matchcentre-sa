@@ -7958,18 +7958,32 @@ window.LEAGUE_DATA = {
      "comp": "league",
      "round": 20,
      "date": "2027-01-21",
-     "time": "20:30",
+     "time": "19:30",
      "home": "النصر",
      "away": "الاتفاق",
      "venue": "الأول بارك (الرياض)",
      "status": "upcoming",
      "score": null,
      "roundExact": true,
+     "changes": [
+      {
+       "field": "time",
+       "from": [
+        "Thu 21 Jan 2027 20:30",
+        "الخميس 21 يناير 20:30"
+       ],
+       "to": [
+        "Thu 21 Jan 2027 19:30",
+        "الخميس 21 يناير 19:30"
+       ],
+       "at": "2026-12-14"
+      }
+     ],
      "weather": {
-      "t": 10,
+      "t": 11,
       "c": "clear",
       "src": "typical",
-      "at": "2026-11-25"
+      "at": "2026-12-14"
      }
     },
     {
@@ -8018,18 +8032,32 @@ window.LEAGUE_DATA = {
      "comp": "league",
      "round": 20,
      "date": "2027-01-22",
-     "time": "20:30",
+     "time": "20:00",
      "home": "الأهلي",
      "away": "الهلال",
      "venue": "ملعب الإنماء بمدينة الملك عبدالله الرياضية (جدة)",
      "status": "upcoming",
      "score": null,
      "roundExact": true,
+     "changes": [
+      {
+       "field": "time",
+       "from": [
+        "Fri 22 Jan 2027 20:30",
+        "الجمعة 22 يناير 20:30"
+       ],
+       "to": [
+        "Fri 22 Jan 2027 20:00",
+        "الجمعة 22 يناير 20:00"
+       ],
+       "at": "2026-12-14"
+      }
+     ],
      "weather": {
       "t": 27,
       "c": "partly",
       "src": "typical",
-      "at": "2026-11-25"
+      "at": "2026-12-14"
      }
     },
     {
@@ -8078,18 +8106,32 @@ window.LEAGUE_DATA = {
      "comp": "league",
      "round": 20,
      "date": "2027-01-23",
-     "time": "20:30",
+     "time": "19:30",
      "home": "القادسية",
      "away": "نيوم",
      "venue": "استاد الأمير محمد بن فهد (الدمام)",
      "status": "upcoming",
      "score": null,
      "roundExact": true,
+     "changes": [
+      {
+       "field": "time",
+       "from": [
+        "Sat 23 Jan 2027 20:30",
+        "السبت 23 يناير 20:30"
+       ],
+       "to": [
+        "Sat 23 Jan 2027 19:30",
+        "السبت 23 يناير 19:30"
+       ],
+       "at": "2026-12-14"
+      }
+     ],
      "weather": {
       "t": 15,
       "c": "cloud",
       "src": "typical",
-      "at": "2026-11-25"
+      "at": "2026-12-14"
      }
     },
     {

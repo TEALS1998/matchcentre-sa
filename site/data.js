@@ -4940,8 +4940,11 @@ window.LEAGUE_DATA = {
      "home": "الصقر",
      "away": "الزلفي",
      "venue": "استاد مدينة الملك عبدالله الرياضية (بريدة)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      0,
+      3
+     ],
      "roundExact": true,
      "changes": [
       {
@@ -4974,7 +4977,8 @@ window.LEAGUE_DATA = {
       "c": "partly",
       "src": "forecast",
       "at": "2026-12-14"
-     }
+     },
+     "svc": true
     },
     {
      "id": "m33612",

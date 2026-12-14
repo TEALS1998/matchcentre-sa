@@ -6598,9 +6598,9 @@ window.LEAGUE_DATA = {
      "roundExact": true,
      "weather": {
       "t": 24,
-      "c": "partly",
+      "c": "cloud",
       "src": "forecast",
-      "at": "2026-12-14"
+      "at": "2026-12-15"
      }
     },
     {

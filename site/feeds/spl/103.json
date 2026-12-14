@@ -3,7 +3,7 @@
  "en": "Al Ittihad",
  "league": "spl",
  "season": "2026/27",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "home": "مدينة الأمير عبدالله الفيصل الرياضية (جدة)",
  "homeEn": "Prince Abdullah Al-Faisal Sports City, Jeddah",
  "city": "جدة",
@@ -545,14 +545,21 @@
    "comp": "league",
    "round": 21,
    "date": "2027-01-29",
-   "time": "20:30",
+   "time": "20:00",
    "home": "الاتحاد",
    "away": "الفتح",
    "venue": "مدينة الأمير عبدالله الفيصل الرياضية (جدة)",
    "venueEn": "Prince Abdullah Al-Faisal Sports City, Jeddah",
    "status": "upcoming",
    "score": null,
-   "changes": []
+   "changes": [
+    {
+     "field": "time",
+     "from": "الجمعة 29 يناير 20:30",
+     "to": "الجمعة 29 يناير 20:00",
+     "at": "2026-12-15"
+    }
+   ]
   },
   {
    "id": "acle-2027-02-08-AlIttiha",

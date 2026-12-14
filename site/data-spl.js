@@ -1,7 +1,7 @@
 /* Saudi Pro League (دوري روشن) match centre data: every club's fixtures, the table, venues and weather.
    Updated by scripts/league.mjs (LEAGUE=spl) from the SAFF website, championship 415. Same rules as data.js. */
 window.LEAGUE_DATA = {
- "lastChecked": "2026-12-14",
+ "lastChecked": "2026-12-15",
  "source": "https://www.saff.com.sa/championship.php?id=415",
  "current": "2026/27",
  "teams": {
@@ -6279,10 +6279,10 @@ window.LEAGUE_DATA = {
      ],
      "src": "Match reports 9 Dec 2026 (Asharq Sports, SABQ): Al Rayyan 1-3 Al Taawoun; SAFF's new site had no result yet",
      "weather": {
-      "t": 19,
-      "c": "cloud",
-      "src": "forecast",
-      "at": "2026-12-09"
+      "t": 20,
+      "c": "partly",
+      "src": "observed",
+      "at": "2026-12-15"
      }
     },
     {
@@ -6526,7 +6526,7 @@ window.LEAGUE_DATA = {
       "t": 19,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-14"
+      "at": "2026-12-15"
      }
     },
     {
@@ -6560,7 +6560,7 @@ window.LEAGUE_DATA = {
       "t": 24,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-14"
+      "at": "2026-12-15"
      }
     },
     {
@@ -6580,7 +6580,7 @@ window.LEAGUE_DATA = {
       "t": 23,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-14"
+      "at": "2026-12-15"
      }
     },
     {
@@ -6634,7 +6634,7 @@ window.LEAGUE_DATA = {
       "t": 22,
       "c": "cloud",
       "src": "forecast",
-      "at": "2026-12-14"
+      "at": "2026-12-15"
      }
     },
     {
@@ -6651,10 +6651,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 24,
-      "c": "partly",
+      "t": 23,
+      "c": "cloud",
       "src": "forecast",
-      "at": "2026-12-14"
+      "at": "2026-12-15"
      }
     },
     {
@@ -6688,7 +6688,7 @@ window.LEAGUE_DATA = {
       "t": 21,
       "c": "cloud",
       "src": "forecast",
-      "at": "2026-12-14"
+      "at": "2026-12-15"
      }
     },
     {
@@ -6705,10 +6705,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 21,
-      "c": "partly",
+      "t": 20,
+      "c": "sun",
       "src": "forecast",
-      "at": "2026-12-14"
+      "at": "2026-12-15"
      }
     },
     {
@@ -6742,7 +6742,7 @@ window.LEAGUE_DATA = {
       "t": 14,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-14"
+      "at": "2026-12-15"
      }
     },
     {
@@ -6758,10 +6758,10 @@ window.LEAGUE_DATA = {
      "neutral": true,
      "src": "SAFF Saudi Super Cup page (saff.com.sa/championship.php?id=455), checked 2 Dec 2026",
      "weather": {
-      "t": 11,
+      "t": 13,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-14"
+      "at": "2026-12-15"
      }
     },
     {
@@ -6777,10 +6777,10 @@ window.LEAGUE_DATA = {
      "neutral": true,
      "src": "SAFF Saudi Super Cup page (saff.com.sa/championship.php?id=455), checked 2 Dec 2026",
      "weather": {
-      "t": 12,
-      "c": "cloud",
+      "t": 13,
+      "c": "clear",
       "src": "forecast",
-      "at": "2026-12-14"
+      "at": "2026-12-15"
      }
     },
     {
@@ -6798,9 +6798,9 @@ window.LEAGUE_DATA = {
      "roundExact": true,
      "weather": {
       "t": 16,
-      "c": "partly",
+      "c": "clear",
       "src": "forecast",
-      "at": "2026-12-14"
+      "at": "2026-12-15"
      },
      "changes": [
       {
@@ -6920,7 +6920,7 @@ window.LEAGUE_DATA = {
       "t": 28,
       "c": "partly",
       "src": "forecast",
-      "at": "2026-12-14"
+      "at": "2026-12-15"
      }
     },
     {
@@ -6966,10 +6966,10 @@ window.LEAGUE_DATA = {
       "مباراة الجولة 3 تأجلت، والاتحاد يدرجها الآن في 27 ديسمبر"
      ],
      "weather": {
-      "t": 21,
-      "c": "clear",
+      "t": 17,
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-12-14"
+      "at": "2026-12-15"
      }
     },
     {
@@ -8180,18 +8180,32 @@ window.LEAGUE_DATA = {
      "comp": "league",
      "round": 21,
      "date": "2027-01-28",
-     "time": "20:30",
+     "time": "20:00",
      "home": "الأهلي",
      "away": "الخلود",
      "venue": "ملعب الإنماء بمدينة الملك عبدالله الرياضية (جدة)",
      "status": "upcoming",
      "score": null,
      "roundExact": true,
+     "changes": [
+      {
+       "field": "time",
+       "from": [
+        "Thu 28 Jan 2027 20:30",
+        "الخميس 28 يناير 20:30"
+       ],
+       "to": [
+        "Thu 28 Jan 2027 20:00",
+        "الخميس 28 يناير 20:00"
+       ],
+       "at": "2026-12-15"
+      }
+     ],
      "weather": {
       "t": 24,
       "c": "clear",
       "src": "typical",
-      "at": "2026-11-25"
+      "at": "2026-12-15"
      }
     },
     {
@@ -8266,18 +8280,32 @@ window.LEAGUE_DATA = {
      "comp": "league",
      "round": 21,
      "date": "2027-01-29",
-     "time": "20:30",
+     "time": "20:00",
      "home": "الاتحاد",
      "away": "الفتح",
      "venue": "مدينة الأمير عبدالله الفيصل الرياضية (جدة)",
      "status": "upcoming",
      "score": null,
      "roundExact": true,
+     "changes": [
+      {
+       "field": "time",
+       "from": [
+        "Fri 29 Jan 2027 20:30",
+        "الجمعة 29 يناير 20:30"
+       ],
+       "to": [
+        "Fri 29 Jan 2027 20:00",
+        "الجمعة 29 يناير 20:00"
+       ],
+       "at": "2026-12-15"
+      }
+     ],
      "weather": {
       "t": 24,
       "c": "clear",
       "src": "typical",
-      "at": "2026-11-25"
+      "at": "2026-12-15"
      }
     },
     {
@@ -8326,18 +8354,32 @@ window.LEAGUE_DATA = {
      "comp": "league",
      "round": 21,
      "date": "2027-01-30",
-     "time": "20:30",
+     "time": "19:30",
      "home": "الدرعية",
      "away": "الاتفاق",
      "venue": "الأول بارك (الرياض)",
      "status": "upcoming",
      "score": null,
      "roundExact": true,
+     "changes": [
+      {
+       "field": "time",
+       "from": [
+        "Sat 30 Jan 2027 20:30",
+        "السبت 30 يناير 20:30"
+       ],
+       "to": [
+        "Sat 30 Jan 2027 19:30",
+        "السبت 30 يناير 19:30"
+       ],
+       "at": "2026-12-15"
+      }
+     ],
      "weather": {
-      "t": 18,
+      "t": 19,
       "c": "clear",
       "src": "typical",
-      "at": "2026-11-25"
+      "at": "2026-12-15"
      }
     },
     {

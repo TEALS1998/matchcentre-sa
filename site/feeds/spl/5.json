@@ -3,7 +3,7 @@
  "en": "Al Diriyah",
  "league": "spl",
  "season": "2026/27",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "home": "الأول بارك (الرياض)",
  "homeEn": "Al-Awwal Park, Riyadh",
  "city": "الدرعية",
@@ -407,14 +407,21 @@
    "comp": "league",
    "round": 21,
    "date": "2027-01-30",
-   "time": "20:30",
+   "time": "19:30",
    "home": "الدرعية",
    "away": "الاتفاق",
    "venue": "الأول بارك (الرياض)",
    "venueEn": "Al-Awwal Park, Riyadh",
    "status": "upcoming",
    "score": null,
-   "changes": []
+   "changes": [
+    {
+     "field": "time",
+     "from": "السبت 30 يناير 20:30",
+     "to": "السبت 30 يناير 19:30",
+     "at": "2026-12-15"
+    }
+   ]
   },
   {
    "id": "m33200",

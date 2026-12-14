@@ -447,14 +447,21 @@
    "comp": "league",
    "round": 17,
    "date": "2026-12-31",
-   "time": "20:30",
+   "time": "20:00",
    "home": "الاتحاد",
    "away": "التعاون",
    "venue": "مدينة الأمير عبدالله الفيصل الرياضية (جدة)",
    "venueEn": "Prince Abdullah Al-Faisal Sports City, Jeddah",
    "status": "upcoming",
    "score": null,
-   "changes": []
+   "changes": [
+    {
+     "field": "time",
+     "from": "الخميس 31 ديسمبر 20:30",
+     "to": "الخميس 31 ديسمبر 20:00",
+     "at": "2026-12-14"
+    }
+   ]
   },
   {
    "id": "m33161",

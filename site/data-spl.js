@@ -6853,19 +6853,13 @@ window.LEAGUE_DATA = {
      "comp": "league",
      "round": 9,
      "date": "2026-12-21",
-     "time": "20:30",
+     "time": "20:00",
      "home": "الاتحاد",
      "away": "الشباب",
      "venue": "مدينة الأمير عبدالله الفيصل الرياضية (جدة)",
      "status": "upcoming",
      "score": null,
      "roundExact": true,
-     "weather": {
-      "t": 24,
-      "c": "partly",
-      "src": "forecast",
-      "at": "2026-12-14"
-     },
      "changes": [
       {
        "field": "date",
@@ -6908,8 +6902,26 @@ window.LEAGUE_DATA = {
        "at": "2026-11-09",
        "src": "spl.com.sa/en/news/rsl-schedule-2026-27 (9 Nov 2026)",
        "tag": "spl-history"
+      },
+      {
+       "field": "time",
+       "from": [
+        "Mon 21 Dec 2026 20:30",
+        "الاثنين 21 ديسمبر 20:30"
+       ],
+       "to": [
+        "Mon 21 Dec 2026 20:00",
+        "الاثنين 21 ديسمبر 20:00"
+       ],
+       "at": "2026-12-14"
       }
-     ]
+     ],
+     "weather": {
+      "t": 28,
+      "c": "partly",
+      "src": "forecast",
+      "at": "2026-12-14"
+     }
     },
     {
      "id": "acle-2026-12-27-AlNassr",
@@ -7006,18 +7018,32 @@ window.LEAGUE_DATA = {
      "comp": "league",
      "round": 17,
      "date": "2026-12-31",
-     "time": "20:30",
+     "time": "20:00",
      "home": "الاتحاد",
      "away": "التعاون",
      "venue": "مدينة الأمير عبدالله الفيصل الرياضية (جدة)",
      "status": "upcoming",
      "score": null,
      "roundExact": true,
+     "changes": [
+      {
+       "field": "time",
+       "from": [
+        "Thu 31 Dec 2026 20:30",
+        "الخميس 31 ديسمبر 20:30"
+       ],
+       "to": [
+        "Thu 31 Dec 2026 20:00",
+        "الخميس 31 ديسمبر 20:00"
+       ],
+       "at": "2026-12-14"
+      }
+     ],
      "weather": {
       "t": 24,
       "c": "clear",
       "src": "typical",
-      "at": "2026-11-25"
+      "at": "2026-12-14"
      }
     },
     {
@@ -7066,18 +7092,32 @@ window.LEAGUE_DATA = {
      "comp": "league",
      "round": 17,
      "date": "2027-01-01",
-     "time": "20:30",
+     "time": "19:30",
      "home": "النصر",
      "away": "الهلال",
      "venue": "الأول بارك (الرياض)",
      "status": "upcoming",
      "score": null,
      "roundExact": true,
+     "changes": [
+      {
+       "field": "time",
+       "from": [
+        "Fri 1 Jan 2027 20:30",
+        "الجمعة 1 يناير 20:30"
+       ],
+       "to": [
+        "Fri 1 Jan 2027 19:30",
+        "الجمعة 1 يناير 19:30"
+       ],
+       "at": "2026-12-14"
+      }
+     ],
      "weather": {
       "t": 19,
       "c": "clear",
       "src": "typical",
-      "at": "2026-11-25"
+      "at": "2026-12-14"
      }
     },
     {
@@ -7121,32 +7161,12 @@ window.LEAGUE_DATA = {
      }
     },
     {
-     "id": "m33154",
-     "saffId": "33154",
-     "comp": "league",
-     "round": 17,
-     "date": "2027-01-02",
-     "time": "20:30",
-     "home": "القادسية",
-     "away": "الخليج",
-     "venue": "استاد الأمير محمد بن فهد (الدمام)",
-     "status": "upcoming",
-     "score": null,
-     "roundExact": true,
-     "weather": {
-      "t": 18,
-      "c": "clear",
-      "src": "typical",
-      "at": "2026-11-25"
-     }
-    },
-    {
      "id": "m33224",
      "saffId": "33224",
      "comp": "league",
      "round": 25,
      "date": "2027-01-02",
-     "time": "20:30",
+     "time": "19:30",
      "home": "القادسية",
      "away": "الخلود",
      "venue": "استاد الأمير محمد بن فهد (الدمام)",
@@ -7166,13 +7186,45 @@ window.LEAGUE_DATA = {
         "السبت 2 يناير 20:30"
        ],
        "at": "2026-12-10"
+      },
+      {
+       "field": "time",
+       "from": [
+        "Sat 2 Jan 2027 20:30",
+        "السبت 2 يناير 20:30"
+       ],
+       "to": [
+        "Sat 2 Jan 2027 19:30",
+        "السبت 2 يناير 19:30"
+       ],
+       "at": "2026-12-14"
       }
      ],
      "weather": {
       "t": 18,
       "c": "clear",
       "src": "typical",
-      "at": "2026-12-10"
+      "at": "2026-12-14"
+     }
+    },
+    {
+     "id": "m33154",
+     "saffId": "33154",
+     "comp": "league",
+     "round": 17,
+     "date": "2027-01-02",
+     "time": "20:30",
+     "home": "القادسية",
+     "away": "الخليج",
+     "venue": "استاد الأمير محمد بن فهد (الدمام)",
+     "status": "upcoming",
+     "score": null,
+     "roundExact": true,
+     "weather": {
+      "t": 18,
+      "c": "clear",
+      "src": "typical",
+      "at": "2026-11-25"
      }
     },
     {

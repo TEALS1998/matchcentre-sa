@@ -450,25 +450,11 @@
    "changes": []
   },
   {
-   "id": "m33154",
-   "comp": "league",
-   "round": 17,
-   "date": "2027-01-02",
-   "time": "20:30",
-   "home": "القادسية",
-   "away": "الخليج",
-   "venue": "استاد الأمير محمد بن فهد (الدمام)",
-   "venueEn": "Prince Mohamed bin Fahd Stadium, Dammam",
-   "status": "upcoming",
-   "score": null,
-   "changes": []
-  },
-  {
    "id": "m33224",
    "comp": "league",
    "round": 25,
    "date": "2027-01-02",
-   "time": "20:30",
+   "time": "19:30",
    "home": "القادسية",
    "away": "الخلود",
    "venue": "استاد الأمير محمد بن فهد (الدمام)",
@@ -481,8 +467,28 @@
      "from": "الخميس 8 أبريل 21:00",
      "to": "السبت 2 يناير 20:30",
      "at": "2026-12-10"
+    },
+    {
+     "field": "time",
+     "from": "السبت 2 يناير 20:30",
+     "to": "السبت 2 يناير 19:30",
+     "at": "2026-12-14"
     }
    ]
+  },
+  {
+   "id": "m33154",
+   "comp": "league",
+   "round": 17,
+   "date": "2027-01-02",
+   "time": "20:30",
+   "home": "القادسية",
+   "away": "الخليج",
+   "venue": "استاد الأمير محمد بن فهد (الدمام)",
+   "venueEn": "Prince Mohamed bin Fahd Stadium, Dammam",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
   },
   {
    "id": "m33164",

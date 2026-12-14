@@ -7347,18 +7347,32 @@ window.LEAGUE_DATA = {
      "comp": "league",
      "round": 18,
      "date": "2027-01-08",
-     "time": "20:30",
+     "time": "20:00",
      "home": "الأهلي",
      "away": "الدرعية",
      "venue": "مدينة الأمير عبدالله الفيصل الرياضية (جدة)",
      "status": "upcoming",
      "score": null,
      "roundExact": true,
+     "changes": [
+      {
+       "field": "time",
+       "from": [
+        "Fri 8 Jan 2027 20:30",
+        "الجمعة 8 يناير 20:30"
+       ],
+       "to": [
+        "Fri 8 Jan 2027 20:00",
+        "الجمعة 8 يناير 20:00"
+       ],
+       "at": "2026-12-14"
+      }
+     ],
      "weather": {
       "t": 25,
       "c": "clear",
       "src": "typical",
-      "at": "2026-11-25"
+      "at": "2026-12-14"
      }
     },
     {
@@ -7407,18 +7421,32 @@ window.LEAGUE_DATA = {
      "comp": "league",
      "round": 18,
      "date": "2027-01-09",
-     "time": "20:30",
+     "time": "19:30",
      "home": "القادسية",
      "away": "الشباب",
      "venue": "استاد الأمير محمد بن فهد (الدمام)",
      "status": "upcoming",
      "score": null,
      "roundExact": true,
+     "changes": [
+      {
+       "field": "time",
+       "from": [
+        "Sat 9 Jan 2027 20:30",
+        "السبت 9 يناير 20:30"
+       ],
+       "to": [
+        "Sat 9 Jan 2027 19:30",
+        "السبت 9 يناير 19:30"
+       ],
+       "at": "2026-12-14"
+      }
+     ],
      "weather": {
-      "t": 17,
-      "c": "cloud",
+      "t": 18,
+      "c": "clear",
       "src": "typical",
-      "at": "2026-11-25"
+      "at": "2026-12-14"
      }
     },
     {

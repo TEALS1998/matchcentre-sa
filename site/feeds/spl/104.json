@@ -494,14 +494,21 @@
    "comp": "league",
    "round": 18,
    "date": "2027-01-08",
-   "time": "20:30",
+   "time": "20:00",
    "home": "الأهلي",
    "away": "الدرعية",
    "venue": "مدينة الأمير عبدالله الفيصل الرياضية (جدة)",
    "venueEn": "Prince Abdullah Al-Faisal Sports City, Jeddah",
    "status": "upcoming",
    "score": null,
-   "changes": []
+   "changes": [
+    {
+     "field": "time",
+     "from": "الجمعة 8 يناير 20:30",
+     "to": "الجمعة 8 يناير 20:00",
+     "at": "2026-12-14"
+    }
+   ]
   },
   {
    "id": "c37574",

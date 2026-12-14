@@ -4990,15 +4990,19 @@ window.LEAGUE_DATA = {
      "home": "الطائي",
      "away": "النجمة",
      "venue": "استاد الأمير عبدالعزيز بن مساعد بن جلوي (حائل)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      2,
+      0
+     ],
      "weather": {
       "t": 19,
       "c": "partly",
       "src": "forecast",
       "at": "2026-12-14"
      },
-     "roundExact": true
+     "roundExact": true,
+     "svc": true
     },
     {
      "id": "m33611",

@@ -3,7 +3,7 @@
 window.DISCIPLINE = {
  "source": "https://saff.com.sa/api/v1/committees/13/documents",
  "parser": 5,
- "checked": "2026-12-10",
+ "checked": "2026-12-15",
  "batches": {
   "2026-11-24": 4,
   "2026-11-22": 8,
@@ -44,6 +44,37 @@ window.DISCIPLINE = {
   "2026-12-08": 2
  },
  "decisions": [
+  {
+   "no": "145/ل ض/2026",
+   "date": "2026-12-14",
+   "match": {
+    "home": "الاتفاق",
+    "date": "2026-12-12"
+   },
+   "person": "فؤاد عايز المطيري",
+   "role": "مدير فريق",
+   "club": "الحزم",
+   "reason": "قيام بالإساءة تجاه حكم المباراة",
+   "ban": 2,
+   "fine": 20000,
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
+   "kind": "league",
+   "appeal": false,
+   "out": [
+    {
+     "date": "2026-12-15",
+     "home": "الحزم",
+     "away": "القادسية",
+     "round": 16
+    },
+    {
+     "date": "2026-12-31",
+     "home": "الخلود",
+     "away": "الحزم",
+     "round": 17
+    }
+   ]
+  },
   {
    "no": "112/ل ض/2026",
    "date": "2026-11-28",

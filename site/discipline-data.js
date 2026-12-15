@@ -3,7 +3,7 @@
 window.DISCIPLINE = {
  "source": "https://saff.com.sa/api/v1/committees/13/documents",
  "parser": 5,
- "checked": "2026-12-10",
+ "checked": "2026-12-15",
  "batches": {
   "2026-11-24": 4,
   "2026-11-22": 8,
@@ -44,6 +44,31 @@ window.DISCIPLINE = {
   "2026-12-08": 2
  },
  "decisions": [
+  {
+   "no": "144/ل ض/2026",
+   "date": "2026-12-14",
+   "match": {
+    "home": "العلا",
+    "date": "2026-12-11"
+   },
+   "person": "سعود زيدان",
+   "role": "لاعب",
+   "club": "الجيل",
+   "reason": "بطاقة حمراء مباشرة لقيامه باللعب العنيف تجاه لاعب الفريق المنافس",
+   "ban": 1,
+   "fine": 7500,
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
+   "kind": "league",
+   "appeal": false,
+   "out": [
+    {
+     "date": "2026-12-16",
+     "home": "الأخدود",
+     "away": "الجيل",
+     "round": 15
+    }
+   ]
+  },
   {
    "no": "135/ل ض/2026",
    "date": "2026-12-03",

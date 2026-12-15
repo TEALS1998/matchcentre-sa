@@ -5014,15 +5014,19 @@ window.LEAGUE_DATA = {
      "home": "البكيرية",
      "away": "جدة",
      "venue": "ملعب نادي البكيرية (البكيرية)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      3,
+      0
+     ],
      "weather": {
       "t": 19,
       "c": "sun",
       "src": "forecast",
       "at": "2026-12-15"
      },
-     "roundExact": true
+     "roundExact": true,
+     "svc": true
     },
     {
      "id": "m33613",

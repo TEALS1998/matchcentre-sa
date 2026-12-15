@@ -142,8 +142,16 @@ async function start(){
   me=data.session.user;
   $("me").innerHTML=`<span>${esc(me.email)}</span><button id="out">Sign out · خروج</button>`;
   $("out").onclick=async()=>{await sb.auth.signOut();location.reload()};
-  const {data:t}=await sb.rpc("tracker_topic");
-  if(!t){main.innerHTML=`<div class="gate"><h2>No access yet</h2><p class="ar">ما عندك صلاحية للحين</p><p>Signed in as <b>${esc(me.email)}</b>. Ask Tareem to add this email to the tracker, then reload this page.</p><button class="btn ghost" onclick="location.reload()">Reload · تحديث</button></div>`;return}
+  const {data:t,error:te}=await sb.rpc("tracker_topic");
+  if(te){
+    /* say exactly what is wrong instead of a vague "no access" */
+    const missing=te.code==="PGRST202"||/could not find|does not exist|schema cache/i.test(te.message||"");
+    main.innerHTML=missing
+      ?`<div class="gate"><h2>Database setup not run yet</h2><p class="ar">إعداد قاعدة البيانات ما انعمل للحين</p><p>The tracker tables are not in Supabase yet. Open Supabase → SQL Editor → New query, paste all of <b>tracker.sql</b> and press Run. Then reload this page.</p><p style="font-size:12.5px">Details: ${esc(te.message)}</p><button class="btn ghost" onclick="location.reload()">Reload · تحديث</button></div>`
+      :`<div class="gate"><h2>Could not check access</h2><p class="ar">تعذر التحقق من الصلاحية</p><p>Supabase answered with an error: <b>${esc(te.message)}</b> (${esc(te.code||"")}). Reload in a moment; if it stays, send this message to Tareem.</p><button class="btn ghost" onclick="location.reload()">Reload · تحديث</button></div>`;
+    return}
+  if(!t){main.innerHTML=`<div class="gate"><h2>This email isn't on the tracker yet</h2><p class="ar">هذا البريد غير مضاف للمتابعة</p><p>Signed in as <b>${esc(me.email)}</b>. The owner adds people from the tracker's "Who has access" box.</p><p style="font-size:13px">If you are the owner: open Supabase → SQL Editor, run this one line, then reload:</p><div class="topic" id="fixsql">insert into public.tracker_people (email, name) values ('${esc(me.email.toLowerCase())}', 'Tareem') on conflict do nothing;</div><div class="row"><button class="btn ghost" id="cps">Copy line · نسخ</button><button class="btn ghost" onclick="location.reload()">Reload · تحديث</button></div></div>`;
+    $("cps").onclick=async()=>{try{await navigator.clipboard.writeText($("fixsql").textContent);toast("Copied · تم النسخ")}catch{toast("Select the line and copy it")}};return}
   topic=t;
   owner=!!(await sb.rpc("is_platform_admin")).data;
   await load();

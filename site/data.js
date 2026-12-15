@@ -5038,8 +5038,11 @@ window.LEAGUE_DATA = {
      "home": "ضمك",
      "away": "الرائد",
      "venue": "ملعب نادي ضمك (خميس مشيط)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      1,
+      1
+     ],
      "roundExact": true,
      "changes": [
       {
@@ -5060,7 +5063,8 @@ window.LEAGUE_DATA = {
       "c": "sun",
       "src": "forecast",
       "at": "2026-12-15"
-     }
+     },
+     "svc": true
     },
     {
      "id": "m33607",
@@ -6293,7 +6297,6 @@ window.LEAGUE_DATA = {
  "saff": {
   "down": false,
   "back": "2026-12-12T15:10:41.025Z",
-  "since": "2026-12-12T14:47:06.381Z",
-  "failing": "2026-12-15T14:51:40.770Z"
+  "since": "2026-12-12T14:47:06.381Z"
  }
 };

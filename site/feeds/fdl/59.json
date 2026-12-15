@@ -291,8 +291,11 @@
    "away": "الرائد",
    "venue": "ملعب نادي ضمك (خميس مشيط)",
    "venueEn": "Damac Club Stadium, Khamis Mushait",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    1,
+    1
+   ],
    "changes": [
     {
      "field": "venue",

@@ -1,7 +1,7 @@
 /* Saudi Pro League (دوري روشن) match centre data: every club's fixtures, the table, venues and weather.
    Updated by scripts/league.mjs (LEAGUE=spl) from the SAFF website, championship 415. Same rules as data.js. */
 window.LEAGUE_DATA = {
- "lastChecked": "2026-12-15",
+ "lastChecked": "2026-12-16",
  "source": "https://www.saff.com.sa/championship.php?id=415",
  "current": "2026/27",
  "teams": {
@@ -1412,7 +1412,7 @@ window.LEAGUE_DATA = {
       12,
       1,
       3,
-      39,
+      42,
       15
      ],
      [
@@ -1429,13 +1429,13 @@ window.LEAGUE_DATA = {
      [
       "الأهلي",
       4,
-      31,
-      15,
-      10,
+      34,
+      16,
+      11,
       1,
       4,
-      37,
-      23
+      40,
+      24
      ],
      [
       "الاتحاد",
@@ -1463,12 +1463,12 @@ window.LEAGUE_DATA = {
       "الاتفاق",
       7,
       22,
-      15,
+      16,
       6,
       4,
-      5,
-      21,
-      22
+      6,
+      22,
+      25
      ],
      [
       "الشباب",
@@ -1545,7 +1545,7 @@ window.LEAGUE_DATA = {
       4,
       9,
       22,
-      28
+      31
      ],
      [
       "الرياض",
@@ -6302,10 +6302,10 @@ window.LEAGUE_DATA = {
      ],
      "roundExact": true,
      "weather": {
-      "t": 20,
-      "c": "partly",
-      "src": "forecast",
-      "at": "2026-12-10"
+      "t": 19,
+      "c": "sun",
+      "src": "observed",
+      "at": "2026-12-16"
      }
     },
     {
@@ -6325,10 +6325,10 @@ window.LEAGUE_DATA = {
      ],
      "roundExact": true,
      "weather": {
-      "t": 13,
-      "c": "partly",
-      "src": "forecast",
-      "at": "2026-12-10"
+      "t": 12,
+      "c": "clear",
+      "src": "observed",
+      "at": "2026-12-16"
      }
     },
     {
@@ -6350,8 +6350,8 @@ window.LEAGUE_DATA = {
      "weather": {
       "t": 11,
       "c": "partly",
-      "src": "forecast",
-      "at": "2026-12-10"
+      "src": "observed",
+      "at": "2026-12-16"
      }
     },
     {
@@ -6519,15 +6519,19 @@ window.LEAGUE_DATA = {
      "home": "الحزم",
      "away": "القادسية",
      "venue": "ملعب نادي الحزم (الرس)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      1,
+      6
+     ],
      "roundExact": true,
      "weather": {
       "t": 19,
       "c": "clear",
       "src": "forecast",
       "at": "2026-12-15"
-     }
+     },
+     "svc": true
     },
     {
      "id": "m33139",
@@ -6539,8 +6543,11 @@ window.LEAGUE_DATA = {
      "home": "الأهلي",
      "away": "الاتفاق",
      "venue": "مدينة الأمير عبدالله الفيصل الرياضية (جدة)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      3,
+      1
+     ],
      "roundExact": true,
      "changes": [
       {
@@ -6561,7 +6568,8 @@ window.LEAGUE_DATA = {
       "c": "clear",
       "src": "forecast",
       "at": "2026-12-15"
-     }
+     },
+     "svc": true
     },
     {
      "id": "m33140",
@@ -6580,7 +6588,7 @@ window.LEAGUE_DATA = {
       "t": 23,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-15"
+      "at": "2026-12-16"
      }
     },
     {
@@ -6631,10 +6639,10 @@ window.LEAGUE_DATA = {
       }
      ],
      "weather": {
-      "t": 22,
+      "t": 23,
       "c": "cloud",
       "src": "forecast",
-      "at": "2026-12-15"
+      "at": "2026-12-16"
      }
     },
     {
@@ -6652,9 +6660,9 @@ window.LEAGUE_DATA = {
      "roundExact": true,
      "weather": {
       "t": 23,
-      "c": "cloud",
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-12-15"
+      "at": "2026-12-16"
      }
     },
     {
@@ -6688,7 +6696,7 @@ window.LEAGUE_DATA = {
       "t": 21,
       "c": "cloud",
       "src": "forecast",
-      "at": "2026-12-15"
+      "at": "2026-12-16"
      }
     },
     {
@@ -6708,7 +6716,7 @@ window.LEAGUE_DATA = {
       "t": 20,
       "c": "sun",
       "src": "forecast",
-      "at": "2026-12-15"
+      "at": "2026-12-16"
      }
     },
     {
@@ -6742,7 +6750,7 @@ window.LEAGUE_DATA = {
       "t": 14,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-15"
+      "at": "2026-12-16"
      }
     },
     {
@@ -6758,10 +6766,10 @@ window.LEAGUE_DATA = {
      "neutral": true,
      "src": "SAFF Saudi Super Cup page (saff.com.sa/championship.php?id=455), checked 2 Dec 2026",
      "weather": {
-      "t": 13,
+      "t": 12,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-15"
+      "at": "2026-12-16"
      }
     },
     {
@@ -6777,10 +6785,10 @@ window.LEAGUE_DATA = {
      "neutral": true,
      "src": "SAFF Saudi Super Cup page (saff.com.sa/championship.php?id=455), checked 2 Dec 2026",
      "weather": {
-      "t": 13,
+      "t": 12,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-15"
+      "at": "2026-12-16"
      }
     },
     {
@@ -6800,7 +6808,7 @@ window.LEAGUE_DATA = {
       "t": 16,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-15"
+      "at": "2026-12-16"
      },
      "changes": [
       {
@@ -6918,9 +6926,9 @@ window.LEAGUE_DATA = {
      ],
      "weather": {
       "t": 28,
-      "c": "partly",
+      "c": "clear",
       "src": "forecast",
-      "at": "2026-12-15"
+      "at": "2026-12-16"
      }
     },
     {
@@ -6966,10 +6974,10 @@ window.LEAGUE_DATA = {
       "مباراة الجولة 3 تأجلت، والاتحاد يدرجها الآن في 27 ديسمبر"
      ],
      "weather": {
-      "t": 17,
-      "c": "partly",
+      "t": 19,
+      "c": "clear",
       "src": "forecast",
-      "at": "2026-12-15"
+      "at": "2026-12-16"
      }
     },
     {
@@ -10934,7 +10942,8 @@ window.LEAGUE_DATA = {
   }
  },
  "saff": {
-  "down": true,
+  "down": false,
+  "back": "2026-12-15T22:38:05.697Z",
   "since": "2026-12-15T16:10:03.065Z"
  }
 };

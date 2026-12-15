@@ -3,7 +3,7 @@
  "en": "Al Qadsiah",
  "league": "spl",
  "season": "2026/27",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "home": "استاد الأمير محمد بن فهد (الدمام)",
  "homeEn": "Prince Mohamed bin Fahd Stadium, Dammam",
  "city": "الخبر",
@@ -15,7 +15,7 @@
   "w": 12,
   "d": 1,
   "l": 3,
-  "gf": 39,
+  "gf": 42,
   "ga": 15
  },
  "matches": [
@@ -431,8 +431,11 @@
    "away": "القادسية",
    "venue": "ملعب نادي الحزم (الرس)",
    "venueEn": "Al Hazem Club Stadium, Ar Rass",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    1,
+    6
+   ],
    "changes": []
   },
   {

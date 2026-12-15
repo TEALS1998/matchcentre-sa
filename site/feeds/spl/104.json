@@ -3,20 +3,20 @@
  "en": "Al Ahli",
  "league": "spl",
  "season": "2026/27",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "home": "ملعب الإنماء بمدينة الملك عبدالله الرياضية (جدة)",
  "homeEn": "Alinma Stadium, King Abdullah Sports City, Jeddah",
  "city": "جدة",
  "table": {
   "team": "الأهلي",
   "pos": 4,
-  "pts": 31,
-  "p": 15,
-  "w": 10,
+  "pts": 34,
+  "p": 16,
+  "w": 11,
   "d": 1,
   "l": 4,
-  "gf": 37,
-  "ga": 23
+  "gf": 40,
+  "ga": 24
  },
  "matches": [
   {
@@ -450,8 +450,11 @@
    "away": "الاتفاق",
    "venue": "مدينة الأمير عبدالله الفيصل الرياضية (جدة)",
    "venueEn": "Prince Abdullah Al-Faisal Sports City, Jeddah",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    3,
+    1
+   ],
    "changes": [
     {
      "field": "time",

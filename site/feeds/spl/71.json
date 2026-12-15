@@ -3,7 +3,7 @@
  "en": "Al Ettifaq",
  "league": "spl",
  "season": "2026/27",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "home": "ملعب نادي الاتفاق (الدمام)",
  "homeEn": "Al Ettifaq Club Stadium (EGO Stadium), Dammam",
  "city": "الدمام",
@@ -11,12 +11,12 @@
   "team": "الاتفاق",
   "pos": 7,
   "pts": 22,
-  "p": 15,
+  "p": 16,
   "w": 6,
   "d": 4,
-  "l": 5,
-  "gf": 21,
-  "ga": 22
+  "l": 6,
+  "gf": 22,
+  "ga": 25
  },
  "matches": [
   {
@@ -329,8 +329,11 @@
    "away": "الاتفاق",
    "venue": "مدينة الأمير عبدالله الفيصل الرياضية (جدة)",
    "venueEn": "Prince Abdullah Al-Faisal Sports City, Jeddah",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    3,
+    1
+   ],
    "changes": [
     {
      "field": "time",

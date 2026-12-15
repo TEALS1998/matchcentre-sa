@@ -3,7 +3,7 @@
  "en": "Al Hazem",
  "league": "spl",
  "season": "2026/27",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "home": "ملعب نادي الحزم (الرس)",
  "homeEn": "Al Hazem Club Stadium, Ar Rass",
  "city": "الرس",
@@ -16,7 +16,7 @@
   "d": 4,
   "l": 9,
   "gf": 22,
-  "ga": 28
+  "ga": 31
  },
  "matches": [
   {
@@ -335,8 +335,11 @@
    "away": "القادسية",
    "venue": "ملعب نادي الحزم (الرس)",
    "venueEn": "Al Hazem Club Stadium, Ar Rass",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    1,
+    6
+   ],
    "changes": []
   },
   {

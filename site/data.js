@@ -5217,7 +5217,7 @@ window.LEAGUE_DATA = {
      "home": "الوحدة",
      "away": "العلا",
      "venue": "استاد مدينة الملك عبدالعزيز الرياضية (مكة المكرمة)",
-     "status": "upcoming",
+     "status": "played",
      "orig": "2026-12-11",
      "changes": [
       {
@@ -5233,7 +5233,12 @@ window.LEAGUE_DATA = {
       }
      ],
      "saffId": "33610",
-     "roundExact": true
+     "roundExact": true,
+     "score": [
+      0,
+      3
+     ],
+     "svc": true
     },
     {
      "id": "m33617",

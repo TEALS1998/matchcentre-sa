@@ -5100,8 +5100,11 @@ window.LEAGUE_DATA = {
      "home": "الجندل",
      "away": "العروبة",
      "venue": "استاد جامعة الجوف (الجوف)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      1,
+      0
+     ],
      "weather": {
       "t": 15,
       "c": "sun",
@@ -5134,7 +5137,8 @@ window.LEAGUE_DATA = {
        ],
        "src": "al-kas.com/163506 · al-madina.com/ampArticle/1000918 (original schedule, Aug 2026)"
       }
-     ]
+     ],
+     "svc": true
     },
     {
      "id": "m33608",

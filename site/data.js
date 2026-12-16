@@ -4,7 +4,7 @@
 /* weather per match: t = °C at kick off, c = sun|clear|partly|cloud|rain|storm|dust|fog,
    src = typical (same date last year) | forecast (within 14 days) | observed (after the match). Source: Open-Meteo. */
 window.LEAGUE_DATA = {
- "lastChecked": "2026-12-16",
+ "lastChecked": "2026-12-17",
  "source": "https://www.saff.com.sa/championship.php?id=416",
  "current": "2026/27",
  "teams": {
@@ -4747,8 +4747,8 @@ window.LEAGUE_DATA = {
      "weather": {
       "t": 17,
       "c": "sun",
-      "src": "forecast",
-      "at": "2026-12-11"
+      "src": "observed",
+      "at": "2026-12-17"
      },
      "roundExact": true,
      "changes": [
@@ -4785,9 +4785,9 @@ window.LEAGUE_DATA = {
      "id": "l7",
      "weather": {
       "t": 24,
-      "c": "sun",
-      "src": "forecast",
-      "at": "2026-12-11"
+      "c": "partly",
+      "src": "observed",
+      "at": "2026-12-17"
      },
      "comp": "league",
      "round": 7,
@@ -4884,8 +4884,8 @@ window.LEAGUE_DATA = {
      "weather": {
       "t": 16,
       "c": "clear",
-      "src": "forecast",
-      "at": "2026-12-11"
+      "src": "observed",
+      "at": "2026-12-17"
      },
      "roundExact": true,
      "changes": [
@@ -5253,20 +5253,20 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 17,
+      "t": 14,
       "c": "sun",
       "src": "forecast",
-      "at": "2026-12-16"
+      "at": "2026-12-17"
      },
      "roundExact": true
     },
     {
      "id": "l16",
      "weather": {
-      "t": 26,
-      "c": "partly",
+      "t": 25,
+      "c": "sun",
       "src": "forecast",
-      "at": "2026-12-16"
+      "at": "2026-12-17"
      },
      "comp": "league",
      "round": 16,
@@ -5307,9 +5307,9 @@ window.LEAGUE_DATA = {
      "score": null,
      "weather": {
       "t": 15,
-      "c": "partly",
+      "c": "clear",
       "src": "forecast",
-      "at": "2026-12-16"
+      "at": "2026-12-17"
      },
      "roundExact": true
     },
@@ -5326,10 +5326,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 18,
+      "t": 16,
       "c": "sun",
       "src": "forecast",
-      "at": "2026-12-16"
+      "at": "2026-12-17"
      },
      "roundExact": true
     },
@@ -5346,10 +5346,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 18,
+      "t": 17,
       "c": "sun",
       "src": "forecast",
-      "at": "2026-12-16"
+      "at": "2026-12-17"
      },
      "roundExact": true
     },
@@ -5367,9 +5367,9 @@ window.LEAGUE_DATA = {
      "score": null,
      "weather": {
       "t": 29,
-      "c": "partly",
+      "c": "clear",
       "src": "forecast",
-      "at": "2026-12-16"
+      "at": "2026-12-17"
      },
      "roundExact": true
     },
@@ -5386,10 +5386,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 16,
+      "t": 19,
       "c": "partly",
       "src": "forecast",
-      "at": "2026-12-16"
+      "at": "2026-12-17"
      },
      "roundExact": true
     },
@@ -5406,10 +5406,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 18,
-      "c": "cloud",
+      "t": 20,
+      "c": "sun",
       "src": "forecast",
-      "at": "2026-12-16"
+      "at": "2026-12-17"
      },
      "roundExact": true
     },
@@ -5426,10 +5426,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 17,
+      "t": 15,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-16"
+      "at": "2026-12-17"
      },
      "roundExact": true
     },
@@ -5439,7 +5439,7 @@ window.LEAGUE_DATA = {
       "t": 16,
       "c": "partly",
       "src": "forecast",
-      "at": "2026-12-16"
+      "at": "2026-12-17"
      },
      "comp": "league",
      "round": 17,
@@ -5479,10 +5479,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 14,
+      "t": 18,
       "c": "sun",
       "src": "forecast",
-      "at": "2026-12-16"
+      "at": "2026-12-17"
      },
      "roundExact": true
     },
@@ -5499,10 +5499,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 22,
-      "c": "partly",
+      "t": 17,
+      "c": "clear",
       "src": "forecast",
-      "at": "2026-12-16"
+      "at": "2026-12-17"
      },
      "roundExact": true
     },
@@ -5519,10 +5519,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 17,
-      "c": "sun",
+      "t": 22,
+      "c": "cloud",
       "src": "forecast",
-      "at": "2026-12-16"
+      "at": "2026-12-17"
      },
      "roundExact": true
     },
@@ -5539,10 +5539,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 18,
-      "c": "sun",
+      "t": 25,
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-12-16"
+      "at": "2026-12-17"
      },
      "roundExact": true
     },
@@ -5559,10 +5559,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 21,
+      "t": 28,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-16"
+      "at": "2026-12-17"
      },
      "roundExact": true
     },
@@ -5594,10 +5594,10 @@ window.LEAGUE_DATA = {
       }
      ],
      "weather": {
-      "t": 18,
-      "c": "cloud",
+      "t": 22,
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-12-16"
+      "at": "2026-12-17"
      }
     },
     {
@@ -5628,10 +5628,10 @@ window.LEAGUE_DATA = {
       }
      ],
      "weather": {
-      "t": 20,
+      "t": 19,
       "c": "partly",
       "src": "forecast",
-      "at": "2026-12-16"
+      "at": "2026-12-17"
      }
     },
     {
@@ -5647,10 +5647,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 22,
+      "t": 20,
       "c": "cloud",
       "src": "forecast",
-      "at": "2026-12-16"
+      "at": "2026-12-17"
      },
      "roundExact": true
     },

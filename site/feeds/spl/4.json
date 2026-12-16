@@ -312,8 +312,11 @@
    "away": "نيوم",
    "venue": "اس اتش جي ارينا (الرياض)",
    "venueEn": "SHG Arena, Riyadh",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    4,
+    2
+   ],
    "changes": []
   },
   {

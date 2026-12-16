@@ -6605,15 +6605,19 @@ window.LEAGUE_DATA = {
      "home": "الشباب",
      "away": "نيوم",
      "venue": "اس اتش جي ارينا (الرياض)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      4,
+      2
+     ],
      "roundExact": true,
      "weather": {
       "t": 25,
       "c": "partly",
       "src": "forecast",
       "at": "2026-12-16"
-     }
+     },
+     "svc": true
     },
     {
      "id": "m33141",

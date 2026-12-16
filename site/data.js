@@ -5150,15 +5150,19 @@ window.LEAGUE_DATA = {
      "home": "الأخدود",
      "away": "الجيل",
      "venue": "استاد مدينة الملك فهد الرياضية (الطائف)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      1,
+      2
+     ],
      "weather": {
       "t": 19,
       "c": "partly",
       "src": "forecast",
       "at": "2026-12-16"
      },
-     "roundExact": true
+     "roundExact": true,
+     "svc": true
     },
     {
      "id": "m33614",

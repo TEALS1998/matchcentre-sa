@@ -336,8 +336,11 @@
    "away": "الخلود",
    "venue": "ميدان تمويل الأولى (الأحساء)",
    "venueEn": "Maydan Tamweel Al-Oula (Al Fateh Stadium), Al Ahsa",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    1,
+    2
+   ],
    "changes": []
   },
   {

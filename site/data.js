@@ -5174,8 +5174,11 @@ window.LEAGUE_DATA = {
      "home": "العدالة",
      "away": "هجر",
      "venue": "ملعب مدينة الأمير عبدالله بن جلوي الرياضية (الأحساء)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      3,
+      1
+     ],
      "weather": {
       "t": 23,
       "c": "clear",
@@ -5196,7 +5199,8 @@ window.LEAGUE_DATA = {
        ],
        "src": "al-kas.com/163506 · al-madina.com/ampArticle/1000918 (original schedule, Aug 2026)"
       }
-     ]
+     ],
+     "svc": true
     },
     {
      "id": "l15",

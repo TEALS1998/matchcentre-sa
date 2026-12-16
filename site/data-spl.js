@@ -6581,15 +6581,19 @@ window.LEAGUE_DATA = {
      "home": "الفتح",
      "away": "الخلود",
      "venue": "ميدان تمويل الأولى (الأحساء)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      1,
+      2
+     ],
      "roundExact": true,
      "weather": {
       "t": 23,
       "c": "clear",
       "src": "forecast",
       "at": "2026-12-16"
-     }
+     },
+     "svc": true
     },
     {
      "id": "m33146",

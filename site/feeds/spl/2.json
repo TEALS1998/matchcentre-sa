@@ -439,8 +439,11 @@
    "away": "النصر",
    "venue": "مدينة المجمعة الرياضية (المجمعة)",
    "venueEn": "Al Majmaah Sports City Stadium",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    2,
+    4
+   ],
    "changes": [
     {
      "field": "time",

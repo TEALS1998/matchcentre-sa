@@ -6629,8 +6629,11 @@ window.LEAGUE_DATA = {
      "home": "الفيحاء",
      "away": "النصر",
      "venue": "مدينة المجمعة الرياضية (المجمعة)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      2,
+      4
+     ],
      "roundExact": true,
      "changes": [
       {
@@ -6651,7 +6654,8 @@ window.LEAGUE_DATA = {
       "c": "cloud",
       "src": "forecast",
       "at": "2026-12-16"
-     }
+     },
+     "svc": true
     },
     {
      "id": "m33145",

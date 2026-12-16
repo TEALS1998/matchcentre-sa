@@ -5076,15 +5076,19 @@ window.LEAGUE_DATA = {
      "home": "الأنوار",
      "away": "الجبلين",
      "venue": "ملعب نادي الأنوار (حوطة بني تميم)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      3,
+      2
+     ],
      "weather": {
       "t": 26,
       "c": "partly",
       "src": "forecast",
       "at": "2026-12-16"
      },
-     "roundExact": true
+     "roundExact": true,
+     "svc": true
     },
     {
      "id": "m33609",

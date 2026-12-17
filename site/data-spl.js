@@ -6691,8 +6691,11 @@ window.LEAGUE_DATA = {
      "home": "الهلال",
      "away": "أبها",
      "venue": "المملكة أرينا (الرياض)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      1,
+      0
+     ],
      "roundExact": true,
      "changes": [
       {
@@ -6713,7 +6716,8 @@ window.LEAGUE_DATA = {
       "c": "cloud",
       "src": "forecast",
       "at": "2026-12-17"
-     }
+     },
+     "svc": true
     },
     {
      "id": "m33144",

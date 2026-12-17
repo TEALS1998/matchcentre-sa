@@ -407,8 +407,11 @@
    "away": "أبها",
    "venue": "المملكة أرينا (الرياض)",
    "venueEn": "Kingdom Arena, Riyadh",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    1,
+    0
+   ],
    "changes": [
     {
      "field": "time",

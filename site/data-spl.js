@@ -7236,47 +7236,6 @@ window.LEAGUE_DATA = {
      }
     },
     {
-     "id": "m33224",
-     "saffId": "33224",
-     "comp": "league",
-     "round": 25,
-     "date": "2027-04-08",
-     "time": "21:00",
-     "home": "القادسية",
-     "away": "الخلود",
-     "venue": "استاد الأمير محمد بن فهد (الدمام)",
-     "status": "upcoming",
-     "score": null,
-     "roundExact": true,
-     "orig": "2027-04-08",
-     "changes": [
-      {
-       "field": "date",
-       "from": [
-        "Thu 8 Apr 2027 21:00",
-        "الخميس 8 أبريل 21:00"
-       ],
-       "to": [
-        "Sat 2 Jan 2027 20:30",
-        "السبت 2 يناير 20:30"
-       ],
-       "at": "2026-12-10"
-      },
-      {
-       "field": "time",
-       "from": [
-        "Sat 2 Jan 2027 20:30",
-        "السبت 2 يناير 20:30"
-       ],
-       "to": [
-        "Sat 2 Jan 2027 19:30",
-        "السبت 2 يناير 19:30"
-       ],
-       "at": "2026-12-14"
-      }
-     ]
-    },
-    {
      "id": "m33154",
      "saffId": "33154",
      "comp": "league",
@@ -7817,35 +7776,6 @@ window.LEAGUE_DATA = {
       "src": "typical",
       "at": "2026-11-25"
      }
-    },
-    {
-     "id": "m33291",
-     "saffId": "33291",
-     "comp": "league",
-     "round": 32,
-     "date": "2027-05-20",
-     "time": "21:00",
-     "home": "التعاون",
-     "away": "نيوم",
-     "venue": "ملعب نادي التعاون (بريدة)",
-     "status": "upcoming",
-     "score": null,
-     "roundExact": true,
-     "orig": "2027-05-20",
-     "changes": [
-      {
-       "field": "date",
-       "from": [
-        "Thu 20 May 2027 21:00",
-        "الخميس 20 مايو 21:00"
-       ],
-       "to": [
-        "Fri 15 Jan 2027 15:40",
-        "الجمعة 15 يناير 15:40"
-       ],
-       "at": "2026-12-10"
-      }
-     ]
     },
     {
      "id": "m33170",
@@ -9166,6 +9096,53 @@ window.LEAGUE_DATA = {
      }
     },
     {
+     "id": "m33224",
+     "saffId": "33224",
+     "comp": "league",
+     "round": 25,
+     "date": "2027-04-08",
+     "time": "21:00",
+     "home": "القادسية",
+     "away": "الخلود",
+     "venue": "استاد الأمير محمد بن فهد (الدمام)",
+     "status": "upcoming",
+     "score": null,
+     "roundExact": true,
+     "orig": "2027-04-08",
+     "changes": [
+      {
+       "field": "date",
+       "from": [
+        "Thu 8 Apr 2027 21:00",
+        "الخميس 8 أبريل 21:00"
+       ],
+       "to": [
+        "Sat 2 Jan 2027 20:30",
+        "السبت 2 يناير 20:30"
+       ],
+       "at": "2026-12-10"
+      },
+      {
+       "field": "time",
+       "from": [
+        "Sat 2 Jan 2027 20:30",
+        "السبت 2 يناير 20:30"
+       ],
+       "to": [
+        "Sat 2 Jan 2027 19:30",
+        "السبت 2 يناير 19:30"
+       ],
+       "at": "2026-12-14"
+      }
+     ],
+     "weather": {
+      "t": 23,
+      "c": "clear",
+      "src": "typical",
+      "at": "2026-12-17"
+     }
+    },
+    {
      "id": "m33220",
      "saffId": "33220",
      "comp": "league",
@@ -10403,6 +10380,41 @@ window.LEAGUE_DATA = {
       "c": "partly",
       "src": "typical",
       "at": "2026-11-25"
+     }
+    },
+    {
+     "id": "m33291",
+     "saffId": "33291",
+     "comp": "league",
+     "round": 32,
+     "date": "2027-05-20",
+     "time": "21:00",
+     "home": "التعاون",
+     "away": "نيوم",
+     "venue": "ملعب نادي التعاون (بريدة)",
+     "status": "upcoming",
+     "score": null,
+     "roundExact": true,
+     "orig": "2027-05-20",
+     "changes": [
+      {
+       "field": "date",
+       "from": [
+        "Thu 20 May 2027 21:00",
+        "الخميس 20 مايو 21:00"
+       ],
+       "to": [
+        "Fri 15 Jan 2027 15:40",
+        "الجمعة 15 يناير 15:40"
+       ],
+       "at": "2026-12-10"
+      }
+     ],
+     "weather": {
+      "t": 33,
+      "c": "partly",
+      "src": "typical",
+      "at": "2026-12-17"
      }
     },
     {

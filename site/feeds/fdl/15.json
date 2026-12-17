@@ -332,39 +332,6 @@
    "changes": []
   },
   {
-   "id": "l19",
-   "comp": "league",
-   "round": 19,
-   "date": "2027-01-04",
-   "time": "15:50",
-   "home": "العلا",
-   "away": "الأنوار",
-   "venue": "استاد الأمير محمد بن عبدالعزيز (المدينة المنورة)",
-   "venueEn": "Prince Mohammed bin Abdulaziz Stadium, Madinah",
-   "status": "upcoming",
-   "score": null,
-   "changes": [
-    {
-     "field": "date",
-     "from": "الاثنين 4 يناير",
-     "to": "لم يُحدد",
-     "at": "2026-11-22"
-    },
-    {
-     "field": "status",
-     "from": "الاثنين 4 يناير 15:50",
-     "to": "مؤجلة · لم يُحدد الموعد الجديد",
-     "at": "2026-11-22"
-    },
-    {
-     "field": "status",
-     "from": "مؤجلة",
-     "to": "عادت للجدول: الاثنين 4 يناير 15:50",
-     "at": "2026-12-10"
-    }
-   ]
-  },
-  {
    "id": "m33637",
    "comp": "league",
    "round": 18,

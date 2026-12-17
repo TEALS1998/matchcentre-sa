@@ -305,25 +305,11 @@ DESCRIPTION:كأس السوبر السعودي · نصف النهائي\n
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:m33224-spl@match-centre
-DTSTAMP:20261217T000000Z
-SEQUENCE:2
-DTSTART:20270102T163000Z
-DTEND:20270102T183000Z
-SUMMARY:القادسية × الخلود
-LOCATION:استاد الأمير محمد بن فهد (الدمام)
-DESCRIPTION:دوري روشن · الجولة 25\nضد الخلود · ع
- لى أرضنا\nتعديل 2026-12-10: الخميس 8 أبريل 21:00 
- ← السبت 2 يناير 20:30\nتعديل 2026-12-14: السبت 2 
- يناير 20:30 ← السبت 2 يناير 19:30
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:m33154-spl@match-centre
 DTSTAMP:20261217T000000Z
 SEQUENCE:0
-DTSTART:20270102T173000Z
-DTEND:20270102T193000Z
+DTSTART:20270102T163000Z
+DTEND:20270102T183000Z
 SUMMARY:القادسية × الخليج
 LOCATION:استاد الأمير محمد بن فهد (الدمام)
 DESCRIPTION:دوري روشن · الجولة 17\nضد الخليج · ع
@@ -453,6 +439,20 @@ SUMMARY:الاتفاق × القادسية
 LOCATION:ملعب نادي الاتفاق (الدمام)
 DESCRIPTION:دوري روشن · الجولة 24\nضد الاتفاق · 
  خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:m33224-spl@match-centre
+DTSTAMP:20261217T000000Z
+SEQUENCE:2
+DTSTART:20270408T180000Z
+DTEND:20270408T200000Z
+SUMMARY:القادسية × الخلود
+LOCATION:استاد الأمير محمد بن فهد (الدمام)
+DESCRIPTION:دوري روشن · الجولة 25\nضد الخلود · ع
+ لى أرضنا\nتعديل 2026-12-10: الخميس 8 أبريل 21:00 
+ ← السبت 2 يناير 20:30\nتعديل 2026-12-14: السبت 2 
+ يناير 20:30 ← السبت 2 يناير 19:30
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

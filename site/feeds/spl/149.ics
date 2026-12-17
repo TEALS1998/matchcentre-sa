@@ -267,19 +267,6 @@ DESCRIPTION:كأس خادم الحرمين الشريفين · دور ا
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:m33291-spl@match-centre
-DTSTAMP:20261217T000000Z
-SEQUENCE:1
-DTSTART:20270115T124000Z
-DTEND:20270115T144000Z
-SUMMARY:التعاون × نيوم
-LOCATION:ملعب نادي التعاون (بريدة)
-DESCRIPTION:دوري روشن · الجولة 32\nضد التعاون · 
- خارج أرضنا\nتعديل 2026-12-10: الخميس 20 مايو 21:
- 00 ← الجمعة 15 يناير 15:40
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:m33174-spl@match-centre
 DTSTAMP:20261217T000000Z
 SEQUENCE:0
@@ -442,6 +429,19 @@ SUMMARY:الخلود × نيوم
 LOCATION:ملعب نادي الحزم (الرس)
 DESCRIPTION:دوري روشن · الجولة 31\nضد الخلود · خ
  ارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:m33291-spl@match-centre
+DTSTAMP:20261217T000000Z
+SEQUENCE:1
+DTSTART:20270520T180000Z
+DTEND:20270520T200000Z
+SUMMARY:التعاون × نيوم
+LOCATION:ملعب نادي التعاون (بريدة)
+DESCRIPTION:دوري روشن · الجولة 32\nضد التعاون · 
+ خارج أرضنا\nتعديل 2026-12-10: الخميس 20 مايو 21:
+ 00 ← الجمعة 15 يناير 15:40
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

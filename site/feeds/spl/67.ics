@@ -251,20 +251,6 @@ DESCRIPTION:دوري روشن · الجولة 17\nضد الحزم · عل
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:m33224-spl@match-centre
-DTSTAMP:20261217T000000Z
-SEQUENCE:2
-DTSTART:20270102T163000Z
-DTEND:20270102T183000Z
-SUMMARY:القادسية × الخلود
-LOCATION:استاد الأمير محمد بن فهد (الدمام)
-DESCRIPTION:دوري روشن · الجولة 25\nضد القادسية 
- · خارج أرضنا\nتعديل 2026-12-10: الخميس 8 أبريل
-  21:00 ← السبت 2 يناير 20:30\nتعديل 2026-12-14: الس
- بت 2 يناير 20:30 ← السبت 2 يناير 19:30
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:m33162-spl@match-centre
 DTSTAMP:20261217T000000Z
 SEQUENCE:0
@@ -360,6 +346,20 @@ SUMMARY:الخلود × الرياض
 LOCATION:ملعب نادي الحزم (الرس)
 DESCRIPTION:دوري روشن · الجولة 24\nضد الرياض · ع
  لى أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:m33224-spl@match-centre
+DTSTAMP:20261217T000000Z
+SEQUENCE:2
+DTSTART:20270408T180000Z
+DTEND:20270408T200000Z
+SUMMARY:القادسية × الخلود
+LOCATION:استاد الأمير محمد بن فهد (الدمام)
+DESCRIPTION:دوري روشن · الجولة 25\nضد القادسية 
+ · خارج أرضنا\nتعديل 2026-12-10: الخميس 8 أبريل
+  21:00 ← السبت 2 يناير 20:30\nتعديل 2026-12-14: الس
+ بت 2 يناير 20:30 ← السبت 2 يناير 19:30
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

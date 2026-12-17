@@ -349,19 +349,6 @@ DESCRIPTION:دوري روشن · الجولة 19\nضد الخلود · ع
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:m33291-spl@match-centre
-DTSTAMP:20261217T000000Z
-SEQUENCE:1
-DTSTART:20270115T124000Z
-DTEND:20270115T144000Z
-SUMMARY:التعاون × نيوم
-LOCATION:ملعب نادي التعاون (بريدة)
-DESCRIPTION:دوري روشن · الجولة 32\nضد نيوم · على
-  أرضنا\nتعديل 2026-12-10: الخميس 20 مايو 21:00 ← 
- الجمعة 15 يناير 15:40
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:m33177-spl@match-centre
 DTSTAMP:20261217T000000Z
 SEQUENCE:0
@@ -506,6 +493,19 @@ LOCATION:استاد مدينة الأمير سلطان بن عبدالع
  زيز الرياضية (أبها)
 DESCRIPTION:دوري روشن · الجولة 31\nضد أبها · خار
  ج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:m33291-spl@match-centre
+DTSTAMP:20261217T000000Z
+SEQUENCE:1
+DTSTART:20270520T180000Z
+DTEND:20270520T200000Z
+SUMMARY:التعاون × نيوم
+LOCATION:ملعب نادي التعاون (بريدة)
+DESCRIPTION:دوري روشن · الجولة 32\nضد نيوم · على
+  أرضنا\nتعديل 2026-12-10: الخميس 20 مايو 21:00 ← 
+ الجمعة 15 يناير 15:40
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

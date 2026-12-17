@@ -232,19 +232,6 @@ DESCRIPTION:دوري الأولى · الجولة 17\nضد العدالة
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:mL49278-fdl@match-centre
-DTSTAMP:20261217T000000Z
-SEQUENCE:0
-DTSTART:20270103T153000Z
-DTEND:20270103T173000Z
-SUMMARY:الوحدة × الزلفي
-LOCATION:استاد مدينة الملك عبدالعزيز الرياض
- ية (مكة المكرمة)
-DESCRIPTION:دوري الأولى · الجولة 19\nضد الوحدة 
- · خارج أرضنا
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:m33638-fdl@match-centre
 DTSTAMP:20261217T000000Z
 SEQUENCE:0

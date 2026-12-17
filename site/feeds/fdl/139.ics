@@ -228,19 +228,6 @@ DESCRIPTION:دوري الأولى · الجولة 18\nضد الزلفي
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:mL48883-fdl@match-centre
-DTSTAMP:20261217T000000Z
-SEQUENCE:0
-DTSTART:20270105T144500Z
-DTEND:20270105T164500Z
-SUMMARY:الجيل × العدالة
-LOCATION:ملعب مدينة الأمير عبدالله بن جلوي ا
- لرياضية (الأحساء)
-DESCRIPTION:دوري الأولى · الجولة 19\nضد العدالة
-  · على أرضنا
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:m33550-fdl@match-centre
 DTSTAMP:20261217T000000Z
 SEQUENCE:2

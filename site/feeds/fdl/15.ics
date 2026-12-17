@@ -230,23 +230,6 @@ DESCRIPTION:دوري الأولى · الجولة 17\nضد الرائد
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:l19-fdl@match-centre
-DTSTAMP:20261217T000000Z
-SEQUENCE:3
-DTSTART:20270104T125000Z
-DTEND:20270104T145000Z
-SUMMARY:العلا × الأنوار
-LOCATION:استاد الأمير محمد بن عبدالعزيز (الم
- دينة المنورة)
-DESCRIPTION:دوري الأولى · الجولة 19\nضد العلا · 
- خارج أرضنا\nتعديل 2026-11-22: الاثنين 4 يناير 
- ← لم يُحدد\nتعديل 2026-11-22: الاثنين 4 يناير 
- 15:50 ← مؤجلة · لم يُحدد الموعد الجديد\nتع
- ديل 2026-12-10: مؤجلة ← عادت للجدول: الاثنين 
- 4 يناير 15:50
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:m33637-fdl@match-centre
 DTSTAMP:20261217T000000Z
 SEQUENCE:0

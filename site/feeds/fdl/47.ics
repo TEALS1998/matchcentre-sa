@@ -239,19 +239,6 @@ DESCRIPTION:دوري الأولى · الجولة 17\nضد الجيل ·
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:mL48876-fdl@match-centre
-DTSTAMP:20261217T000000Z
-SEQUENCE:0
-DTSTART:20270103T123000Z
-DTEND:20270103T143000Z
-SUMMARY:الطائي × العدالة
-LOCATION:استاد الأمير عبدالعزيز بن مساعد بن 
- جلوي (حائل)
-DESCRIPTION:دوري الأولى · الجولة 19\nضد العدالة
-  · على أرضنا
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:m33636-fdl@match-centre
 DTSTAMP:20261217T000000Z
 SEQUENCE:0

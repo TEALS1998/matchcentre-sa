@@ -6667,15 +6667,19 @@ window.LEAGUE_DATA = {
      "home": "الرياض",
      "away": "الاتحاد",
      "venue": "مدينة الأمير فيصل بن فهد الرياضية (الرياض)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      0,
+      2
+     ],
      "roundExact": true,
      "weather": {
       "t": 24,
       "c": "partly",
       "src": "forecast",
       "at": "2026-12-17"
-     }
+     },
+     "svc": true
     },
     {
      "id": "m33143",

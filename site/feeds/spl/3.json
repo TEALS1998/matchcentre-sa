@@ -305,8 +305,11 @@
    "away": "الاتحاد",
    "venue": "مدينة الأمير فيصل بن فهد الرياضية (الرياض)",
    "venueEn": "Prince Faisal bin Fahd Sports City, Riyadh",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    0,
+    2
+   ],
    "changes": []
   },
   {

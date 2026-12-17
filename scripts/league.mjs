@@ -366,6 +366,11 @@ export async function readService(D, teamOf) {
     rows.push([t, x.rank, x.points, x.played, x.won, x.drawn, x.lost, x.goals_for, x.goals_against]);
   }
   rows.sort((a, b) => a[1] - b[1]);
+  // On 17 Dec 2026 the service listed some clubs twice (23 rows for 18 clubs, the copies taking positions of
+  // their own). Keep each club once, in the service's order, and number the positions again from 1.
+  for (let i = rows.length - 1; i >= 0; i--) if (rows.slice(0, i).some((r) => r[0] === rows[i][0])) rows.splice(i, 1);
+  if (rows.length !== d.standings?.[0]?.rows?.length) log(`SAFF service: table had repeated clubs; kept ${rows.length} rows`);
+  rows.forEach((r, i) => { r[1] = i + 1; });
   const seen = new Set(), fixtures = [];
   let played = 0;
   for (const m of [...(d.previous || []), ...(d.upcoming || []), ...(d.records || [])]) {

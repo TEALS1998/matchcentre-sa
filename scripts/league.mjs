@@ -428,6 +428,20 @@ async function main() {
     // A score the service itself put on the board can be corrected by the service: on 11 Dec 2026 it showed
     // 0*0 as "previous" for three matches more than two hours after kick-off and only later the real results
     // (AlUla 5-0 Al Jeel, Al Anwar 2-1 Al Akhdoud, Hajer 0-1 Al Orobah). Such scores are marked svc.
+    // The service sometimes names the wrong club in a fixture (17 Dec 2026: Al Qadsiah v Al Kholood in round 17,
+    // where Al Kholood already plays Al Hazem that round and the fixture is Al Qadsiah v Al Khaleej). Taken as it
+    // was, such a fixture moved the real Al Qadsiah v Al Kholood from round 25 to 2 January, and an earlier one
+    // added a First Division round 19 with Al Adalah twice. So a fixture is skipped, and logged, when a club
+    // appears twice in the same round of the service, or when it would move a board match into another round
+    // (a league pairing keeps its round for the whole season; only its date can change).
+    const seenInRound = new Map();
+    for (const f of api.fixtures) if (f.round) for (const t of [f.home, f.away]) { const k = f.round + "|" + t; seenInRound.set(k, (seenInRound.get(k) || 0) + 1); }
+    api.fixtures = api.fixtures.filter((f) => {
+      if (f.round && [f.home, f.away].some((t) => seenInRound.get(f.round + "|" + t) > 1)) { log(`SAFF service: skipped round ${f.round} ${f.home} v ${f.away} (a club appears twice in that round there)`); return false; }
+      const y = S.matches.find((m) => m.home === f.home && m.away === f.away && (m.comp || "league") === "league");
+      if (y && f.round && y.round && y.roundExact && y.round !== f.round) { log(`SAFF service: skipped ${f.home} v ${f.away}: round ${f.round} there, round ${y.round} on the board`); return false; }
+      return true;
+    });
     let differ = 0;
     for (const f of api.fixtures) {
       const x = S.matches.find((m) => m.home === f.home && m.away === f.away && (m.comp || "league") === "league" && m.status === "played");

@@ -1374,7 +1374,7 @@ window.LEAGUE_DATA = {
    ],
    "totalRounds": 34,
    "firstHalfRounds": 17,
-   "currentRound": 15,
+   "currentRound": 16,
    "zones": {
     "champion": 1,
     "relegation": 3
@@ -7240,8 +7240,8 @@ window.LEAGUE_DATA = {
      "saffId": "33224",
      "comp": "league",
      "round": 25,
-     "date": "2027-01-02",
-     "time": "19:30",
+     "date": "2027-04-08",
+     "time": "21:00",
      "home": "القادسية",
      "away": "الخلود",
      "venue": "استاد الأمير محمد بن فهد (الدمام)",
@@ -7274,13 +7274,7 @@ window.LEAGUE_DATA = {
        ],
        "at": "2026-12-14"
       }
-     ],
-     "weather": {
-      "t": 18,
-      "c": "clear",
-      "src": "typical",
-      "at": "2026-12-14"
-     }
+     ]
     },
     {
      "id": "m33154",
@@ -7288,7 +7282,7 @@ window.LEAGUE_DATA = {
      "comp": "league",
      "round": 17,
      "date": "2027-01-02",
-     "time": "20:30",
+     "time": "19:30",
      "home": "القادسية",
      "away": "الخليج",
      "venue": "استاد الأمير محمد بن فهد (الدمام)",
@@ -7829,8 +7823,8 @@ window.LEAGUE_DATA = {
      "saffId": "33291",
      "comp": "league",
      "round": 32,
-     "date": "2027-01-15",
-     "time": "15:40",
+     "date": "2027-05-20",
+     "time": "21:00",
      "home": "التعاون",
      "away": "نيوم",
      "venue": "ملعب نادي التعاون (بريدة)",
@@ -7851,13 +7845,7 @@ window.LEAGUE_DATA = {
        ],
        "at": "2026-12-10"
       }
-     ],
-     "weather": {
-      "t": 16,
-      "c": "sun",
-      "src": "typical",
-      "at": "2026-12-10"
-     }
+     ]
     },
     {
      "id": "m33170",

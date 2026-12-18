@@ -431,8 +431,11 @@
    "away": "الفيصلي",
    "venue": "ملعب نادي التعاون (بريدة)",
    "venueEn": "Al Taawoun Club Stadium, Buraydah",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    2,
+    0
+   ],
    "changes": [
     {
      "field": "time",

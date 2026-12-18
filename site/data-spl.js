@@ -6753,8 +6753,11 @@ window.LEAGUE_DATA = {
      "home": "التعاون",
      "away": "الفيصلي",
      "venue": "ملعب نادي التعاون (بريدة)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      2,
+      0
+     ],
      "roundExact": true,
      "changes": [
       {
@@ -6775,7 +6778,8 @@ window.LEAGUE_DATA = {
       "c": "partly",
       "src": "forecast",
       "at": "2026-12-18"
-     }
+     },
+     "svc": true
     },
     {
      "id": "super-2026-12-19-AlQadsia",

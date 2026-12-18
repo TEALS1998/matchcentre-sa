@@ -1,7 +1,7 @@
 /* Saudi Pro League (دوري روشن) match centre data: every club's fixtures, the table, venues and weather.
    Updated by scripts/league.mjs (LEAGUE=spl) from the SAFF website, championship 415. Same rules as data.js. */
 window.LEAGUE_DATA = {
- "lastChecked": "2026-12-18",
+ "lastChecked": "2026-12-19",
  "source": "https://www.saff.com.sa/championship.php?id=415",
  "current": "2026/27",
  "teams": {
@@ -6797,7 +6797,7 @@ window.LEAGUE_DATA = {
       "t": 12,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-18"
+      "at": "2026-12-19"
      }
     },
     {
@@ -6814,9 +6814,9 @@ window.LEAGUE_DATA = {
      "src": "SAFF Saudi Super Cup page (saff.com.sa/championship.php?id=455), checked 2 Dec 2026",
      "weather": {
       "t": 13,
-      "c": "partly",
+      "c": "cloud",
       "src": "forecast",
-      "at": "2026-12-18"
+      "at": "2026-12-19"
      }
     },
     {
@@ -6836,7 +6836,7 @@ window.LEAGUE_DATA = {
       "t": 15,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-18"
+      "at": "2026-12-19"
      },
      "changes": [
       {
@@ -6953,10 +6953,10 @@ window.LEAGUE_DATA = {
       }
      ],
      "weather": {
-      "t": 28,
+      "t": 27,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-18"
+      "at": "2026-12-19"
      }
     },
     {
@@ -7002,10 +7002,10 @@ window.LEAGUE_DATA = {
       "مباراة الجولة 3 تأجلت، والاتحاد يدرجها الآن في 27 ديسمبر"
      ],
      "weather": {
-      "t": 18,
+      "t": 17,
       "c": "partly",
       "src": "forecast",
-      "at": "2026-12-18"
+      "at": "2026-12-19"
      }
     },
     {
@@ -7022,10 +7022,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 18,
-      "c": "cloud",
+      "t": 19,
+      "c": "sun",
       "src": "forecast",
-      "at": "2026-12-18"
+      "at": "2026-12-19"
      }
     },
     {
@@ -7042,10 +7042,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 12,
-      "c": "rain",
+      "t": 16,
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-12-18"
+      "at": "2026-12-19"
      }
     },
     {
@@ -7077,9 +7077,9 @@ window.LEAGUE_DATA = {
      ],
      "weather": {
       "t": 25,
-      "c": "partly",
+      "c": "cloud",
       "src": "forecast",
-      "at": "2026-12-18"
+      "at": "2026-12-19"
      }
     },
     {
@@ -7096,10 +7096,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 18,
-      "c": "rain",
+      "t": 19,
+      "c": "sun",
       "src": "forecast",
-      "at": "2026-12-18"
+      "at": "2026-12-19"
      }
     },
     {
@@ -7119,7 +7119,7 @@ window.LEAGUE_DATA = {
       "t": 19,
       "c": "sun",
       "src": "forecast",
-      "at": "2026-12-18"
+      "at": "2026-12-19"
      }
     },
     {
@@ -7150,10 +7150,10 @@ window.LEAGUE_DATA = {
       }
      ],
      "weather": {
-      "t": 18,
+      "t": 17,
       "c": "cloud",
       "src": "forecast",
-      "at": "2026-12-18"
+      "at": "2026-12-19"
      }
     },
     {
@@ -7170,10 +7170,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 24,
-      "c": "sun",
-      "src": "typical",
-      "at": "2026-11-25"
+      "t": 26,
+      "c": "cloud",
+      "src": "forecast",
+      "at": "2026-12-19"
      }
     },
     {
@@ -7190,10 +7190,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 24,
-      "c": "clear",
-      "src": "typical",
-      "at": "2026-11-25"
+      "t": 23,
+      "c": "cloud",
+      "src": "forecast",
+      "at": "2026-12-19"
      }
     },
     {
@@ -7210,10 +7210,10 @@ window.LEAGUE_DATA = {
      "score": null,
      "roundExact": true,
      "weather": {
-      "t": 18,
-      "c": "clear",
-      "src": "typical",
-      "at": "2026-11-25"
+      "t": 19,
+      "c": "cloud",
+      "src": "forecast",
+      "at": "2026-12-19"
      }
     },
     {

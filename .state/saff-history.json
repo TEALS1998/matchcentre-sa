@@ -1,5 +1,23 @@
 [
  {
+  "at": "2026-12-18T15:27:15.523Z",
+  "fp": "3d759fae7869a99a",
+  "back": false,
+  "changes": [
+   "home: status 0 → 200",
+   "home: title \"\" → \"الاتحاد السعودي لكرة القدم\"",
+   "home: scripts 0 → 1"
+  ],
+  "found": {
+   "hosts": [],
+   "paths": [],
+   "api": [],
+   "scripts": [
+    "https://www.saff.com.sa/assets/index-BSM0xwCb.js"
+   ]
+  }
+ },
+ {
   "at": "2026-12-18T15:23:18.261Z",
   "fp": "5ab8b5d77d19c13a",
   "back": false,
@@ -2448,24 +2466,6 @@
    ],
    "scripts": [
     "https://www.saff.com.sa/assets/index-C8ZdaNyR.js"
-   ]
-  }
- },
- {
-  "at": "2026-12-10T20:04:52.927Z",
-  "fp": "46fac95b26e70d38",
-  "back": false,
-  "changes": [
-   "en/fdl/spl: status 0 → 200",
-   "en/fdl/spl: title \"\" → \"الاتحاد السعودي لكرة القدم\"",
-   "en/fdl/spl: scripts 0 → 1"
-  ],
-  "found": {
-   "hosts": [],
-   "paths": [],
-   "api": [],
-   "scripts": [
-    "https://www.saff.com.sa/assets/index-zlpvv7nn.js"
    ]
   }
  }

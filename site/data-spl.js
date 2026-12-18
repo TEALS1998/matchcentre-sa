@@ -6729,15 +6729,19 @@ window.LEAGUE_DATA = {
      "home": "الخليج",
      "away": "الدرعية",
      "venue": "استاد الأمير محمد بن فهد (الدمام)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      1,
+      5
+     ],
      "roundExact": true,
      "weather": {
       "t": 21,
       "c": "sun",
       "src": "forecast",
       "at": "2026-12-18"
-     }
+     },
+     "svc": true
     },
     {
      "id": "m33147",
@@ -10964,7 +10968,6 @@ window.LEAGUE_DATA = {
  "saff": {
   "down": false,
   "back": "2026-12-15T22:38:05.697Z",
-  "since": "2026-12-15T16:10:03.065Z",
-  "failing": "2026-12-18T15:22:34.148Z"
+  "since": "2026-12-15T16:10:03.065Z"
  }
 };

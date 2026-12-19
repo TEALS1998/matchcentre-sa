@@ -1,6 +1,6 @@
 {
- "fp": "36749b36337c2268",
- "at": "2026-12-19T12:32:25.165Z",
+ "fp": "3d759fae7869a99a",
+ "at": "2026-12-19T12:36:25.396Z",
  "pages": {
   "home": {
    "status": 200,
@@ -31,16 +31,18 @@
    ]
   },
   "fdl": {
-   "status": 0,
-   "err": "timeout",
+   "status": 200,
+   "err": null,
    "url": "https://www.saff.com.sa/championship.php?id=416",
-   "title": "",
+   "title": "الاتحاد السعودي لكرة القدم",
    "refresh": null,
-   "text": 0,
+   "text": 26,
    "tables": 0,
    "keyLinks": 0,
-   "scripts": 0,
-   "scriptUrls": []
+   "scripts": 1,
+   "scriptUrls": [
+    "https://www.saff.com.sa/assets/index-BSM0xwCb.js"
+   ]
   },
   "spl": {
    "status": 200,

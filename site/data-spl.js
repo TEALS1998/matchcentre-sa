@@ -7177,6 +7177,40 @@ window.LEAGUE_DATA = {
      }
     },
     {
+     "id": "m33154",
+     "saffId": "33154",
+     "comp": "league",
+     "round": 17,
+     "date": "2027-01-02",
+     "time": "17:30",
+     "home": "القادسية",
+     "away": "الخليج",
+     "venue": "استاد الأمير محمد بن فهد (الدمام)",
+     "status": "upcoming",
+     "score": null,
+     "roundExact": true,
+     "changes": [
+      {
+       "field": "time",
+       "from": [
+        "Sat 2 Jan 2027 19:30",
+        "السبت 2 يناير 19:30"
+       ],
+       "to": [
+        "Sat 2 Jan 2027 17:30",
+        "السبت 2 يناير 17:30"
+       ],
+       "at": "2026-12-20"
+      }
+     ],
+     "weather": {
+      "t": 20,
+      "c": "partly",
+      "src": "forecast",
+      "at": "2026-12-20"
+     }
+    },
+    {
      "id": "m33155",
      "saffId": "33155",
      "comp": "league",
@@ -7191,26 +7225,6 @@ window.LEAGUE_DATA = {
      "roundExact": true,
      "weather": {
       "t": 20,
-      "c": "cloud",
-      "src": "forecast",
-      "at": "2026-12-20"
-     }
-    },
-    {
-     "id": "m33154",
-     "saffId": "33154",
-     "comp": "league",
-     "round": 17,
-     "date": "2027-01-02",
-     "time": "19:30",
-     "home": "القادسية",
-     "away": "الخليج",
-     "venue": "استاد الأمير محمد بن فهد (الدمام)",
-     "status": "upcoming",
-     "score": null,
-     "roundExact": true,
-     "weather": {
-      "t": 18,
       "c": "cloud",
       "src": "forecast",
       "at": "2026-12-20"

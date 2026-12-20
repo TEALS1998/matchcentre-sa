@@ -354,14 +354,21 @@
    "comp": "league",
    "round": 17,
    "date": "2027-01-02",
-   "time": "19:30",
+   "time": "17:30",
    "home": "القادسية",
    "away": "الخليج",
    "venue": "استاد الأمير محمد بن فهد (الدمام)",
    "venueEn": "Prince Mohamed bin Fahd Stadium, Dammam",
    "status": "upcoming",
    "score": null,
-   "changes": []
+   "changes": [
+    {
+     "field": "time",
+     "from": "السبت 2 يناير 19:30",
+     "to": "السبت 2 يناير 17:30",
+     "at": "2026-12-20"
+    }
+   ]
   },
   {
    "id": "m33161",

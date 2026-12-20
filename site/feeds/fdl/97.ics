@@ -184,13 +184,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:m33616-fdl@match-centre
 DTSTAMP:20261220T000000Z
-SEQUENCE:0
+SEQUENCE:1
 DTSTART:20261222T121500Z
 DTEND:20261222T141500Z
 SUMMARY:الرائد × الجندل
-LOCATION:ملعب نادي الرائد (بريدة)
+LOCATION:استاد مدينة الملك عبدالله الرياضية
+  (بريدة)
 DESCRIPTION:دوري الأولى · الجولة 16\nضد الرائد 
- · خارج أرضنا
+ · خارج أرضنا\nتعديل 2026-12-20: ملعب نادي الر
+ ائد (بريدة) ← استاد مدينة الملك عبدالله 
+ الرياضية (بريدة)
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

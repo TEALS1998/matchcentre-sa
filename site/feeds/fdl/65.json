@@ -314,14 +314,21 @@
    "comp": "league",
    "round": 16,
    "date": "2026-12-21",
-   "time": "17:35",
+   "time": "15:00",
    "home": "الجيل",
    "away": "البكيرية",
    "venue": "ملعب مدينة الأمير عبدالله بن جلوي الرياضية (الأحساء)",
    "venueEn": "Prince Abdullah bin Jalawi Sports City Stadium, Al Ahsa",
    "status": "upcoming",
    "score": null,
-   "changes": []
+   "changes": [
+    {
+     "field": "time",
+     "from": "الاثنين 21 ديسمبر 17:35",
+     "to": "الاثنين 21 ديسمبر 15:00",
+     "at": "2026-12-20"
+    }
+   ]
   },
   {
    "id": "m33628",

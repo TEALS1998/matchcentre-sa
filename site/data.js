@@ -5241,6 +5241,40 @@ window.LEAGUE_DATA = {
      "svc": true
     },
     {
+     "id": "m33619",
+     "saffId": "33619",
+     "comp": "league",
+     "round": 16,
+     "date": "2026-12-21",
+     "time": "15:00",
+     "home": "الجيل",
+     "away": "البكيرية",
+     "venue": "ملعب مدينة الأمير عبدالله بن جلوي الرياضية (الأحساء)",
+     "status": "upcoming",
+     "score": null,
+     "roundExact": true,
+     "changes": [
+      {
+       "field": "time",
+       "from": [
+        "Mon 21 Dec 2026 17:35",
+        "الاثنين 21 ديسمبر 17:35"
+       ],
+       "to": [
+        "Mon 21 Dec 2026 15:00",
+        "الاثنين 21 ديسمبر 15:00"
+       ],
+       "at": "2026-12-20"
+      }
+     ],
+     "weather": {
+      "t": 18,
+      "c": "cloud",
+      "src": "forecast",
+      "at": "2026-12-20"
+     }
+    },
+    {
      "id": "m33617",
      "saffId": "33617",
      "comp": "league",
@@ -5294,26 +5328,6 @@ window.LEAGUE_DATA = {
      "roundExact": true
     },
     {
-     "id": "m33619",
-     "saffId": "33619",
-     "comp": "league",
-     "round": 16,
-     "date": "2026-12-21",
-     "time": "17:35",
-     "home": "الجيل",
-     "away": "البكيرية",
-     "venue": "ملعب مدينة الأمير عبدالله بن جلوي الرياضية (الأحساء)",
-     "status": "upcoming",
-     "score": null,
-     "weather": {
-      "t": 16,
-      "c": "cloud",
-      "src": "forecast",
-      "at": "2026-12-20"
-     },
-     "roundExact": true
-    },
-    {
      "id": "m33620",
      "saffId": "33620",
      "comp": "league",
@@ -5342,16 +5356,30 @@ window.LEAGUE_DATA = {
      "time": "15:15",
      "home": "الرائد",
      "away": "الجندل",
-     "venue": "ملعب نادي الرائد (بريدة)",
+     "venue": "استاد مدينة الملك عبدالله الرياضية (بريدة)",
      "status": "upcoming",
      "score": null,
+     "roundExact": true,
+     "changes": [
+      {
+       "field": "venue",
+       "from": [
+        "ملعب نادي الرائد (بريدة)",
+        "ملعب نادي الرائد (بريدة)"
+       ],
+       "to": [
+        "استاد مدينة الملك عبدالله الرياضية (بريدة)",
+        "استاد مدينة الملك عبدالله الرياضية (بريدة)"
+       ],
+       "at": "2026-12-20"
+      }
+     ],
      "weather": {
       "t": 19,
       "c": "partly",
       "src": "forecast",
       "at": "2026-12-20"
-     },
-     "roundExact": true
+     }
     },
     {
      "id": "m33622",

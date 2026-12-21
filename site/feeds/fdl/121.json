@@ -362,8 +362,11 @@
    "away": "الطائي",
    "venue": "استاد الأمير محمد بن عبدالعزيز (المدينة المنورة)",
    "venueEn": "Prince Mohammed bin Abdulaziz Stadium, Madinah",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    4,
+    1
+   ],
    "changes": [
     {
      "field": "date",

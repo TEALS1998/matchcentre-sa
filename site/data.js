@@ -5317,7 +5317,7 @@ window.LEAGUE_DATA = {
      "home": "العلا",
      "away": "الطائي",
      "venue": "استاد الأمير محمد بن عبدالعزيز (المدينة المنورة)",
-     "status": "upcoming",
+     "status": "played",
      "orig": "2026-12-16",
      "changes": [
       {
@@ -5333,7 +5333,12 @@ window.LEAGUE_DATA = {
       }
      ],
      "saffId": "33618",
-     "roundExact": true
+     "roundExact": true,
+     "score": [
+      4,
+      1
+     ],
+     "svc": true
     },
     {
      "id": "m33620",

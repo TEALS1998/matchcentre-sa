@@ -1178,13 +1178,13 @@ window.LEAGUE_DATA = {
      [
       "العلا",
       1,
-      43,
+      46,
+      16,
       15,
-      14,
       1,
       0,
-      41,
-      6
+      45,
+      7
      ],
      [
       "الجبلين",
@@ -1289,12 +1289,12 @@ window.LEAGUE_DATA = {
       "الطائي",
       11,
       17,
-      15,
+      16,
       5,
       2,
-      8,
-      19,
-      29
+      9,
+      20,
+      33
      ],
      [
       "الجيل",
@@ -5288,15 +5288,19 @@ window.LEAGUE_DATA = {
      "home": "العروبة",
      "away": "الوحدة",
      "venue": "ملعب نادي العروبة (الجوف)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      2,
+      2
+     ],
      "weather": {
       "t": 16,
       "c": "sun",
       "src": "forecast",
       "at": "2026-12-21"
      },
-     "roundExact": true
+     "roundExact": true,
+     "svc": true
     },
     {
      "id": "l16",

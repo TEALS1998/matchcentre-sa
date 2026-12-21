@@ -307,8 +307,11 @@
    "away": "الوحدة",
    "venue": "ملعب نادي العروبة (الجوف)",
    "venueEn": "Al Orubah Club Stadium, Sakaka",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    2,
+    2
+   ],
    "changes": []
   },
   {

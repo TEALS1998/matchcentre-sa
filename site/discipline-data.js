@@ -3,7 +3,7 @@
 window.DISCIPLINE = {
  "source": "https://saff.com.sa/api/v1/committees/13/documents",
  "parser": 5,
- "checked": "2026-12-15",
+ "checked": "2026-12-21",
  "batches": {
   "2026-11-24": 4,
   "2026-11-22": 8,
@@ -44,6 +44,74 @@ window.DISCIPLINE = {
   "2026-12-08": 2
  },
  "decisions": [
+  {
+   "no": "158/ل ض/2026",
+   "date": "2026-12-21",
+   "match": {
+    "home": "العروبة",
+    "date": "2026-12-16"
+   },
+   "person": "كليش روبن",
+   "role": "لاعب",
+   "club": "الجندل",
+   "reason": "بطاقة حمراء مباشرة لقيامه باللعب العنيف تجاه لاعب الفريق المنافس",
+   "ban": 1,
+   "fine": 0,
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
+   "kind": "league",
+   "appeal": false,
+   "out": [
+    {
+     "date": "2026-12-22",
+     "home": "الرائد",
+     "away": "الجندل",
+     "round": 16
+    }
+   ]
+  },
+  {
+   "no": "157/ل ض/2026",
+   "date": "2026-12-21",
+   "match": {
+    "home": "العروبة",
+    "date": "2026-12-16"
+   },
+   "person": "فابيو دا سيلفا",
+   "role": "لاعب",
+   "club": "الجندل",
+   "reason": "بطاقة حمراء مباشرة لقيامه بفعل عدواني تجاه حكم المباراة",
+   "ban": 4,
+   "fine": 30000,
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
+   "kind": "league",
+   "appeal": false,
+   "out": [
+    {
+     "date": "2026-12-22",
+     "home": "الرائد",
+     "away": "الجندل",
+     "round": 16
+    },
+    {
+     "date": "2026-12-28",
+     "home": "الجندل",
+     "away": "العلا",
+     "round": 17
+    },
+    {
+     "date": "2027-01-04",
+     "home": "الجندل",
+     "away": "النجمة",
+     "round": 18
+    },
+    {
+     "date": "2027-01-10",
+     "home": "الجيل",
+     "away": "الجندل",
+     "round": 8
+    }
+   ]
+  },
   {
    "no": "144/ل ض/2026",
    "date": "2026-12-14",

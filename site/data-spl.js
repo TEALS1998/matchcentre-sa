@@ -6829,8 +6829,11 @@ window.LEAGUE_DATA = {
      "home": "الرياض",
      "away": "الهلال",
      "venue": "مدينة الأمير فيصل بن فهد الرياضية (الرياض)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      0,
+      4
+     ],
      "roundExact": true,
      "weather": {
       "t": 16,
@@ -6881,7 +6884,8 @@ window.LEAGUE_DATA = {
        "src": "spl.com.sa/en/news/rsl-schedule-2026-27 (9 Nov 2026)",
        "tag": "spl-history"
       }
-     ]
+     ],
+     "svc": true
     },
     {
      "id": "m33078",

@@ -1162,7 +1162,7 @@ window.LEAGUE_DATA = {
    "firstHalfRounds": 17,
    "currentRound": 16,
    "table": {
-    "asOfRound": 15,
+    "asOfRound": 16,
     "columns": [
      "team",
      "pos",
@@ -1321,10 +1321,10 @@ window.LEAGUE_DATA = {
      [
       "الجيل",
       14,
-      12,
-      14,
+      13,
+      15,
       3,
-      3,
+      4,
       8,
       10,
       24
@@ -1365,10 +1365,10 @@ window.LEAGUE_DATA = {
      [
       "البكيرية",
       18,
-      9,
-      15,
+      10,
+      16,
       2,
-      3,
+      4,
       10,
       15,
       30

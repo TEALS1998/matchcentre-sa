@@ -1,5 +1,23 @@
 [
  {
+  "at": "2026-12-21T01:14:35.084Z",
+  "fp": "0950a68a4e38c777",
+  "back": false,
+  "changes": [
+   "en/fdl/spl/robots/sitemap: status 200 → 0 (fetch failed)",
+   "en/fdl/spl/robots/sitemap: title \"الاتحاد السعودي لكرة القدم\" → \"\"",
+   "en/fdl/spl/robots/sitemap: scripts 1 → 0"
+  ],
+  "found": {
+   "hosts": [],
+   "paths": [],
+   "api": [],
+   "scripts": [
+    "https://www.saff.com.sa/assets/index-BNy2t3ix.js"
+   ]
+  }
+ },
+ {
   "at": "2026-12-20T17:03:28.495Z",
   "fp": "69b3d111a806f938",
   "back": false,
@@ -2948,27 +2966,6 @@
     "saff.com.sa/api/v1",
     "ui-avatars.com/api/"
    ],
-   "scripts": [
-    "https://www.saff.com.sa/assets/index-CNFqZLfz.js"
-   ]
-  }
- },
- {
-  "at": "2026-12-12T17:35:15.509Z",
-  "fp": "fedb8743df8fe2af",
-  "back": false,
-  "changes": [
-   "home/en: status 200 → 0 (fetch failed)",
-   "home/en: title \"الاتحاد السعودي لكرة القدم\" → \"\"",
-   "home/en: scripts 1 → 0",
-   "fdl: status 0 → 200",
-   "fdl: title \"\" → \"الاتحاد السعودي لكرة القدم\"",
-   "fdl: scripts 0 → 1"
-  ],
-  "found": {
-   "hosts": [],
-   "paths": [],
-   "api": [],
    "scripts": [
     "https://www.saff.com.sa/assets/index-CNFqZLfz.js"
    ]

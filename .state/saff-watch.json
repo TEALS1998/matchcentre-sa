@@ -1,6 +1,6 @@
 {
- "fp": "69b3d111a806f938",
- "at": "2026-12-20T17:03:28.495Z",
+ "fp": "0950a68a4e38c777",
+ "at": "2026-12-21T01:14:35.084Z",
  "pages": {
   "home": {
    "status": 200,
@@ -17,74 +17,64 @@
    ]
   },
   "en": {
-   "status": 200,
-   "err": null,
+   "status": 0,
+   "err": "fetch failed",
    "url": "https://www.saff.com.sa/en/",
-   "title": "الاتحاد السعودي لكرة القدم",
+   "title": "",
    "refresh": null,
-   "text": 26,
+   "text": 0,
    "tables": 0,
    "keyLinks": 0,
-   "scripts": 1,
-   "scriptUrls": [
-    "https://www.saff.com.sa/assets/index-BNy2t3ix.js"
-   ]
+   "scripts": 0,
+   "scriptUrls": []
   },
   "fdl": {
-   "status": 200,
-   "err": null,
+   "status": 0,
+   "err": "fetch failed",
    "url": "https://www.saff.com.sa/championship.php?id=416",
-   "title": "الاتحاد السعودي لكرة القدم",
+   "title": "",
    "refresh": null,
-   "text": 26,
+   "text": 0,
    "tables": 0,
    "keyLinks": 0,
-   "scripts": 1,
-   "scriptUrls": [
-    "https://www.saff.com.sa/assets/index-BNy2t3ix.js"
-   ]
+   "scripts": 0,
+   "scriptUrls": []
   },
   "spl": {
-   "status": 200,
-   "err": null,
+   "status": 0,
+   "err": "fetch failed",
    "url": "https://www.saff.com.sa/championship.php?id=415",
-   "title": "الاتحاد السعودي لكرة القدم",
+   "title": "",
    "refresh": null,
-   "text": 26,
+   "text": 0,
    "tables": 0,
    "keyLinks": 0,
-   "scripts": 1,
-   "scriptUrls": [
-    "https://www.saff.com.sa/assets/index-BNy2t3ix.js"
-   ]
+   "scripts": 0,
+   "scriptUrls": []
   },
   "robots": {
-   "status": 200,
-   "err": null,
+   "status": 0,
+   "err": "fetch failed",
    "url": "https://www.saff.com.sa/robots.txt",
-   "title": "الاتحاد السعودي لكرة القدم",
+   "title": "",
    "refresh": null,
-   "text": 26,
+   "text": 0,
    "tables": 0,
    "keyLinks": 0,
-   "scripts": 1,
-   "scriptUrls": [
-    "https://www.saff.com.sa/assets/index-BNy2t3ix.js"
-   ]
+   "scripts": 0,
+   "scriptUrls": []
   },
   "sitemap": {
-   "status": 200,
-   "err": null,
+   "status": 0,
+   "err": "fetch failed",
    "url": "https://www.saff.com.sa/sitemap.xml",
-   "title": "الاتحاد السعودي لكرة القدم",
+   "title": "",
    "refresh": null,
-   "text": 26,
+   "text": 0,
    "tables": 0,
    "keyLinks": 0,
-   "scripts": 1,
-   "scriptUrls": [
-    "https://www.saff.com.sa/assets/index-BNy2t3ix.js"
-   ]
+   "scripts": 0,
+   "scriptUrls": []
   }
  }
 }

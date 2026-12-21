@@ -6897,8 +6897,11 @@ window.LEAGUE_DATA = {
      "home": "الاتحاد",
      "away": "الشباب",
      "venue": "مدينة الأمير عبدالله الفيصل الرياضية (جدة)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      4,
+      4
+     ],
      "roundExact": true,
      "changes": [
       {
@@ -6961,7 +6964,8 @@ window.LEAGUE_DATA = {
       "c": "cloud",
       "src": "forecast",
       "at": "2026-12-21"
-     }
+     },
+     "svc": true
     },
     {
      "id": "acle-2026-12-27-AlNassr",

@@ -424,8 +424,11 @@
    "away": "الشباب",
    "venue": "مدينة الأمير عبدالله الفيصل الرياضية (جدة)",
    "venueEn": "Prince Abdullah Al-Faisal Sports City, Jeddah",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    4,
+    4
+   ],
    "changes": [
     {
      "field": "date",

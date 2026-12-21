@@ -5250,8 +5250,11 @@ window.LEAGUE_DATA = {
      "home": "الجيل",
      "away": "البكيرية",
      "venue": "ملعب مدينة الأمير عبدالله بن جلوي الرياضية (الأحساء)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      2,
+      1
+     ],
      "roundExact": true,
      "changes": [
       {
@@ -5272,7 +5275,8 @@ window.LEAGUE_DATA = {
       "c": "cloud",
       "src": "forecast",
       "at": "2026-12-21"
-     }
+     },
+     "svc": true
     },
     {
      "id": "m33617",

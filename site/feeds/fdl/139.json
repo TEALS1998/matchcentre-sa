@@ -301,8 +301,11 @@
    "away": "البكيرية",
    "venue": "ملعب مدينة الأمير عبدالله بن جلوي الرياضية (الأحساء)",
    "venueEn": "Prince Abdullah bin Jalawi Sports City Stadium, Al Ahsa",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    2,
+    1
+   ],
    "changes": [
     {
      "field": "time",

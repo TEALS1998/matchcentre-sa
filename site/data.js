@@ -5412,15 +5412,19 @@ window.LEAGUE_DATA = {
      "home": "جدة",
      "away": "الأنوار",
      "venue": "ملعب نادي جدة (جدة)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      2,
+      1
+     ],
      "weather": {
       "t": 28,
       "c": "cloud",
       "src": "forecast",
       "at": "2026-12-22"
      },
-     "roundExact": true
+     "roundExact": true,
+     "svc": true
     },
     {
      "id": "m33621",

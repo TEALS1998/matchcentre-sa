@@ -313,8 +313,11 @@
    "away": "الأنوار",
    "venue": "ملعب نادي جدة (جدة)",
    "venueEn": "Jeddah Club Stadium, Jeddah",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    2,
+    1
+   ],
    "changes": []
   },
   {

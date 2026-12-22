@@ -3,7 +3,7 @@
 window.DISCIPLINE = {
  "source": "https://saff.com.sa/api/v1/committees/13/documents",
  "parser": 5,
- "checked": "2026-12-15",
+ "checked": "2026-12-22",
  "batches": {
   "2026-11-24": 4,
   "2026-11-22": 8,
@@ -44,6 +44,56 @@ window.DISCIPLINE = {
   "2026-12-08": 2
  },
  "decisions": [
+  {
+   "no": "163/ل ض/2026",
+   "date": "2026-12-22",
+   "match": {
+    "home": "الاتحاد",
+    "date": "2026-12-17"
+   },
+   "person": "محمود أحمد إبراهيم",
+   "role": "لاعب",
+   "club": "الرياض",
+   "reason": "بطاقة حمراء مباشرة لقيامه باللعب العنيف تجاه لاعب الفريق المنافس",
+   "ban": 1,
+   "fine": 10000,
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
+   "kind": "league",
+   "appeal": false,
+   "out": [
+    {
+     "date": "2026-12-21",
+     "home": "الرياض",
+     "away": "الهلال",
+     "round": 9
+    }
+   ]
+  },
+  {
+   "no": "162/ل ض/2026",
+   "date": "2026-12-22",
+   "match": {
+    "home": "الدرعية",
+    "date": "2026-12-18"
+   },
+   "person": "ماجد كنبه",
+   "role": "لاعب",
+   "club": "الخليج",
+   "reason": "بطاقة حمراء مباشرة لقيامه باللعب العنيف تجاه لاعب الفريق المنافس",
+   "ban": 1,
+   "fine": 10000,
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
+   "kind": "league",
+   "appeal": false,
+   "out": [
+    {
+     "date": "2027-01-02",
+     "home": "القادسية",
+     "away": "الخليج",
+     "round": 17
+    }
+   ]
+  },
   {
    "no": "145/ل ض/2026",
    "date": "2026-12-14",

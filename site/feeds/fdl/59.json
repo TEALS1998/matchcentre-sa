@@ -315,8 +315,11 @@
    "away": "الجندل",
    "venue": "استاد مدينة الملك عبدالله الرياضية (بريدة)",
    "venueEn": "King Abdullah Sports City Stadium, Buraydah",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    2,
+    1
+   ],
    "changes": [
     {
      "field": "venue",

@@ -5350,15 +5350,19 @@ window.LEAGUE_DATA = {
      "home": "الزلفي",
      "away": "الأخدود",
      "venue": "ملعب نادي الزلفي (الزلفي)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      3,
+      2
+     ],
      "weather": {
       "t": 19,
       "c": "sun",
       "src": "forecast",
       "at": "2026-12-22"
      },
-     "roundExact": true
+     "roundExact": true,
+     "svc": true
     },
     {
      "id": "m33616",
@@ -5370,8 +5374,11 @@ window.LEAGUE_DATA = {
      "home": "الرائد",
      "away": "الجندل",
      "venue": "استاد مدينة الملك عبدالله الرياضية (بريدة)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      2,
+      1
+     ],
      "roundExact": true,
      "changes": [
       {
@@ -5392,7 +5399,8 @@ window.LEAGUE_DATA = {
       "c": "sun",
       "src": "forecast",
       "at": "2026-12-22"
-     }
+     },
+     "svc": true
     },
     {
      "id": "m33622",

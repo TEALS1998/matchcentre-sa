@@ -353,8 +353,11 @@
    "away": "الأخدود",
    "venue": "ملعب نادي الزلفي (الزلفي)",
    "venueEn": "Al Zulfi Club Stadium",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    3,
+    2
+   ],
    "changes": []
   },
   {

@@ -327,4 +327,17 @@ DESCRIPTION:دوري الأولى · الجولة 23\nضد الجندل
  · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79601-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270223T183000Z
+DTEND:20270223T203000Z
+SUMMARY:الطائي × الوحدة
+LOCATION:استاد الأمير عبدالعزيز بن مساعد بن 
+ جلوي (حائل)
+DESCRIPTION:دوري الأولى · الجولة 24\nضد الطائي 
+ · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

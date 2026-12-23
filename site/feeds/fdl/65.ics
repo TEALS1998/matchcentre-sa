@@ -307,4 +307,16 @@ DESCRIPTION:دوري الأولى · الجولة 23\nضد الطائي
  · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79604-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270224T183000Z
+DTEND:20270224T203000Z
+SUMMARY:الزلفي × البكيرية
+LOCATION:ملعب نادي الزلفي (الزلفي)
+DESCRIPTION:دوري الأولى · الجولة 24\nضد الزلفي 
+ · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

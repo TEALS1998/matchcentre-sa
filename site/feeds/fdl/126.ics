@@ -301,4 +301,16 @@ DESCRIPTION:دوري الأولى · الجولة 23\nضد العدالة
   · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79599-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270222T183000Z
+DTEND:20270222T203000Z
+SUMMARY:ضمك × النجمة
+LOCATION:ملعب نادي ضمك (خميس مشيط)
+DESCRIPTION:دوري الأولى · الجولة 24\nضد النجمة 
+ · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

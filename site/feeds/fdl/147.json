@@ -448,6 +448,20 @@
    "status": "upcoming",
    "score": null,
    "changes": []
+  },
+  {
+   "id": "mL79603",
+   "comp": "league",
+   "round": 24,
+   "date": "2027-02-24",
+   "time": "21:30",
+   "home": "الأنوار",
+   "away": "العدالة",
+   "venue": "ملعب نادي الأنوار (حوطة بني تميم)",
+   "venueEn": "Al Anwar Club Stadium, Hotat Bani Tamim",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
   }
  ]
 }

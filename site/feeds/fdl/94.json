@@ -458,6 +458,20 @@
    "status": "upcoming",
    "score": null,
    "changes": []
+  },
+  {
+   "id": "mL79597",
+   "comp": "league",
+   "round": 24,
+   "date": "2027-02-22",
+   "time": "21:30",
+   "home": "العروبة",
+   "away": "هجر",
+   "venue": "ملعب نادي العروبة (الجوف)",
+   "venueEn": "Al Orubah Club Stadium, Sakaka",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
   }
  ]
 }

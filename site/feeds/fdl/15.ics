@@ -303,4 +303,16 @@ DESCRIPTION:دوري الأولى · الجولة 23\nضد النجمة
  · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79603-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270224T183000Z
+DTEND:20270224T203000Z
+SUMMARY:الأنوار × العدالة
+LOCATION:ملعب نادي الأنوار (حوطة بني تميم)
+DESCRIPTION:دوري الأولى · الجولة 24\nضد العدالة
+  · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

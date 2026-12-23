@@ -302,4 +302,16 @@ DESCRIPTION:دوري الأولى · الجولة 23\nضد الجيل ·
  على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79597-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270222T183000Z
+DTEND:20270222T203000Z
+SUMMARY:العروبة × هجر
+LOCATION:ملعب نادي العروبة (الجوف)
+DESCRIPTION:دوري الأولى · الجولة 24\nضد العروبة
+  · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

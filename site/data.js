@@ -5436,15 +5436,19 @@ window.LEAGUE_DATA = {
      "home": "النجمة",
      "away": "الصقر",
      "venue": "ملعب إدارة التعليم (عنيزة)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      0,
+      4
+     ],
      "weather": {
       "t": 20,
       "c": "sun",
       "src": "forecast",
       "at": "2026-12-23"
      },
-     "roundExact": true
+     "roundExact": true,
+     "svc": true
     },
     {
      "id": "m33623",

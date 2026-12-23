@@ -7978,7 +7978,8 @@ window.LEAGUE_DATA = {
       "c": "clear",
       "src": "typical",
       "at": "2026-12-24"
-     }
+     },
+     "roundExact": true
     },
     {
      "id": "mL79644",
@@ -7997,7 +7998,8 @@ window.LEAGUE_DATA = {
       "c": "clear",
       "src": "typical",
       "at": "2026-12-24"
-     }
+     },
+     "roundExact": true
     },
     {
      "id": "mL79645",
@@ -8016,7 +8018,8 @@ window.LEAGUE_DATA = {
       "c": "sun",
       "src": "typical",
       "at": "2026-12-24"
-     }
+     },
+     "roundExact": true
     },
     {
      "id": "mL79646",
@@ -8035,7 +8038,8 @@ window.LEAGUE_DATA = {
       "c": "clear",
       "src": "typical",
       "at": "2026-12-24"
-     }
+     },
+     "roundExact": true
     },
     {
      "id": "mL79647",
@@ -8054,7 +8058,8 @@ window.LEAGUE_DATA = {
       "c": "clear",
       "src": "typical",
       "at": "2026-12-24"
-     }
+     },
+     "roundExact": true
     },
     {
      "id": "mL79648",
@@ -8073,7 +8078,8 @@ window.LEAGUE_DATA = {
       "c": "partly",
       "src": "typical",
       "at": "2026-12-24"
-     }
+     },
+     "roundExact": true
     },
     {
      "id": "mL79649",
@@ -8092,7 +8098,8 @@ window.LEAGUE_DATA = {
       "c": "partly",
       "src": "typical",
       "at": "2026-12-24"
-     }
+     },
+     "roundExact": true
     },
     {
      "id": "mL79650",
@@ -8111,7 +8118,8 @@ window.LEAGUE_DATA = {
       "c": "sun",
       "src": "typical",
       "at": "2026-12-24"
-     }
+     },
+     "roundExact": true
     },
     {
      "id": "mL79651",
@@ -8130,7 +8138,8 @@ window.LEAGUE_DATA = {
       "c": "clear",
       "src": "typical",
       "at": "2026-12-24"
-     }
+     },
+     "roundExact": true
     }
    ]
   }

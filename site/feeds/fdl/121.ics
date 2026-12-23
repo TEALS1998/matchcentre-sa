@@ -331,4 +331,17 @@ DESCRIPTION:دوري الأولى · الجولة 22\nضد جدة · خا
  رج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79590-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270215T183000Z
+DTEND:20270215T203000Z
+SUMMARY:العلا × الأخدود
+LOCATION:استاد الأمير محمد بن عبدالعزيز (الم
+ دينة المنورة)
+DESCRIPTION:دوري الأولى · الجولة 23\nضد الأخدود
+  · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

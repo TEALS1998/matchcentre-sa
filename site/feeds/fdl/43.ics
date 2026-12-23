@@ -292,4 +292,16 @@ DESCRIPTION:دوري الأولى · الجولة 22\nضد الطائي
  · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79591-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270216T183000Z
+DTEND:20270216T203000Z
+SUMMARY:الرائد × الزلفي
+LOCATION:ملعب نادي الرائد (بريدة)
+DESCRIPTION:دوري الأولى · الجولة 23\nضد الرائد 
+ · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

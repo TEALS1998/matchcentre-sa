@@ -296,4 +296,16 @@ DESCRIPTION:دوري الأولى · الجولة 22\nضد الرائد
  · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79595-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270217T183000Z
+DTEND:20270217T203000Z
+SUMMARY:النجمة × الأنوار
+LOCATION:ملعب إدارة التعليم (عنيزة)
+DESCRIPTION:دوري الأولى · الجولة 23\nضد الأنوار
+  · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

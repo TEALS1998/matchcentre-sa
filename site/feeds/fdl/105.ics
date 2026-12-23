@@ -290,4 +290,17 @@ DESCRIPTION:دوري الأولى · الجولة 22\nضد العلا ·
  على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79589-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270215T183000Z
+DTEND:20270215T203000Z
+SUMMARY:الصقر × جدة
+LOCATION:استاد مدينة الملك عبدالله الرياضية
+  (بريدة)
+DESCRIPTION:دوري الأولى · الجولة 23\nضد الصقر · 
+ خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

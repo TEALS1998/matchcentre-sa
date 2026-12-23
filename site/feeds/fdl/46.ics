@@ -319,4 +319,16 @@ DESCRIPTION:دوري الأولى · الجولة 22\nضد هجر · عل
  ى أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79592-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270216T183000Z
+DTEND:20270216T203000Z
+SUMMARY:العروبة × الجبلين
+LOCATION:ملعب نادي العروبة (الجوف)
+DESCRIPTION:دوري الأولى · الجولة 23\nضد العروبة
+  · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

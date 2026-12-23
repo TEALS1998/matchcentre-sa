@@ -402,6 +402,20 @@
    "status": "upcoming",
    "score": null,
    "changes": []
+  },
+  {
+   "id": "mL79588",
+   "comp": "league",
+   "round": 23,
+   "date": "2027-02-15",
+   "time": "21:30",
+   "home": "العدالة",
+   "away": "ضمك",
+   "venue": "ملعب مدينة الأمير عبدالله بن جلوي الرياضية (الأحساء)",
+   "venueEn": "Prince Abdullah bin Jalawi Sports City Stadium, Al Ahsa",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
   }
  ]
 }

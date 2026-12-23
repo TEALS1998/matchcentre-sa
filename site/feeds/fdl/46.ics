@@ -419,4 +419,16 @@ DESCRIPTION:دوري الأولى · الجولة 30\nضد الطائي
  · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79666-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270425T163000Z
+DTEND:20270425T183000Z
+SUMMARY:الجندل × الجبلين
+LOCATION:استاد جامعة الجوف (الجوف)
+DESCRIPTION:دوري الأولى · الجولة 31\nضد الجندل 
+ · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

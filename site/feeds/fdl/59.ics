@@ -396,4 +396,16 @@ DESCRIPTION:دوري الأولى · الجولة 30\nضد العدالة
   · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79667-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270425T174500Z
+DTEND:20270425T194500Z
+SUMMARY:البكيرية × الرائد
+LOCATION:ملعب نادي البكيرية (البكيرية)
+DESCRIPTION:دوري الأولى · الجولة 31\nضد البكيري
+ ة · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

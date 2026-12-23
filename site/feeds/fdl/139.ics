@@ -396,4 +396,16 @@ DESCRIPTION:دوري الأولى · الجولة 30\nضد ضمك · عل
  ى أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79668-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270426T155000Z
+DTEND:20270426T175000Z
+SUMMARY:الأنوار × الجيل
+LOCATION:ملعب نادي الأنوار (حوطة بني تميم)
+DESCRIPTION:دوري الأولى · الجولة 31\nضد الأنوار
+  · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

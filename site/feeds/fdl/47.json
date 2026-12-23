@@ -509,6 +509,20 @@
    "status": "upcoming",
    "score": null,
    "changes": []
+  },
+  {
+   "id": "mL79662",
+   "comp": "league",
+   "round": 31,
+   "date": "2027-04-24",
+   "time": "19:20",
+   "home": "الطائي",
+   "away": "العروبة",
+   "venue": "استاد الأمير عبدالعزيز بن مساعد بن جلوي (حائل)",
+   "venueEn": "Prince Abdulaziz bin Musaed Stadium, Hail",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
   }
  ]
 }

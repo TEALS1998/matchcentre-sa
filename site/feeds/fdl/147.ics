@@ -416,4 +416,17 @@ DESCRIPTION:دوري الأولى · الجولة 30\nضد الرائد
  · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79664-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270425T155000Z
+DTEND:20270425T175000Z
+SUMMARY:العدالة × النجمة
+LOCATION:ملعب مدينة الأمير عبدالله بن جلوي ا
+ لرياضية (الأحساء)
+DESCRIPTION:دوري الأولى · الجولة 31\nضد النجمة 
+ · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

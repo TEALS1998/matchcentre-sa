@@ -429,4 +429,17 @@ DESCRIPTION:دوري الأولى · الجولة 30\nضد هجر · خا
  رج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79669-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270426T161500Z
+DTEND:20270426T181500Z
+SUMMARY:الأخدود × جدة
+LOCATION:استاد مدينة الملك فهد الرياضية (الط
+ ائف)
+DESCRIPTION:دوري الأولى · الجولة 31\nضد جدة · عل
+ ى أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

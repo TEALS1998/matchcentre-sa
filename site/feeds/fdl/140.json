@@ -473,6 +473,20 @@
    "status": "upcoming",
    "score": null,
    "changes": []
+  },
+  {
+   "id": "mL79631",
+   "comp": "league",
+   "round": 27,
+   "date": "2027-04-03",
+   "time": "20:30",
+   "home": "العلا",
+   "away": "هجر",
+   "venue": "استاد الأمير محمد بن عبدالعزيز (المدينة المنورة)",
+   "venueEn": "Prince Mohammed bin Abdulaziz Stadium, Madinah",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
   }
  ]
 }

@@ -346,4 +346,17 @@ DESCRIPTION:دوري الأولى · الجولة 26\nضد الجبلين
   · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79633-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270403T161500Z
+DTEND:20270403T181500Z
+SUMMARY:الوحدة × الرائد
+LOCATION:استاد مدينة الملك عبدالعزيز الرياض
+ ية (مكة المكرمة)
+DESCRIPTION:دوري الأولى · الجولة 27\nضد الوحدة 
+ · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

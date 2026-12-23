@@ -457,6 +457,20 @@
    "status": "upcoming",
    "score": null,
    "changes": []
+  },
+  {
+   "id": "mL79625",
+   "comp": "league",
+   "round": 27,
+   "date": "2027-04-02",
+   "time": "16:10",
+   "home": "الطائي",
+   "away": "الصقر",
+   "venue": "استاد الأمير عبدالعزيز بن مساعد بن جلوي (حائل)",
+   "venueEn": "Prince Abdulaziz bin Musaed Stadium, Hail",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
   }
  ]
 }

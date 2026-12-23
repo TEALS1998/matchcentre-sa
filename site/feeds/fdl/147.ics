@@ -366,4 +366,17 @@ DESCRIPTION:دوري الأولى · الجولة 26\nضد الجيل ·
  خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79627-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270402T153500Z
+DTEND:20270402T173500Z
+SUMMARY:العدالة × جدة
+LOCATION:ملعب مدينة الأمير عبدالله بن جلوي ا
+ لرياضية (الأحساء)
+DESCRIPTION:دوري الأولى · الجولة 27\nضد جدة · عل
+ ى أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

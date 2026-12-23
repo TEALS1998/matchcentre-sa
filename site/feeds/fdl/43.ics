@@ -341,4 +341,16 @@ DESCRIPTION:دوري الأولى · الجولة 26\nضد النجمة
  · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79626-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270402T131000Z
+DTEND:20270402T151000Z
+SUMMARY:الجندل × الزلفي
+LOCATION:استاد جامعة الجوف (الجوف)
+DESCRIPTION:دوري الأولى · الجولة 27\nضد الجندل 
+ · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

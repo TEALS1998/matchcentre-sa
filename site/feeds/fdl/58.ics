@@ -344,4 +344,16 @@ DESCRIPTION:دوري الأولى · الجولة 26\nضد الزلفي
  · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79630-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270403T160000Z
+DTEND:20270403T180000Z
+SUMMARY:النجمة × الجيل
+LOCATION:ملعب إدارة التعليم (عنيزة)
+DESCRIPTION:دوري الأولى · الجولة 27\nضد الجيل · 
+ على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

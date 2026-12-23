@@ -338,4 +338,17 @@ DESCRIPTION:دوري الأولى · الجولة 26\nضد البكيري
  ة · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79631-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270403T173000Z
+DTEND:20270403T193000Z
+SUMMARY:العلا × هجر
+LOCATION:استاد الأمير محمد بن عبدالعزيز (الم
+ دينة المنورة)
+DESCRIPTION:دوري الأولى · الجولة 27\nضد العلا · 
+ خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

@@ -378,4 +378,17 @@ DESCRIPTION:دوري الأولى · الجولة 26\nضد الأنوار
   · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79632-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270404T131000Z
+DTEND:20270404T151000Z
+SUMMARY:الأخدود × ضمك
+LOCATION:استاد مدينة الملك فهد الرياضية (الط
+ ائف)
+DESCRIPTION:دوري الأولى · الجولة 27\nضد ضمك · عل
+ ى أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

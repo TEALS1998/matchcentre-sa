@@ -341,4 +341,16 @@ DESCRIPTION:دوري الأولى · الجولة 26\nضد الأخدود
   · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79629-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270403T154500Z
+DTEND:20270403T174500Z
+SUMMARY:الأنوار × العروبة
+LOCATION:ملعب نادي الأنوار (حوطة بني تميم)
+DESCRIPTION:دوري الأولى · الجولة 27\nضد العروبة
+  · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

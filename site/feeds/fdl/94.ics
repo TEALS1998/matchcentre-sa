@@ -399,4 +399,16 @@ DESCRIPTION:دوري الأولى · الجولة 29\nضد النجمة
  · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79652-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270418T131500Z
+DTEND:20270418T151500Z
+SUMMARY:العروبة × الصقر
+LOCATION:ملعب نادي العروبة (الجوف)
+DESCRIPTION:دوري الأولى · الجولة 30\nضد الصقر · 
+ على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

@@ -405,4 +405,16 @@ DESCRIPTION:دوري الأولى · الجولة 29\nضد البكيري
  ة · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79654-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270418T161000Z
+DTEND:20270418T181000Z
+SUMMARY:النجمة × الوحدة
+LOCATION:ملعب إدارة التعليم (عنيزة)
+DESCRIPTION:دوري الأولى · الجولة 30\nضد النجمة 
+ · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

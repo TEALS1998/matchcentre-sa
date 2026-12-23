@@ -495,6 +495,20 @@
    "status": "upcoming",
    "score": null,
    "changes": []
+  },
+  {
+   "id": "mL79656",
+   "comp": "league",
+   "round": 30,
+   "date": "2027-04-19",
+   "time": "16:10",
+   "home": "الجبلين",
+   "away": "الطائي",
+   "venue": "استاد الأمير عبدالعزيز بن مساعد بن جلوي (حائل)",
+   "venueEn": "Prince Abdulaziz bin Musaed Stadium, Hail",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
   }
  ]
 }

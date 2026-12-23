@@ -387,4 +387,17 @@ DESCRIPTION:دوري الأولى · الجولة 29\nضد جدة · عل
  ى أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79653-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270418T154500Z
+DTEND:20270418T174500Z
+SUMMARY:الجيل × ضمك
+LOCATION:ملعب مدينة الأمير عبدالله بن جلوي ا
+ لرياضية (الأحساء)
+DESCRIPTION:دوري الأولى · الجولة 30\nضد الجيل · 
+ خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

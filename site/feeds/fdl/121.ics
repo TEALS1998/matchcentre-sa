@@ -421,4 +421,17 @@ DESCRIPTION:دوري الأولى · الجولة 29\nضد العدالة
   · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79655-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270418T162000Z
+DTEND:20270418T182000Z
+SUMMARY:العلا × البكيرية
+LOCATION:استاد الأمير محمد بن عبدالعزيز (الم
+ دينة المنورة)
+DESCRIPTION:دوري الأولى · الجولة 30\nضد البكيري
+ ة · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

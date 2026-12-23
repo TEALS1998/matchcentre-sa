@@ -404,4 +404,16 @@ DESCRIPTION:دوري الأولى · الجولة 29\nضد العلا ·
  على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79659-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270419T160500Z
+DTEND:20270419T180500Z
+SUMMARY:الرائد × العدالة
+LOCATION:ملعب نادي الرائد (بريدة)
+DESCRIPTION:دوري الأولى · الجولة 30\nضد الرائد 
+ · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

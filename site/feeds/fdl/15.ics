@@ -377,4 +377,16 @@ DESCRIPTION:دوري الأولى · الجولة 29\nضد الجندل
  · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79658-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270419T160500Z
+DTEND:20270419T180500Z
+SUMMARY:الزلفي × الأنوار
+LOCATION:ملعب نادي الزلفي (الزلفي)
+DESCRIPTION:دوري الأولى · الجولة 30\nضد الزلفي 
+ · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

@@ -6198,7 +6198,8 @@ window.LEAGUE_DATA = {
       "c": "sun",
       "src": "typical",
       "at": "2026-12-23"
-     }
+     },
+     "roundExact": true
     },
     {
      "id": "mL79554",
@@ -6297,7 +6298,8 @@ window.LEAGUE_DATA = {
       "c": "sun",
       "src": "typical",
       "at": "2026-12-23"
-     }
+     },
+     "roundExact": true
     },
     {
      "id": "mL79559",

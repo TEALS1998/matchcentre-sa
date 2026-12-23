@@ -415,4 +415,16 @@ DESCRIPTION:دوري الأولى · الجولة 31\nضد العروبة
   · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79676-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270502T161500Z
+DTEND:20270502T181500Z
+SUMMARY:النجمة × الطائي
+LOCATION:ملعب إدارة التعليم (عنيزة)
+DESCRIPTION:دوري الأولى · الجولة 32\nضد النجمة 
+ · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

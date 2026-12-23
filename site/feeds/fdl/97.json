@@ -533,6 +533,20 @@
    "status": "upcoming",
    "score": null,
    "changes": []
+  },
+  {
+   "id": "mL79677",
+   "comp": "league",
+   "round": 32,
+   "date": "2027-05-02",
+   "time": "19:30",
+   "home": "العروبة",
+   "away": "الجندل",
+   "venue": "ملعب نادي العروبة (الجوف)",
+   "venueEn": "Al Orubah Club Stadium, Sakaka",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
   }
  ]
 }

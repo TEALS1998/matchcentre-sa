@@ -529,6 +529,20 @@
    "status": "upcoming",
    "score": null,
    "changes": []
+  },
+  {
+   "id": "mL79675",
+   "comp": "league",
+   "round": 32,
+   "date": "2027-05-01",
+   "time": "19:20",
+   "home": "الجبلين",
+   "away": "الأنوار",
+   "venue": "استاد الأمير عبدالعزيز بن مساعد بن جلوي (حائل)",
+   "venueEn": "Prince Abdulaziz bin Musaed Stadium, Hail",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
   }
  ]
 }

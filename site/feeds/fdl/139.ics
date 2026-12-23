@@ -408,4 +408,17 @@ DESCRIPTION:دوري الأولى · الجولة 31\nضد الأنوار
   · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79674-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270501T155000Z
+DTEND:20270501T175000Z
+SUMMARY:الجيل × الأخدود
+LOCATION:ملعب مدينة الأمير عبدالله بن جلوي ا
+ لرياضية (الأحساء)
+DESCRIPTION:دوري الأولى · الجولة 32\nضد الأخدود
+  · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

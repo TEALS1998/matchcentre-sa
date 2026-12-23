@@ -545,6 +545,20 @@
    "status": "upcoming",
    "score": null,
    "changes": []
+  },
+  {
+   "id": "mL79672",
+   "comp": "league",
+   "round": 32,
+   "date": "2027-04-30",
+   "time": "19:10",
+   "home": "الرائد",
+   "away": "ضمك",
+   "venue": "ملعب نادي الرائد (بريدة)",
+   "venueEn": "Al Raed Club Stadium, Buraydah",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
   }
  ]
 }

@@ -353,4 +353,17 @@ DESCRIPTION:دوري الأولى · الجولة 25\nضد الأخدود
   · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79622-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270321T153500Z
+DTEND:20270321T173500Z
+SUMMARY:الجيل × العدالة
+LOCATION:ملعب مدينة الأمير عبدالله بن جلوي ا
+ لرياضية (الأحساء)
+DESCRIPTION:دوري الأولى · الجولة 26\nضد الجيل · 
+ خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

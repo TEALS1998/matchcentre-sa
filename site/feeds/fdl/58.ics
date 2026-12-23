@@ -332,4 +332,16 @@ DESCRIPTION:دوري الأولى · الجولة 25\nضد هجر · عل
  ى أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79619-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270320T155000Z
+DTEND:20270320T175000Z
+SUMMARY:الزلفي × النجمة
+LOCATION:ملعب نادي الزلفي (الزلفي)
+DESCRIPTION:دوري الأولى · الجولة 26\nضد الزلفي 
+ · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

@@ -357,4 +357,16 @@ DESCRIPTION:دوري الأولى · الجولة 25\nضد جدة · عل
  ى أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79617-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270319T155000Z
+DTEND:20270319T175000Z
+SUMMARY:الرائد × الجبلين
+LOCATION:ملعب نادي الرائد (بريدة)
+DESCRIPTION:دوري الأولى · الجولة 26\nضد الرائد 
+ · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

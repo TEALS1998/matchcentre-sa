@@ -353,4 +353,17 @@ DESCRIPTION:دوري الأولى · الجولة 25\nضد الأنوار
   · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79623-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270321T155000Z
+DTEND:20270321T175000Z
+SUMMARY:الصقر × الوحدة
+LOCATION:استاد مدينة الملك عبدالله الرياضية
+  (بريدة)
+DESCRIPTION:دوري الأولى · الجولة 26\nضد الصقر · 
+ خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

@@ -326,4 +326,16 @@ DESCRIPTION:دوري الأولى · الجولة 25\nضد النجمة
  · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79616-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270319T153000Z
+DTEND:20270319T173000Z
+SUMMARY:هجر × البكيرية
+LOCATION:ملعب نادي هجر (الأحساء)
+DESCRIPTION:دوري الأولى · الجولة 26\nضد البكيري
+ ة · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

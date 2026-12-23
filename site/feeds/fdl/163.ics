@@ -365,4 +365,17 @@ DESCRIPTION:دوري الأولى · الجولة 25\nضد العدالة
   · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79621-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270321T131000Z
+DTEND:20270321T151000Z
+SUMMARY:الأخدود × الأنوار
+LOCATION:استاد مدينة الملك فهد الرياضية (الط
+ ائف)
+DESCRIPTION:دوري الأولى · الجولة 26\nضد الأنوار
+  · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

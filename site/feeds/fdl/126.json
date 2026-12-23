@@ -489,6 +489,20 @@
    "status": "upcoming",
    "score": null,
    "changes": []
+  },
+  {
+   "id": "mL79641",
+   "comp": "league",
+   "round": 28,
+   "date": "2027-04-09",
+   "time": "18:50",
+   "home": "الأنوار",
+   "away": "ضمك",
+   "venue": "ملعب نادي الأنوار (حوطة بني تميم)",
+   "venueEn": "Al Anwar Club Stadium, Hotat Bani Tamim",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
   }
  ]
 }

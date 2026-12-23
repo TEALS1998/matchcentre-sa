@@ -355,4 +355,16 @@ DESCRIPTION:دوري الأولى · الجولة 27\nضد الجبلين
   · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79636-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270407T173000Z
+DTEND:20270407T193000Z
+SUMMARY:البكيرية × الصقر
+LOCATION:ملعب نادي البكيرية (البكيرية)
+DESCRIPTION:دوري الأولى · الجولة 28\nضد الصقر · 
+ على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

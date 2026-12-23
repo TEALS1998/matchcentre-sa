@@ -482,6 +482,20 @@
    "status": "upcoming",
    "score": null,
    "changes": []
+  },
+  {
+   "id": "mL79642",
+   "comp": "league",
+   "round": 28,
+   "date": "2027-04-09",
+   "time": "19:00",
+   "home": "الرائد",
+   "away": "الطائي",
+   "venue": "ملعب نادي الرائد (بريدة)",
+   "venueEn": "Al Raed Club Stadium, Buraydah",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
   }
  ]
 }

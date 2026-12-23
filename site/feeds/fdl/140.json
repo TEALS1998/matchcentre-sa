@@ -487,6 +487,20 @@
    "status": "upcoming",
    "score": null,
    "changes": []
+  },
+  {
+   "id": "mL79638",
+   "comp": "league",
+   "round": 28,
+   "date": "2027-04-08",
+   "time": "18:40",
+   "home": "هجر",
+   "away": "الجندل",
+   "venue": "ملعب نادي هجر (الأحساء)",
+   "venueEn": "Hajer Club Stadium, Al Ahsa",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
   }
  ]
 }

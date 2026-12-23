@@ -359,4 +359,16 @@ DESCRIPTION:دوري الأولى · الجولة 27\nضد الوحدة
  · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79642-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270409T160000Z
+DTEND:20270409T180000Z
+SUMMARY:الرائد × الطائي
+LOCATION:ملعب نادي الرائد (بريدة)
+DESCRIPTION:دوري الأولى · الجولة 28\nضد الطائي 
+ · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

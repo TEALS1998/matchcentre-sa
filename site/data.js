@@ -8458,7 +8458,8 @@ window.LEAGUE_DATA = {
       "c": "cloud",
       "src": "typical",
       "at": "2026-12-24"
-     }
+     },
+     "roundExact": true
     },
     {
      "id": "mL79668",

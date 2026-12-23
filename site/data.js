@@ -5484,15 +5484,19 @@ window.LEAGUE_DATA = {
      "home": "هجر",
      "away": "ضمك",
      "venue": "ملعب مدينة الأمير عبدالله بن جلوي الرياضية (الأحساء)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      0,
+      3
+     ],
      "weather": {
       "t": 14,
       "c": "clear",
       "src": "forecast",
       "at": "2026-12-23"
      },
-     "roundExact": true
+     "roundExact": true,
+     "svc": true
     },
     {
      "id": "l17",

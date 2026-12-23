@@ -370,4 +370,17 @@ DESCRIPTION:دوري الأولى · الجولة 28\nضد الوحدة
  · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79644-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270412T160000Z
+DTEND:20270412T180000Z
+SUMMARY:الصقر × الجيل
+LOCATION:استاد مدينة الملك عبدالله الرياضية
+  (بريدة)
+DESCRIPTION:دوري الأولى · الجولة 29\nضد الصقر · 
+ خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

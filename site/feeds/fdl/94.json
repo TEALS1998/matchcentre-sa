@@ -542,6 +542,20 @@
    "status": "upcoming",
    "score": null,
    "changes": []
+  },
+  {
+   "id": "mL79647",
+   "comp": "league",
+   "round": 29,
+   "date": "2027-04-13",
+   "time": "19:00",
+   "home": "النجمة",
+   "away": "العروبة",
+   "venue": "ملعب إدارة التعليم (عنيزة)",
+   "venueEn": "Education Department Stadium, Unaizah",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
   }
  ]
 }

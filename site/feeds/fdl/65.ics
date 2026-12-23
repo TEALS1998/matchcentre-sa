@@ -367,4 +367,17 @@ DESCRIPTION:دوري الأولى · الجولة 28\nضد الصقر ·
  على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79648-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270413T161500Z
+DTEND:20270413T181500Z
+SUMMARY:الوحدة × البكيرية
+LOCATION:استاد مدينة الملك عبدالعزيز الرياض
+ ية (مكة المكرمة)
+DESCRIPTION:دوري الأولى · الجولة 29\nضد الوحدة 
+ · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

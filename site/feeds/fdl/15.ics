@@ -365,4 +365,16 @@ DESCRIPTION:دوري الأولى · الجولة 28\nضد ضمك · عل
  ى أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79650-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270414T131500Z
+DTEND:20270414T151500Z
+SUMMARY:الجندل × الأنوار
+LOCATION:استاد جامعة الجوف (الجوف)
+DESCRIPTION:دوري الأولى · الجولة 29\nضد الجندل 
+ · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

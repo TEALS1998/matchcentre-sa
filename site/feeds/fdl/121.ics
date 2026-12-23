@@ -408,4 +408,17 @@ DESCRIPTION:دوري الأولى · الجولة 28\nضد النجمة
  · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79643-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270412T154000Z
+DTEND:20270412T174000Z
+SUMMARY:العدالة × العلا
+LOCATION:ملعب مدينة الأمير عبدالله بن جلوي ا
+ لرياضية (الأحساء)
+DESCRIPTION:دوري الأولى · الجولة 29\nضد العدالة
+  · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

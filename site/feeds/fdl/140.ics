@@ -363,4 +363,17 @@ DESCRIPTION:دوري الأولى · الجولة 28\nضد الجندل
  · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79645-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270413T131000Z
+DTEND:20270413T151000Z
+SUMMARY:الطائي × هجر
+LOCATION:استاد الأمير عبدالعزيز بن مساعد بن 
+ جلوي (حائل)
+DESCRIPTION:دوري الأولى · الجولة 29\nضد الطائي 
+ · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

@@ -404,4 +404,17 @@ DESCRIPTION:دوري الأولى · الجولة 28\nضد الجبلين
   · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79651-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270414T161500Z
+DTEND:20270414T181500Z
+SUMMARY:الأخدود × الرائد
+LOCATION:استاد مدينة الملك فهد الرياضية (الط
+ ائف)
+DESCRIPTION:دوري الأولى · الجولة 29\nضد الرائد 
+ · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

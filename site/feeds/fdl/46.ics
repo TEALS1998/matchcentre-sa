@@ -394,4 +394,16 @@ DESCRIPTION:دوري الأولى · الجولة 28\nضد الأخدود
   · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79646-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270413T160000Z
+DTEND:20270413T180000Z
+SUMMARY:الزلفي × الجبلين
+LOCATION:ملعب نادي الزلفي (الزلفي)
+DESCRIPTION:دوري الأولى · الجولة 29\nضد الزلفي 
+ · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

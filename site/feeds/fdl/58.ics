@@ -369,4 +369,16 @@ DESCRIPTION:دوري الأولى · الجولة 28\nضد العلا ·
  خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79647-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270413T160000Z
+DTEND:20270413T180000Z
+SUMMARY:النجمة × العروبة
+LOCATION:ملعب إدارة التعليم (عنيزة)
+DESCRIPTION:دوري الأولى · الجولة 29\nضد العروبة
+  · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

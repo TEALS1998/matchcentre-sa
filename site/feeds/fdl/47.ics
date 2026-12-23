@@ -251,4 +251,29 @@ DESCRIPTION:دوري الأولى · الجولة 18\nضد الأخدود
   · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79565-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270126T125000Z
+DTEND:20270126T145000Z
+SUMMARY:الجندل × الطائي
+LOCATION:استاد جامعة الجوف (الجوف)
+DESCRIPTION:دوري الأولى · الجولة 20\nضد الجندل 
+ · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mL79570-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270201T125500Z
+DTEND:20270201T145500Z
+SUMMARY:الطائي × الأنوار
+LOCATION:استاد الأمير عبدالعزيز بن مساعد بن 
+ جلوي (حائل)
+DESCRIPTION:دوري الأولى · الجولة 21\nضد الأنوار
+  · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

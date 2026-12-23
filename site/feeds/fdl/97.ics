@@ -237,4 +237,41 @@ DESCRIPTION:دوري الأولى · الجولة 8\nضد الجيل ·
   ← الأحد 10 يناير 15:10
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79555-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270119T124500Z
+DTEND:20270119T144500Z
+SUMMARY:الصقر × الجندل
+LOCATION:استاد مدينة الملك عبدالله الرياضية
+  (بريدة)
+DESCRIPTION:دوري الأولى · الجولة 19\nضد الصقر · 
+ خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mL79565-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270126T125000Z
+DTEND:20270126T145000Z
+SUMMARY:الجندل × الطائي
+LOCATION:استاد جامعة الجوف (الجوف)
+DESCRIPTION:دوري الأولى · الجولة 20\nضد الطائي 
+ · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mL79574-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270202T125000Z
+DTEND:20270202T145000Z
+SUMMARY:البكيرية × الجندل
+LOCATION:ملعب نادي البكيرية (البكيرية)
+DESCRIPTION:دوري الأولى · الجولة 21\nضد البكيري
+ ة · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

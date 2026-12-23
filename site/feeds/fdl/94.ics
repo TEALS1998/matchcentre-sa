@@ -266,4 +266,28 @@ DESCRIPTION:كأس خادم الحرمين الشريفين · دور ا
  لـ16\nضد الأخدود · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79564-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270126T124000Z
+DTEND:20270126T144000Z
+SUMMARY:الزلفي × العروبة
+LOCATION:ملعب نادي الزلفي (الزلفي)
+DESCRIPTION:دوري الأولى · الجولة 20\nضد الزلفي 
+ · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mL79571-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270201T125500Z
+DTEND:20270201T145500Z
+SUMMARY:العروبة × جدة
+LOCATION:ملعب نادي العروبة (الجوف)
+DESCRIPTION:دوري الأولى · الجولة 21\nضد جدة · عل
+ ى أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

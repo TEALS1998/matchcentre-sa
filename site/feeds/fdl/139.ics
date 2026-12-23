@@ -244,4 +244,42 @@ DESCRIPTION:دوري الأولى · الجولة 8\nضد الجندل ·
   ← الأحد 10 يناير 15:10
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79560-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270120T145000Z
+DTEND:20270120T165000Z
+SUMMARY:الجيل × الجبلين
+LOCATION:ملعب مدينة الأمير عبدالله بن جلوي ا
+ لرياضية (الأحساء)
+DESCRIPTION:دوري الأولى · الجولة 19\nضد الجبلين
+  · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mL79566-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270126T155000Z
+DTEND:20270126T175000Z
+SUMMARY:جدة × الجيل
+LOCATION:ملعب نادي جدة (جدة)
+DESCRIPTION:دوري الأولى · الجولة 20\nضد جدة · خا
+ رج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mL79578-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270203T150000Z
+DTEND:20270203T170000Z
+SUMMARY:الجيل × الرائد
+LOCATION:ملعب مدينة الأمير عبدالله بن جلوي ا
+ لرياضية (الأحساء)
+DESCRIPTION:دوري الأولى · الجولة 21\nضد الرائد 
+ · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

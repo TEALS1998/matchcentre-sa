@@ -241,4 +241,40 @@ DESCRIPTION:دوري الأولى · الجولة 18\nضد جدة · خا
   المكرمة) ← ملعب نادي جدة (جدة)
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79554-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270118T145000Z
+DTEND:20270118T165000Z
+SUMMARY:هجر × الرائد
+LOCATION:ملعب نادي هجر (الأحساء)
+DESCRIPTION:دوري الأولى · الجولة 19\nضد الرائد 
+ · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mL79561-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270125T123500Z
+DTEND:20270125T143500Z
+SUMMARY:الأنوار × هجر
+LOCATION:ملعب نادي الأنوار (حوطة بني تميم)
+DESCRIPTION:دوري الأولى · الجولة 20\nضد الأنوار
+  · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mL79572-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270201T150000Z
+DTEND:20270201T170000Z
+SUMMARY:هجر × الزلفي
+LOCATION:ملعب نادي هجر (الأحساء)
+DESCRIPTION:دوري الأولى · الجولة 21\nضد الزلفي 
+ · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

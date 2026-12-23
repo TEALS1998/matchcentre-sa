@@ -1220,8 +1220,19 @@ window.LEAGUE_DATA = {
       20
      ],
      [
-      "الأنوار",
+      "ضمك",
       5,
+      27,
+      16,
+      7,
+      6,
+      3,
+      24,
+      19
+     ],
+     [
+      "الأنوار",
+      6,
       27,
       16,
       7,
@@ -1232,7 +1243,7 @@ window.LEAGUE_DATA = {
      ],
      [
       "النجمة",
-      6,
+      7,
       24,
       16,
       6,
@@ -1240,17 +1251,6 @@ window.LEAGUE_DATA = {
       4,
       22,
       21
-     ],
-     [
-      "ضمك",
-      7,
-      24,
-      15,
-      6,
-      6,
-      3,
-      23,
-      19
      ],
      [
       "الرائد",
@@ -1355,12 +1355,12 @@ window.LEAGUE_DATA = {
       "هجر",
       17,
       11,
-      15,
+      16,
       2,
       5,
-      8,
+      9,
       14,
-      25
+      26
      ],
      [
       "البكيرية",
@@ -6156,6 +6156,481 @@ window.LEAGUE_DATA = {
       "at": "2026-11-29"
      },
      "saffId": "37570"
+    },
+    {
+     "id": "mL79552",
+     "saffId": "L79552",
+     "comp": "league",
+     "round": 19,
+     "date": "2027-01-18",
+     "time": "15:45",
+     "home": "النجمة",
+     "away": "جدة",
+     "venue": "ملعب إدارة التعليم (عنيزة)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 24,
+      "c": "partly",
+      "src": "typical",
+      "at": "2026-12-23"
+     }
+    },
+    {
+     "id": "mL79554",
+     "saffId": "L79554",
+     "comp": "league",
+     "round": 19,
+     "date": "2027-01-18",
+     "time": "17:50",
+     "home": "هجر",
+     "away": "الرائد",
+     "venue": "ملعب نادي هجر (الأحساء)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 20,
+      "c": "clear",
+      "src": "typical",
+      "at": "2026-12-23"
+     }
+    },
+    {
+     "id": "mL79555",
+     "saffId": "L79555",
+     "comp": "league",
+     "round": 19,
+     "date": "2027-01-19",
+     "time": "15:45",
+     "home": "الصقر",
+     "away": "الجندل",
+     "venue": "استاد مدينة الملك عبدالله الرياضية (بريدة)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 20,
+      "c": "sun",
+      "src": "typical",
+      "at": "2026-12-23"
+     }
+    },
+    {
+     "id": "mL79556",
+     "saffId": "L79556",
+     "comp": "league",
+     "round": 19,
+     "date": "2027-01-19",
+     "time": "16:00",
+     "home": "العلا",
+     "away": "الأنوار",
+     "venue": "استاد الأمير محمد بن عبدالعزيز (المدينة المنورة)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 24,
+      "c": "sun",
+      "src": "typical",
+      "at": "2026-12-23"
+     }
+    },
+    {
+     "id": "mL79557",
+     "saffId": "L79557",
+     "comp": "league",
+     "round": 19,
+     "date": "2027-01-19",
+     "time": "18:40",
+     "home": "الوحدة",
+     "away": "الزلفي",
+     "venue": "استاد مدينة الملك عبدالعزيز الرياضية (مكة المكرمة)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 26,
+      "c": "clear",
+      "src": "typical",
+      "at": "2026-12-23"
+     }
+    },
+    {
+     "id": "mL79559",
+     "saffId": "L79559",
+     "comp": "league",
+     "round": 19,
+     "date": "2027-01-20",
+     "time": "16:00",
+     "home": "الأخدود",
+     "away": "البكيرية",
+     "venue": "استاد مدينة الملك فهد الرياضية (الطائف)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 21,
+      "c": "partly",
+      "src": "typical",
+      "at": "2026-12-23"
+     }
+    },
+    {
+     "id": "mL79560",
+     "saffId": "L79560",
+     "comp": "league",
+     "round": 19,
+     "date": "2027-01-20",
+     "time": "17:50",
+     "home": "الجيل",
+     "away": "الجبلين",
+     "venue": "ملعب مدينة الأمير عبدالله بن جلوي الرياضية (الأحساء)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 19,
+      "c": "partly",
+      "src": "typical",
+      "at": "2026-12-23"
+     }
+    },
+    {
+     "id": "mL79561",
+     "saffId": "L79561",
+     "comp": "league",
+     "round": 20,
+     "date": "2027-01-25",
+     "time": "15:35",
+     "home": "الأنوار",
+     "away": "هجر",
+     "venue": "ملعب نادي الأنوار (حوطة بني تميم)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 21,
+      "c": "sun",
+      "src": "typical",
+      "at": "2026-12-23"
+     }
+    },
+    {
+     "id": "mL79562",
+     "saffId": "L79562",
+     "comp": "league",
+     "round": 20,
+     "date": "2027-01-25",
+     "time": "16:00",
+     "home": "الأخدود",
+     "away": "الصقر",
+     "venue": "استاد مدينة الملك فهد الرياضية (الطائف)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 21,
+      "c": "partly",
+      "src": "typical",
+      "at": "2026-12-23"
+     }
+    },
+    {
+     "id": "mL79563",
+     "saffId": "L79563",
+     "comp": "league",
+     "round": 20,
+     "date": "2027-01-25",
+     "time": "18:20",
+     "home": "الرائد",
+     "away": "العلا",
+     "venue": "ملعب نادي الرائد (بريدة)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 13,
+      "c": "clear",
+      "src": "typical",
+      "at": "2026-12-23"
+     }
+    },
+    {
+     "id": "mL79564",
+     "saffId": "L79564",
+     "comp": "league",
+     "round": 20,
+     "date": "2027-01-26",
+     "time": "15:40",
+     "home": "الزلفي",
+     "away": "العروبة",
+     "venue": "ملعب نادي الزلفي (الزلفي)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 15,
+      "c": "sun",
+      "src": "typical",
+      "at": "2026-12-23"
+     }
+    },
+    {
+     "id": "mL79565",
+     "saffId": "L79565",
+     "comp": "league",
+     "round": 20,
+     "date": "2027-01-26",
+     "time": "15:50",
+     "home": "الجندل",
+     "away": "الطائي",
+     "venue": "استاد جامعة الجوف (الجوف)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 17,
+      "c": "partly",
+      "src": "typical",
+      "at": "2026-12-23"
+     }
+    },
+    {
+     "id": "mL79566",
+     "saffId": "L79566",
+     "comp": "league",
+     "round": 20,
+     "date": "2027-01-26",
+     "time": "18:50",
+     "home": "جدة",
+     "away": "الجيل",
+     "venue": "ملعب نادي جدة (جدة)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 27,
+      "c": "clear",
+      "src": "typical",
+      "at": "2026-12-23"
+     }
+    },
+    {
+     "id": "mL79567",
+     "saffId": "L79567",
+     "comp": "league",
+     "round": 20,
+     "date": "2027-01-27",
+     "time": "15:50",
+     "home": "الجبلين",
+     "away": "النجمة",
+     "venue": "استاد الأمير عبدالعزيز بن مساعد بن جلوي (حائل)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 21,
+      "c": "cloud",
+      "src": "typical",
+      "at": "2026-12-23"
+     }
+    },
+    {
+     "id": "mL79568",
+     "saffId": "L79568",
+     "comp": "league",
+     "round": 20,
+     "date": "2027-01-27",
+     "time": "16:00",
+     "home": "ضمك",
+     "away": "الوحدة",
+     "venue": "ملعب نادي ضمك (خميس مشيط)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 19,
+      "c": "partly",
+      "src": "typical",
+      "at": "2026-12-23"
+     }
+    },
+    {
+     "id": "mL79569",
+     "saffId": "L79569",
+     "comp": "league",
+     "round": 20,
+     "date": "2027-01-27",
+     "time": "18:00",
+     "home": "العدالة",
+     "away": "البكيرية",
+     "venue": "ملعب مدينة الأمير عبدالله بن جلوي الرياضية (الأحساء)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 18,
+      "c": "partly",
+      "src": "typical",
+      "at": "2026-12-23"
+     }
+    },
+    {
+     "id": "mL79570",
+     "saffId": "L79570",
+     "comp": "league",
+     "round": 21,
+     "date": "2027-02-01",
+     "time": "15:55",
+     "home": "الطائي",
+     "away": "الأنوار",
+     "venue": "استاد الأمير عبدالعزيز بن مساعد بن جلوي (حائل)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 25,
+      "c": "sun",
+      "src": "typical",
+      "at": "2026-12-23"
+     }
+    },
+    {
+     "id": "mL79571",
+     "saffId": "L79571",
+     "comp": "league",
+     "round": 21,
+     "date": "2027-02-01",
+     "time": "15:55",
+     "home": "العروبة",
+     "away": "جدة",
+     "venue": "ملعب نادي العروبة (الجوف)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 26,
+      "c": "sun",
+      "src": "typical",
+      "at": "2026-12-23"
+     }
+    },
+    {
+     "id": "mL79572",
+     "saffId": "L79572",
+     "comp": "league",
+     "round": 21,
+     "date": "2027-02-01",
+     "time": "18:00",
+     "home": "هجر",
+     "away": "الزلفي",
+     "venue": "ملعب نادي هجر (الأحساء)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 25,
+      "c": "clear",
+      "src": "typical",
+      "at": "2026-12-23"
+     }
+    },
+    {
+     "id": "mL79573",
+     "saffId": "L79573",
+     "comp": "league",
+     "round": 21,
+     "date": "2027-02-02",
+     "time": "15:50",
+     "home": "الصقر",
+     "away": "العدالة",
+     "venue": "استاد مدينة الملك عبدالله الرياضية (بريدة)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 30,
+      "c": "sun",
+      "src": "typical",
+      "at": "2026-12-23"
+     }
+    },
+    {
+     "id": "mL79574",
+     "saffId": "L79574",
+     "comp": "league",
+     "round": 21,
+     "date": "2027-02-02",
+     "time": "15:50",
+     "home": "البكيرية",
+     "away": "الجندل",
+     "venue": "ملعب نادي البكيرية (البكيرية)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 30,
+      "c": "sun",
+      "src": "typical",
+      "at": "2026-12-23"
+     }
+    },
+    {
+     "id": "mL79575",
+     "saffId": "L79575",
+     "comp": "league",
+     "round": 21,
+     "date": "2027-02-02",
+     "time": "18:50",
+     "home": "الوحدة",
+     "away": "الجبلين",
+     "venue": "استاد مدينة الملك عبدالعزيز الرياضية (مكة المكرمة)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 28,
+      "c": "clear",
+      "src": "typical",
+      "at": "2026-12-23"
+     }
+    },
+    {
+     "id": "mL79576",
+     "saffId": "L79576",
+     "comp": "league",
+     "round": 21,
+     "date": "2027-02-03",
+     "time": "15:50",
+     "home": "النجمة",
+     "away": "الأخدود",
+     "venue": "ملعب إدارة التعليم (عنيزة)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 29,
+      "c": "partly",
+      "src": "typical",
+      "at": "2026-12-23"
+     }
+    },
+    {
+     "id": "mL79577",
+     "saffId": "L79577",
+     "comp": "league",
+     "round": 21,
+     "date": "2027-02-03",
+     "time": "16:10",
+     "home": "العلا",
+     "away": "ضمك",
+     "venue": "استاد الأمير محمد بن عبدالعزيز (المدينة المنورة)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 29,
+      "c": "sun",
+      "src": "typical",
+      "at": "2026-12-23"
+     }
+    },
+    {
+     "id": "mL79578",
+     "saffId": "L79578",
+     "comp": "league",
+     "round": 21,
+     "date": "2027-02-03",
+     "time": "18:00",
+     "home": "الجيل",
+     "away": "الرائد",
+     "venue": "ملعب مدينة الأمير عبدالله بن جلوي الرياضية (الأحساء)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 25,
+      "c": "clear",
+      "src": "typical",
+      "at": "2026-12-23"
+     }
     }
    ]
   }

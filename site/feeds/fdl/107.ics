@@ -263,4 +263,42 @@ DESCRIPTION:كأس خادم الحرمين الشريفين · دور ا
  اثاء 1 ديسمبر ← الاثنين 11 يناير 20:00
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79557-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270119T154000Z
+DTEND:20270119T174000Z
+SUMMARY:الوحدة × الزلفي
+LOCATION:استاد مدينة الملك عبدالعزيز الرياض
+ ية (مكة المكرمة)
+DESCRIPTION:دوري الأولى · الجولة 19\nضد الزلفي 
+ · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mL79568-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270127T130000Z
+DTEND:20270127T150000Z
+SUMMARY:ضمك × الوحدة
+LOCATION:ملعب نادي ضمك (خميس مشيط)
+DESCRIPTION:دوري الأولى · الجولة 20\nضد ضمك · خا
+ رج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mL79575-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270202T155000Z
+DTEND:20270202T175000Z
+SUMMARY:الوحدة × الجبلين
+LOCATION:استاد مدينة الملك عبدالعزيز الرياض
+ ية (مكة المكرمة)
+DESCRIPTION:دوري الأولى · الجولة 21\nضد الجبلين
+  · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

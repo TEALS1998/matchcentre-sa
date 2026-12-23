@@ -341,6 +341,34 @@
    "status": "upcoming",
    "score": null,
    "changes": []
+  },
+  {
+   "id": "mL79565",
+   "comp": "league",
+   "round": 20,
+   "date": "2027-01-26",
+   "time": "15:50",
+   "home": "الجندل",
+   "away": "الطائي",
+   "venue": "استاد جامعة الجوف (الجوف)",
+   "venueEn": "Al Jouf University Stadium, Sakaka",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
+  },
+  {
+   "id": "mL79570",
+   "comp": "league",
+   "round": 21,
+   "date": "2027-02-01",
+   "time": "15:55",
+   "home": "الطائي",
+   "away": "الأنوار",
+   "venue": "استاد الأمير عبدالعزيز بن مساعد بن جلوي (حائل)",
+   "venueEn": "Prince Abdulaziz bin Musaed Stadium, Hail",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
   }
  ]
 }

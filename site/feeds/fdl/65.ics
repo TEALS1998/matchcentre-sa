@@ -245,4 +245,42 @@ DESCRIPTION:دوري الأولى · الجولة 18\nضد الأنوار
   · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79559-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270120T130000Z
+DTEND:20270120T150000Z
+SUMMARY:الأخدود × البكيرية
+LOCATION:استاد مدينة الملك فهد الرياضية (الط
+ ائف)
+DESCRIPTION:دوري الأولى · الجولة 19\nضد الأخدود
+  · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mL79569-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270127T150000Z
+DTEND:20270127T170000Z
+SUMMARY:العدالة × البكيرية
+LOCATION:ملعب مدينة الأمير عبدالله بن جلوي ا
+ لرياضية (الأحساء)
+DESCRIPTION:دوري الأولى · الجولة 20\nضد العدالة
+  · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mL79574-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270202T125000Z
+DTEND:20270202T145000Z
+SUMMARY:البكيرية × الجندل
+LOCATION:ملعب نادي البكيرية (البكيرية)
+DESCRIPTION:دوري الأولى · الجولة 21\nضد الجندل 
+ · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

@@ -373,6 +373,48 @@
      "to": "الثلاثاء 12 يناير 16:50"
     }
    ]
+  },
+  {
+   "id": "mL79560",
+   "comp": "league",
+   "round": 19,
+   "date": "2027-01-20",
+   "time": "17:50",
+   "home": "الجيل",
+   "away": "الجبلين",
+   "venue": "ملعب مدينة الأمير عبدالله بن جلوي الرياضية (الأحساء)",
+   "venueEn": "Prince Abdullah bin Jalawi Sports City Stadium, Al Ahsa",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
+  },
+  {
+   "id": "mL79567",
+   "comp": "league",
+   "round": 20,
+   "date": "2027-01-27",
+   "time": "15:50",
+   "home": "الجبلين",
+   "away": "النجمة",
+   "venue": "استاد الأمير عبدالعزيز بن مساعد بن جلوي (حائل)",
+   "venueEn": "Prince Abdulaziz bin Musaed Stadium, Hail",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
+  },
+  {
+   "id": "mL79575",
+   "comp": "league",
+   "round": 21,
+   "date": "2027-02-02",
+   "time": "18:50",
+   "home": "الوحدة",
+   "away": "الجبلين",
+   "venue": "استاد مدينة الملك عبدالعزيز الرياضية (مكة المكرمة)",
+   "venueEn": "King Abdulaziz Sports City, Makkah",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
   }
  ]
 }

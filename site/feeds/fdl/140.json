@@ -11,12 +11,12 @@
   "team": "هجر",
   "pos": 17,
   "pts": 11,
-  "p": 15,
+  "p": 16,
   "w": 2,
   "d": 5,
-  "l": 8,
+  "l": 9,
   "gf": 14,
-  "ga": 25
+  "ga": 26
  },
  "matches": [
   {
@@ -358,6 +358,48 @@
      "at": "2026-12-10"
     }
    ]
+  },
+  {
+   "id": "mL79554",
+   "comp": "league",
+   "round": 19,
+   "date": "2027-01-18",
+   "time": "17:50",
+   "home": "هجر",
+   "away": "الرائد",
+   "venue": "ملعب نادي هجر (الأحساء)",
+   "venueEn": "Hajer Club Stadium, Al Ahsa",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
+  },
+  {
+   "id": "mL79561",
+   "comp": "league",
+   "round": 20,
+   "date": "2027-01-25",
+   "time": "15:35",
+   "home": "الأنوار",
+   "away": "هجر",
+   "venue": "ملعب نادي الأنوار (حوطة بني تميم)",
+   "venueEn": "Al Anwar Club Stadium, Hotat Bani Tamim",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
+  },
+  {
+   "id": "mL79572",
+   "comp": "league",
+   "round": 21,
+   "date": "2027-02-01",
+   "time": "18:00",
+   "home": "هجر",
+   "away": "الزلفي",
+   "venue": "ملعب نادي هجر (الأحساء)",
+   "venueEn": "Hajer Club Stadium, Al Ahsa",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
   }
  ]
 }

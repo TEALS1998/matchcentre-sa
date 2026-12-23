@@ -267,4 +267,43 @@ DESCRIPTION:كأس خادم الحرمين الشريفين · دور ا
  ثاء 1 ديسمبر ← الثلاثاء 12 يناير 16:50
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79560-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270120T145000Z
+DTEND:20270120T165000Z
+SUMMARY:الجيل × الجبلين
+LOCATION:ملعب مدينة الأمير عبدالله بن جلوي ا
+ لرياضية (الأحساء)
+DESCRIPTION:دوري الأولى · الجولة 19\nضد الجيل · 
+ خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mL79567-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270127T125000Z
+DTEND:20270127T145000Z
+SUMMARY:الجبلين × النجمة
+LOCATION:استاد الأمير عبدالعزيز بن مساعد بن 
+ جلوي (حائل)
+DESCRIPTION:دوري الأولى · الجولة 20\nضد النجمة 
+ · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mL79575-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270202T155000Z
+DTEND:20270202T175000Z
+SUMMARY:الوحدة × الجبلين
+LOCATION:استاد مدينة الملك عبدالعزيز الرياض
+ ية (مكة المكرمة)
+DESCRIPTION:دوري الأولى · الجولة 21\nضد الوحدة 
+ · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

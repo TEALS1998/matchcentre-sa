@@ -281,4 +281,42 @@ DESCRIPTION:كأس خادم الحرمين الشريفين · دور ا
  د ← المدينة المنورة
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79556-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270119T130000Z
+DTEND:20270119T150000Z
+SUMMARY:العلا × الأنوار
+LOCATION:استاد الأمير محمد بن عبدالعزيز (الم
+ دينة المنورة)
+DESCRIPTION:دوري الأولى · الجولة 19\nضد الأنوار
+  · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mL79563-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270125T152000Z
+DTEND:20270125T172000Z
+SUMMARY:الرائد × العلا
+LOCATION:ملعب نادي الرائد (بريدة)
+DESCRIPTION:دوري الأولى · الجولة 20\nضد الرائد 
+ · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mL79577-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270203T131000Z
+DTEND:20270203T151000Z
+SUMMARY:العلا × ضمك
+LOCATION:استاد الأمير محمد بن عبدالعزيز (الم
+ دينة المنورة)
+DESCRIPTION:دوري الأولى · الجولة 21\nضد ضمك · عل
+ ى أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

@@ -251,4 +251,29 @@ DESCRIPTION:دوري الأولى · الجولة 18\nضد الصقر ·
  ادي ضمك (خميس مشيط)
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79568-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270127T130000Z
+DTEND:20270127T150000Z
+SUMMARY:ضمك × الوحدة
+LOCATION:ملعب نادي ضمك (خميس مشيط)
+DESCRIPTION:دوري الأولى · الجولة 20\nضد الوحدة 
+ · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mL79577-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270203T131000Z
+DTEND:20270203T151000Z
+SUMMARY:العلا × ضمك
+LOCATION:استاد الأمير محمد بن عبدالعزيز (الم
+ دينة المنورة)
+DESCRIPTION:دوري الأولى · الجولة 21\nضد العلا · 
+ خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

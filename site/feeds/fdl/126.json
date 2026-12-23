@@ -9,13 +9,13 @@
  "city": "أبها",
  "table": {
   "team": "ضمك",
-  "pos": 7,
-  "pts": 24,
-  "p": 15,
-  "w": 6,
+  "pos": 5,
+  "pts": 27,
+  "p": 16,
+  "w": 7,
   "d": 6,
   "l": 3,
-  "gf": 23,
+  "gf": 24,
   "ga": 19
  },
  "matches": [
@@ -360,6 +360,34 @@
      "at": "2026-11-29"
     }
    ]
+  },
+  {
+   "id": "mL79568",
+   "comp": "league",
+   "round": 20,
+   "date": "2027-01-27",
+   "time": "16:00",
+   "home": "ضمك",
+   "away": "الوحدة",
+   "venue": "ملعب نادي ضمك (خميس مشيط)",
+   "venueEn": "Damac Club Stadium, Khamis Mushait",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
+  },
+  {
+   "id": "mL79577",
+   "comp": "league",
+   "round": 21,
+   "date": "2027-02-03",
+   "time": "16:10",
+   "home": "العلا",
+   "away": "ضمك",
+   "venue": "استاد الأمير محمد بن عبدالعزيز (المدينة المنورة)",
+   "venueEn": "Prince Mohammed bin Abdulaziz Stadium, Madinah",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
   }
  ]
 }

@@ -235,4 +235,43 @@ DESCRIPTION:دوري الأولى · الجولة 18\nضد ضمك · خا
  دي ضمك (خميس مشيط)
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79555-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270119T124500Z
+DTEND:20270119T144500Z
+SUMMARY:الصقر × الجندل
+LOCATION:استاد مدينة الملك عبدالله الرياضية
+  (بريدة)
+DESCRIPTION:دوري الأولى · الجولة 19\nضد الجندل 
+ · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mL79562-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270125T130000Z
+DTEND:20270125T150000Z
+SUMMARY:الأخدود × الصقر
+LOCATION:استاد مدينة الملك فهد الرياضية (الط
+ ائف)
+DESCRIPTION:دوري الأولى · الجولة 20\nضد الأخدود
+  · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mL79573-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270202T125000Z
+DTEND:20270202T145000Z
+SUMMARY:الصقر × العدالة
+LOCATION:استاد مدينة الملك عبدالله الرياضية
+  (بريدة)
+DESCRIPTION:دوري الأولى · الجولة 21\nضد العدالة
+  · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

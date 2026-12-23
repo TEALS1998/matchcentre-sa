@@ -243,4 +243,41 @@ DESCRIPTION:دوري الأولى · الجولة 18\nضد الجيل ·
  على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79557-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270119T154000Z
+DTEND:20270119T174000Z
+SUMMARY:الوحدة × الزلفي
+LOCATION:استاد مدينة الملك عبدالعزيز الرياض
+ ية (مكة المكرمة)
+DESCRIPTION:دوري الأولى · الجولة 19\nضد الوحدة 
+ · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mL79564-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270126T124000Z
+DTEND:20270126T144000Z
+SUMMARY:الزلفي × العروبة
+LOCATION:ملعب نادي الزلفي (الزلفي)
+DESCRIPTION:دوري الأولى · الجولة 20\nضد العروبة
+  · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mL79572-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270201T150000Z
+DTEND:20270201T170000Z
+SUMMARY:هجر × الزلفي
+LOCATION:ملعب نادي هجر (الأحساء)
+DESCRIPTION:دوري الأولى · الجولة 21\nضد هجر · خا
+ رج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

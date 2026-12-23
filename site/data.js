@@ -5460,15 +5460,19 @@ window.LEAGUE_DATA = {
      "home": "الجبلين",
      "away": "العدالة",
      "venue": "استاد الأمير عبدالعزيز بن مساعد بن جلوي (حائل)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      1,
+      1
+     ],
      "weather": {
       "t": 22,
       "c": "sun",
       "src": "forecast",
       "at": "2026-12-23"
      },
-     "roundExact": true
+     "roundExact": true,
+     "svc": true
     },
     {
      "id": "m33624",

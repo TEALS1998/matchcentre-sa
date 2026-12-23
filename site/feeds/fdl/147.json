@@ -358,8 +358,11 @@
    "away": "العدالة",
    "venue": "استاد الأمير عبدالعزيز بن مساعد بن جلوي (حائل)",
    "venueEn": "Prince Abdulaziz bin Musaed Stadium, Hail",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    1,
+    1
+   ],
    "changes": []
   },
   {

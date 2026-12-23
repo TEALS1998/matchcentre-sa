@@ -6182,6 +6182,25 @@ window.LEAGUE_DATA = {
      "roundExact": true
     },
     {
+     "id": "mL79612",
+     "saffId": "L79612",
+     "comp": "league",
+     "round": 19,
+     "date": "2027-01-18",
+     "time": "15:45",
+     "home": "الطائي",
+     "away": "العدالة",
+     "venue": "استاد الأمير عبدالعزيز بن مساعد بن جلوي (حائل)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 20,
+      "c": "sun",
+      "src": "typical",
+      "at": "2026-12-23"
+     }
+    },
+    {
      "id": "mL79554",
      "saffId": "L79554",
      "comp": "league",
@@ -6260,6 +6279,25 @@ window.LEAGUE_DATA = {
       "at": "2026-12-23"
      },
      "roundExact": true
+    },
+    {
+     "id": "mL79558",
+     "saffId": "L79558",
+     "comp": "league",
+     "round": 19,
+     "date": "2027-01-20",
+     "time": "15:50",
+     "home": "العروبة",
+     "away": "ضمك",
+     "venue": "ملعب نادي العروبة (الجوف)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 13,
+      "c": "sun",
+      "src": "typical",
+      "at": "2026-12-23"
+     }
     },
     {
      "id": "mL79559",

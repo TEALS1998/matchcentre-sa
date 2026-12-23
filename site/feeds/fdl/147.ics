@@ -265,6 +265,19 @@ DESCRIPTION:دوري الأولى · الجولة 18\nضد الوحدة
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:mL79612-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270118T124500Z
+DTEND:20270118T144500Z
+SUMMARY:الطائي × العدالة
+LOCATION:استاد الأمير عبدالعزيز بن مساعد بن 
+ جلوي (حائل)
+DESCRIPTION:دوري الأولى · الجولة 19\nضد الطائي 
+ · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:mL79569-fdl@match-centre
 DTSTAMP:20261223T000000Z
 SEQUENCE:0

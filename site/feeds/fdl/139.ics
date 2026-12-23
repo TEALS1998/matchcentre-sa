@@ -282,4 +282,17 @@ DESCRIPTION:دوري الأولى · الجولة 21\nضد الرائد
  · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79587-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270208T123000Z
+DTEND:20270208T143000Z
+SUMMARY:الجيل × العروبة
+LOCATION:ملعب مدينة الأمير عبدالله بن جلوي ا
+ لرياضية (الأحساء)
+DESCRIPTION:دوري الأولى · الجولة 22\nضد العروبة
+  · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

@@ -276,4 +276,16 @@ DESCRIPTION:دوري الأولى · الجولة 21\nضد الأنوار
   · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79581-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270208T124500Z
+DTEND:20270208T144500Z
+SUMMARY:الزلفي × الطائي
+LOCATION:ملعب نادي الزلفي (الزلفي)
+DESCRIPTION:دوري الأولى · الجولة 22\nضد الزلفي 
+ · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

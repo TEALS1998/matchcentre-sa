@@ -313,4 +313,17 @@ DESCRIPTION:دوري الأولى · الجولة 21\nضد النجمة
  · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79584-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270208T131000Z
+DTEND:20270208T151000Z
+SUMMARY:الأخدود × الوحدة
+LOCATION:استاد مدينة الملك فهد الرياضية (الط
+ ائف)
+DESCRIPTION:دوري الأولى · الجولة 22\nضد الوحدة 
+ · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

@@ -277,4 +277,17 @@ DESCRIPTION:دوري الأولى · الجولة 21\nضد الزلفي
  · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79579-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270208T125500Z
+DTEND:20270208T145500Z
+SUMMARY:الجبلين × هجر
+LOCATION:استاد الأمير عبدالعزيز بن مساعد بن 
+ جلوي (حائل)
+DESCRIPTION:دوري الأولى · الجولة 22\nضد الجبلين
+  · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

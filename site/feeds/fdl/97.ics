@@ -274,4 +274,16 @@ DESCRIPTION:دوري الأولى · الجولة 21\nضد البكيري
  ة · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79586-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270208T130000Z
+DTEND:20270208T150000Z
+SUMMARY:الجندل × العدالة
+LOCATION:استاد جامعة الجوف (الجوف)
+DESCRIPTION:دوري الأولى · الجولة 22\nضد العدالة
+  · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

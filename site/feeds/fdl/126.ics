@@ -276,4 +276,16 @@ DESCRIPTION:دوري الأولى · الجولة 21\nضد العلا ·
  خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79582-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270208T130500Z
+DTEND:20270208T150500Z
+SUMMARY:ضمك × البكيرية
+LOCATION:ملعب نادي ضمك (خميس مشيط)
+DESCRIPTION:دوري الأولى · الجولة 22\nضد البكيري
+ ة · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

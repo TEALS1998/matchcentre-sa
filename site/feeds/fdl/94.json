@@ -486,6 +486,20 @@
    "status": "upcoming",
    "score": null,
    "changes": []
+  },
+  {
+   "id": "mL79607",
+   "comp": "league",
+   "round": 25,
+   "date": "2027-03-13",
+   "time": "18:50",
+   "home": "البكيرية",
+   "away": "العروبة",
+   "venue": "ملعب نادي البكيرية (البكيرية)",
+   "venueEn": "Al Bukiryah Club Stadium",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
   }
  ]
 }

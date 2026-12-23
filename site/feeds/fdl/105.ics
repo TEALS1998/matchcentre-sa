@@ -315,4 +315,17 @@ DESCRIPTION:دوري الأولى · الجولة 24\nضد الرائد
  · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79609-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270314T131000Z
+DTEND:20270314T151000Z
+SUMMARY:الجبلين × جدة
+LOCATION:استاد الأمير عبدالعزيز بن مساعد بن 
+ جلوي (حائل)
+DESCRIPTION:دوري الأولى · الجولة 25\nضد الجبلين
+  · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

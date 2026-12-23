@@ -339,4 +339,16 @@ DESCRIPTION:دوري الأولى · الجولة 24\nضد هجر · عل
  ى أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79607-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270313T155000Z
+DTEND:20270313T175000Z
+SUMMARY:البكيرية × العروبة
+LOCATION:ملعب نادي البكيرية (البكيرية)
+DESCRIPTION:دوري الأولى · الجولة 25\nضد البكيري
+ ة · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

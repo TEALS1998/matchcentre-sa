@@ -312,4 +312,17 @@ DESCRIPTION:دوري الأولى · الجولة 24\nضد الجبلين
   · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79611-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270314T173000Z
+DTEND:20270314T193000Z
+SUMMARY:الصقر × الرائد
+LOCATION:استاد مدينة الملك عبدالله الرياضية
+  (بريدة)
+DESCRIPTION:دوري الأولى · الجولة 25\nضد الرائد 
+ · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

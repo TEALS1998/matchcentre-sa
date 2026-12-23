@@ -340,4 +340,17 @@ DESCRIPTION:دوري الأولى · الجولة 24\nضد الأنوار
   · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79614-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270315T153000Z
+DTEND:20270315T173000Z
+SUMMARY:العدالة × الأخدود
+LOCATION:ملعب مدينة الأمير عبدالله بن جلوي ا
+ لرياضية (الأحساء)
+DESCRIPTION:دوري الأولى · الجولة 25\nضد الأخدود
+  · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

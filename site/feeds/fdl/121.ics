@@ -357,4 +357,17 @@ DESCRIPTION:دوري الأولى · الجولة 24\nضد الجيل ·
  خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79610-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270314T161000Z
+DTEND:20270314T181000Z
+SUMMARY:العلا × الزلفي
+LOCATION:استاد الأمير محمد بن عبدالعزيز (الم
+ دينة المنورة)
+DESCRIPTION:دوري الأولى · الجولة 25\nضد الزلفي 
+ · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

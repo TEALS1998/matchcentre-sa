@@ -312,4 +312,16 @@ DESCRIPTION:دوري الأولى · الجولة 24\nضد الأخدود
   · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79606-fdl@match-centre
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270313T131500Z
+DTEND:20270313T151500Z
+SUMMARY:الجندل × الجيل
+LOCATION:استاد جامعة الجوف (الجوف)
+DESCRIPTION:دوري الأولى · الجولة 25\nضد الجيل · 
+ على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

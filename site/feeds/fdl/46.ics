@@ -457,4 +457,17 @@ DESCRIPTION:دوري الأولى · الجولة 33\nضد العدالة
   · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79695-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270511T163000Z
+DTEND:20270511T183000Z
+SUMMARY:الجبلين × ضمك
+LOCATION:استاد الأمير عبدالعزيز بن مساعد بن 
+ جلوي (حائل)
+DESCRIPTION:دوري الأولى · الجولة 34\nضد ضمك · عل
+ ى أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

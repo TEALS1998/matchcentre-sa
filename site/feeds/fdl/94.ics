@@ -449,4 +449,16 @@ DESCRIPTION:دوري الأولى · الجولة 33\nضد الوحدة
  · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79692-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270511T164000Z
+DTEND:20270511T184000Z
+SUMMARY:العروبة × الأخدود
+LOCATION:ملعب نادي العروبة (الجوف)
+DESCRIPTION:دوري الأولى · الجولة 34\nضد الأخدود
+  · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

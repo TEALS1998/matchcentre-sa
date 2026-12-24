@@ -420,4 +420,17 @@ DESCRIPTION:دوري الأولى · الجولة 33\nضد الرائد
  · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79688-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270511T163500Z
+DTEND:20270511T183500Z
+SUMMARY:العلا × الجندل
+LOCATION:استاد الأمير محمد بن عبدالعزيز (الم
+ دينة المنورة)
+DESCRIPTION:دوري الأولى · الجولة 34\nضد العلا · 
+ خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

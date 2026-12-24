@@ -433,4 +433,17 @@ DESCRIPTION:دوري الأولى · الجولة 33\nضد البكيري
  ة · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79689-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270511T155500Z
+DTEND:20270511T175500Z
+SUMMARY:الجيل × الطائي
+LOCATION:ملعب مدينة الأمير عبدالله بن جلوي ا
+ لرياضية (الأحساء)
+DESCRIPTION:دوري الأولى · الجولة 34\nضد الطائي 
+ · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

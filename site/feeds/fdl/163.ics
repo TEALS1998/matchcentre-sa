@@ -468,4 +468,16 @@ DESCRIPTION:دوري الأولى · الجولة 33\nضد الزلفي
  · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79692-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270511T164000Z
+DTEND:20270511T184000Z
+SUMMARY:العروبة × الأخدود
+LOCATION:ملعب نادي العروبة (الجوف)
+DESCRIPTION:دوري الأولى · الجولة 34\nضد العروبة
+  · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

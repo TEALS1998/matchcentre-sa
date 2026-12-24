@@ -561,6 +561,20 @@
    "status": "upcoming",
    "score": null,
    "changes": []
+  },
+  {
+   "id": "mL79688",
+   "comp": "league",
+   "round": 34,
+   "date": "2027-05-11",
+   "time": "19:35",
+   "home": "العلا",
+   "away": "الجندل",
+   "venue": "استاد الأمير محمد بن عبدالعزيز (المدينة المنورة)",
+   "venueEn": "Prince Mohammed bin Abdulaziz Stadium, Madinah",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
   }
  ]
 }

@@ -431,4 +431,16 @@ DESCRIPTION:دوري الأولى · الجولة 33\nضد الصقر ·
  خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79691-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270511T162000Z
+DTEND:20270511T182000Z
+SUMMARY:النجمة × البكيرية
+LOCATION:ملعب إدارة التعليم (عنيزة)
+DESCRIPTION:دوري الأولى · الجولة 34\nضد البكيري
+ ة · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

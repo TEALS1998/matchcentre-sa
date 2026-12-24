@@ -414,4 +414,16 @@ DESCRIPTION:دوري الأولى · الجولة 32\nضد البكيري
  ة · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79685-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270506T160000Z
+DTEND:20270506T180000Z
+SUMMARY:الأنوار × جدة
+LOCATION:ملعب نادي الأنوار (حوطة بني تميم)
+DESCRIPTION:دوري الأولى · الجولة 33\nضد الأنوار
+  · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

@@ -441,4 +441,17 @@ DESCRIPTION:دوري الأولى · الجولة 32\nضد هجر · خا
  رج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79686-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270506T155500Z
+DTEND:20270506T175500Z
+SUMMARY:العدالة × الجبلين
+LOCATION:ملعب مدينة الأمير عبدالله بن جلوي ا
+ لرياضية (الأحساء)
+DESCRIPTION:دوري الأولى · الجولة 33\nضد الجبلين
+  · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

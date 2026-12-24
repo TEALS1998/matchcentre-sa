@@ -417,4 +417,16 @@ DESCRIPTION:دوري الأولى · الجولة 32\nضد جدة · خا
  رج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79682-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270506T162000Z
+DTEND:20270506T182000Z
+SUMMARY:البكيرية × الجيل
+LOCATION:ملعب نادي البكيرية (البكيرية)
+DESCRIPTION:دوري الأولى · الجولة 33\nضد الجيل · 
+ على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

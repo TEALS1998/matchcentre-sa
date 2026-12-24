@@ -559,6 +559,20 @@
    "status": "upcoming",
    "score": null,
    "changes": []
+  },
+  {
+   "id": "mL79687",
+   "comp": "league",
+   "round": 33,
+   "date": "2027-05-06",
+   "time": "19:10",
+   "home": "ضمك",
+   "away": "هجر",
+   "venue": "ملعب نادي ضمك (خميس مشيط)",
+   "venueEn": "Damac Club Stadium, Khamis Mushait",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
   }
  ]
 }

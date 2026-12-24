@@ -436,4 +436,17 @@ DESCRIPTION:دوري الأولى · الجولة 32\nضد الجندل
  · على أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79680-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270506T162500Z
+DTEND:20270506T182500Z
+SUMMARY:الوحدة × العروبة
+LOCATION:استاد مدينة الملك عبدالعزيز الرياض
+ ية (مكة المكرمة)
+DESCRIPTION:دوري الأولى · الجولة 33\nضد الوحدة 
+ · خارج أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

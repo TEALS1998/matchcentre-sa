@@ -427,4 +427,17 @@ DESCRIPTION:دوري الأولى · الجولة 32\nضد النجمة
  · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79681-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270506T163000Z
+DTEND:20270506T183000Z
+SUMMARY:الطائي × العلا
+LOCATION:استاد الأمير عبدالعزيز بن مساعد بن 
+ جلوي (حائل)
+DESCRIPTION:دوري الأولى · الجولة 33\nضد العلا · 
+ على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

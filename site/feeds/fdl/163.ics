@@ -455,4 +455,17 @@ DESCRIPTION:دوري الأولى · الجولة 32\nضد الجيل ·
  خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79683-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270506T162500Z
+DTEND:20270506T182500Z
+SUMMARY:الأخدود × الزلفي
+LOCATION:استاد مدينة الملك فهد الرياضية (الط
+ ائف)
+DESCRIPTION:دوري الأولى · الجولة 33\nضد الزلفي 
+ · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

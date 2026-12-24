@@ -408,4 +408,16 @@ DESCRIPTION:دوري الأولى · الجولة 32\nضد العروبة
   · خارج أرضنا
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:mL79679-fdl@match-centre
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270506T163500Z
+DTEND:20270506T183500Z
+SUMMARY:الجندل × الرائد
+LOCATION:استاد جامعة الجوف (الجوف)
+DESCRIPTION:دوري الأولى · الجولة 33\nضد الرائد 
+ · على أرضنا
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

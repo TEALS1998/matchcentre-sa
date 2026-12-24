@@ -537,6 +537,20 @@
    "status": "upcoming",
    "score": null,
    "changes": []
+  },
+  {
+   "id": "mL79681",
+   "comp": "league",
+   "round": 33,
+   "date": "2027-05-06",
+   "time": "19:30",
+   "home": "الطائي",
+   "away": "العلا",
+   "venue": "استاد الأمير عبدالعزيز بن مساعد بن جلوي (حائل)",
+   "venueEn": "Prince Abdulaziz bin Musaed Stadium, Hail",
+   "status": "upcoming",
+   "score": null,
+   "changes": []
   }
  ]
 }

@@ -1,5 +1,84 @@
 [
  {
+  "at": "2026-12-26T14:14:35.609Z",
+  "fp": "fe04a33b3a9060b8",
+  "back": false,
+  "changes": [
+   "Hosts: saff-ti.com, saff.com.sa, reactjs.org, reactrouter.com, github.com, www.i18next.com, motion.dev, saff.cloud, www.saffcare.sa, www.saffplus.sa, saudi2034.com.sa, www.saff.com.sa",
+   "Addresses in scripts: saff-ti.com/SAFF-Backend/public/api/v1, saff.com.sa/api/v1, ui-avatars.com/api/",
+   "League links: http://127.0.0.1:8000/api/v1, https://saff-ti.com/SAFF-Backend/public/api/v1, https://saff.com.sa/api/v1, /Media-Center/Archived-News, /cms/news, /cms/news/categories, /MatchDetails/${e}, /National-Teams/${e}",
+   "sitemap: status 0 → 200",
+   "sitemap: title \"\" → \"الاتحاد السعودي لكرة القدم\"",
+   "sitemap: scripts 0 → 1"
+  ],
+  "found": {
+   "hosts": [
+    "saff-ti.com",
+    "saff.com.sa",
+    "reactjs.org",
+    "reactrouter.com",
+    "github.com",
+    "www.i18next.com",
+    "motion.dev",
+    "saff.cloud",
+    "www.saffcare.sa",
+    "www.saffplus.sa",
+    "saudi2034.com.sa",
+    "www.saff.com.sa"
+   ],
+   "paths": [
+    "http://127.0.0.1:8000/api/v1",
+    "https://saff-ti.com/SAFF-Backend/public/api/v1",
+    "https://saff.com.sa/api/v1",
+    "/Media-Center/Archived-News",
+    "/cms/news",
+    "/cms/news/categories",
+    "/MatchDetails/${e}",
+    "/National-Teams/${e}",
+    "/Championships/${e}",
+    "application/json",
+    "/locales/{{lng}}/{{ns}}.json",
+    "news.php",
+    "news_details.php",
+    "news-details.php",
+    "newsdetail.php",
+    "news_detail.php",
+    "article.php",
+    "all_news.php",
+    "news_list.php",
+    "latest_news.php",
+    "archive.php",
+    "archived_news.php",
+    "championship.php",
+    "championships.php",
+    "competition.php",
+    "competitions.php",
+    "league.php",
+    "calendar.php",
+    "matches.php",
+    "fixtures.php",
+    "results.php",
+    "index.php",
+    "home.php",
+    "default.php",
+    "main.php",
+    "match.php",
+    "match_details.php",
+    "game.php",
+    "team.php",
+    "teams.php"
+   ],
+   "api": [
+    "saff-ti.com/SAFF-Backend/public/api/v1",
+    "saff.com.sa/api/v1",
+    "ui-avatars.com/api/"
+   ],
+   "scripts": [
+    "https://www.saff.com.sa/assets/index-SMQBExZQ.js"
+   ]
+  }
+ },
+ {
   "at": "2026-12-26T14:12:18.443Z",
   "fp": "f44571fc20a9807c",
   "back": false,
@@ -3075,20 +3154,6 @@
    "en: title \"الاتحاد السعودي لكرة القدم\" → \"\"",
    "en: scripts 1 → 0"
   ],
-  "found": {
-   "hosts": [],
-   "paths": [],
-   "api": [],
-   "scripts": [
-    "https://www.saff.com.sa/assets/index-CAzelc0o.js"
-   ]
-  }
- },
- {
-  "at": "2026-12-13T14:52:43.710Z",
-  "fp": "67ba4da50138c2d8",
-  "back": false,
-  "changes": [],
   "found": {
    "hosts": [],
    "paths": [],

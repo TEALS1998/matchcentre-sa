@@ -1,13 +1,13 @@
 {
  "fdl": {
-  "ok": false,
-  "lastRead": "2026-12-26T10:13:06.720Z",
+  "ok": true,
+  "lastRead": "2026-12-26T14:08:57.199Z",
   "missing": [],
   "offKey": ""
  },
  "spl": {
   "ok": true,
-  "lastRead": "2026-12-26T14:06:28.477Z",
+  "lastRead": "2026-12-26T14:09:01.238Z",
   "missing": [
    "super-2026-12-19-AlQadsia",
    "super-2026-12-20-AlNassr"

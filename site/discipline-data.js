@@ -3,7 +3,7 @@
 window.DISCIPLINE = {
  "source": "https://saff.com.sa/api/v1/committees/13/documents",
  "parser": 5,
- "checked": "2026-12-21",
+ "checked": "2026-12-28",
  "batches": {
   "2026-11-24": 4,
   "2026-11-22": 8,
@@ -44,6 +44,31 @@ window.DISCIPLINE = {
   "2026-12-08": 2
  },
  "decisions": [
+  {
+   "no": "174/ل ض/2026",
+   "date": "2026-12-28",
+   "match": {
+    "home": "الأخدود",
+    "date": "2026-12-22"
+   },
+   "person": "ابراهيم محمد عشي",
+   "role": "لاعب",
+   "club": "الأخدود",
+   "reason": "بطاقة حمراء مباشرة لقيامه باللعب العنيف تجاه لاعب الفريق المنافس",
+   "ban": 1,
+   "fine": 7500,
+   "url": "https://saff.com.sa/api/v1/committees/13/documents",
+   "kind": "league",
+   "appeal": false,
+   "out": [
+    {
+     "date": "2026-12-29",
+     "home": "الأخدود",
+     "away": "العروبة",
+     "round": 17
+    }
+   ]
+  },
   {
    "no": "158/ل ض/2026",
    "date": "2026-12-21",

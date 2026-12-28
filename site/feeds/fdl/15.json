@@ -330,8 +330,11 @@
    "away": "الرائد",
    "venue": "ملعب نادي الأنوار (حوطة بني تميم)",
    "venueEn": "Al Anwar Club Stadium, Hotat Bani Tamim",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    2,
+    1
+   ],
    "changes": []
   },
   {

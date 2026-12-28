@@ -5570,15 +5570,19 @@ window.LEAGUE_DATA = {
      "home": "الأنوار",
      "away": "الرائد",
      "venue": "ملعب نادي الأنوار (حوطة بني تميم)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      2,
+      1
+     ],
      "weather": {
       "t": 19,
       "c": "cloud",
       "src": "forecast",
       "at": "2026-12-28"
      },
-     "roundExact": true
+     "roundExact": true,
+     "svc": true
     },
     {
      "id": "m33628",

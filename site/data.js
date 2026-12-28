@@ -5513,7 +5513,7 @@ window.LEAGUE_DATA = {
      "home": "الجندل",
      "away": "العلا",
      "venue": "استاد جامعة الجوف (الجوف)",
-     "status": "upcoming",
+     "status": "played",
      "orig": "2026-12-21",
      "changes": [
       {
@@ -5529,7 +5529,12 @@ window.LEAGUE_DATA = {
       }
      ],
      "saffId": "33625",
-     "roundExact": true
+     "roundExact": true,
+     "score": [
+      0,
+      1
+     ],
+     "svc": true
     },
     {
      "id": "m33626",
@@ -5541,15 +5546,19 @@ window.LEAGUE_DATA = {
      "home": "الطائي",
      "away": "الجيل",
      "venue": "استاد الأمير عبدالعزيز بن مساعد بن جلوي (حائل)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      2,
+      2
+     ],
      "weather": {
       "t": 22,
       "c": "cloud",
       "src": "forecast",
       "at": "2026-12-28"
      },
-     "roundExact": true
+     "roundExact": true,
+     "svc": true
     },
     {
      "id": "m33627",

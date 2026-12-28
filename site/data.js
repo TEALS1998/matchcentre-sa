@@ -4,7 +4,7 @@
 /* weather per match: t = °C at kick off, c = sun|clear|partly|cloud|rain|storm|dust|fog,
    src = typical (same date last year) | forecast (within 14 days) | observed (after the match). Source: Open-Meteo. */
 window.LEAGUE_DATA = {
- "lastChecked": "2026-12-28",
+ "lastChecked": "2026-12-29",
  "source": "https://www.saff.com.sa/championship.php?id=416",
  "current": "2026/27",
  "teams": {
@@ -5444,8 +5444,8 @@ window.LEAGUE_DATA = {
      "weather": {
       "t": 20,
       "c": "sun",
-      "src": "forecast",
-      "at": "2026-12-23"
+      "src": "observed",
+      "at": "2026-12-29"
      },
      "roundExact": true,
      "svc": true
@@ -5466,10 +5466,10 @@ window.LEAGUE_DATA = {
       1
      ],
      "weather": {
-      "t": 22,
+      "t": 20,
       "c": "sun",
-      "src": "forecast",
-      "at": "2026-12-23"
+      "src": "observed",
+      "at": "2026-12-29"
      },
      "roundExact": true,
      "svc": true
@@ -5490,10 +5490,10 @@ window.LEAGUE_DATA = {
       3
      ],
      "weather": {
-      "t": 14,
+      "t": 15,
       "c": "clear",
-      "src": "forecast",
-      "at": "2026-12-23"
+      "src": "observed",
+      "at": "2026-12-29"
      },
      "roundExact": true,
      "svc": true
@@ -5600,7 +5600,7 @@ window.LEAGUE_DATA = {
       "t": 20,
       "c": "partly",
       "src": "forecast",
-      "at": "2026-12-28"
+      "at": "2026-12-29"
      },
      "roundExact": true
     },
@@ -5620,7 +5620,7 @@ window.LEAGUE_DATA = {
       "t": 22,
       "c": "partly",
       "src": "forecast",
-      "at": "2026-12-28"
+      "at": "2026-12-29"
      },
      "roundExact": true
     },
@@ -5637,10 +5637,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 25,
+      "t": 26,
       "c": "partly",
       "src": "forecast",
-      "at": "2026-12-28"
+      "at": "2026-12-29"
      },
      "roundExact": true
     },
@@ -5675,7 +5675,7 @@ window.LEAGUE_DATA = {
       "t": 20,
       "c": "partly",
       "src": "forecast",
-      "at": "2026-12-28"
+      "at": "2026-12-29"
      }
     },
     {
@@ -5709,7 +5709,7 @@ window.LEAGUE_DATA = {
       "t": 20,
       "c": "partly",
       "src": "forecast",
-      "at": "2026-12-28"
+      "at": "2026-12-29"
      }
     },
     {
@@ -5728,7 +5728,7 @@ window.LEAGUE_DATA = {
       "t": 22,
       "c": "cloud",
       "src": "forecast",
-      "at": "2026-12-28"
+      "at": "2026-12-29"
      },
      "roundExact": true
     },
@@ -5745,10 +5745,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 14,
+      "t": 12,
       "c": "rain",
       "src": "forecast",
-      "at": "2026-12-28"
+      "at": "2026-12-29"
      },
      "roundExact": true
     },
@@ -5765,10 +5765,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 15,
-      "c": "rain",
+      "t": 11,
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-12-28"
+      "at": "2026-12-29"
      },
      "roundExact": true
     },
@@ -5785,10 +5785,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 18,
-      "c": "rain",
+      "t": 22,
+      "c": "sun",
       "src": "forecast",
-      "at": "2026-12-28"
+      "at": "2026-12-29"
      },
      "roundExact": true
     },
@@ -5805,10 +5805,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 18,
+      "t": 22,
       "c": "sun",
       "src": "forecast",
-      "at": "2026-12-28"
+      "at": "2026-12-29"
      },
      "roundExact": true
     },
@@ -5825,10 +5825,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 18,
+      "t": 22,
       "c": "sun",
       "src": "forecast",
-      "at": "2026-12-28"
+      "at": "2026-12-29"
      },
      "roundExact": true
     },
@@ -5845,20 +5845,20 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 18,
+      "t": 20,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-28"
+      "at": "2026-12-29"
      },
      "roundExact": true
     },
     {
      "id": "l18",
      "weather": {
-      "t": 18,
-      "c": "partly",
+      "t": 20,
+      "c": "rain",
       "src": "forecast",
-      "at": "2026-12-28"
+      "at": "2026-12-29"
      },
      "comp": "league",
      "round": 18,
@@ -5924,10 +5924,10 @@ window.LEAGUE_DATA = {
       }
      ],
      "weather": {
-      "t": 20,
+      "t": 23,
       "c": "partly",
       "src": "forecast",
-      "at": "2026-12-28"
+      "at": "2026-12-29"
      }
     },
     {
@@ -5970,10 +5970,10 @@ window.LEAGUE_DATA = {
       }
      ],
      "weather": {
-      "t": 25,
-      "c": "partly",
+      "t": 27,
+      "c": "clear",
       "src": "forecast",
-      "at": "2026-12-28"
+      "at": "2026-12-29"
      }
     },
     {
@@ -5989,10 +5989,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 17,
+      "t": 28,
       "c": "sun",
       "src": "forecast",
-      "at": "2026-12-28"
+      "at": "2026-12-29"
      },
      "roundExact": true,
      "changes": [
@@ -6036,19 +6036,19 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 13,
-      "c": "partly",
+      "t": 14,
+      "c": "sun",
       "src": "forecast",
-      "at": "2026-12-28"
+      "at": "2026-12-29"
      }
     },
     {
      "id": "cup-r16",
      "weather": {
-      "t": 18,
+      "t": 19,
       "c": "sun",
       "src": "forecast",
-      "at": "2026-12-28"
+      "at": "2026-12-29"
      },
      "comp": "cup",
      "round": "r16",
@@ -6134,10 +6134,10 @@ window.LEAGUE_DATA = {
      ],
      "src": "Global Sports Archive fixture list (converted to Saudi time); SAFF schedule moved the round to 11-12 Jan 2027",
      "weather": {
-      "t": 14,
+      "t": 12,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-28"
+      "at": "2026-12-29"
      },
      "saffId": "37573"
     },
@@ -6168,10 +6168,10 @@ window.LEAGUE_DATA = {
      ],
      "src": "Global Sports Archive fixture list (converted to Saudi time); SAFF schedule moved the round to 11-12 Jan 2027",
      "weather": {
-      "t": 22,
-      "c": "cloud",
-      "src": "typical",
-      "at": "2026-11-29"
+      "t": 11,
+      "c": "sun",
+      "src": "forecast",
+      "at": "2026-12-29"
      },
      "saffId": "37570"
     },

@@ -5642,15 +5642,19 @@ window.LEAGUE_DATA = {
      "home": "الوحدة",
      "away": "جدة",
      "venue": "استاد مدينة الملك عبدالعزيز الرياضية (مكة المكرمة)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      2,
+      0
+     ],
      "weather": {
       "t": 26,
       "c": "partly",
       "src": "forecast",
       "at": "2026-12-29"
      },
-     "roundExact": true
+     "roundExact": true,
+     "svc": true
     },
     {
      "id": "m33631",

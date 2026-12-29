@@ -318,8 +318,11 @@
    "away": "جدة",
    "venue": "استاد مدينة الملك عبدالعزيز الرياضية (مكة المكرمة)",
    "venueEn": "King Abdulaziz Sports City, Makkah",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    2,
+    0
+   ],
    "changes": []
   },
   {

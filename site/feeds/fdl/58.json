@@ -343,8 +343,11 @@
    "away": "النجمة",
    "venue": "ملعب نادي البكيرية (البكيرية)",
    "venueEn": "Al Bukiryah Club Stadium",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    2,
+    3
+   ],
    "changes": []
   },
   {

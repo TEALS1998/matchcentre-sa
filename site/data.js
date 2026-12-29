@@ -5618,15 +5618,19 @@ window.LEAGUE_DATA = {
      "home": "الأخدود",
      "away": "العروبة",
      "venue": "استاد مدينة الملك فهد الرياضية (الطائف)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      0,
+      3
+     ],
      "weather": {
       "t": 22,
       "c": "partly",
       "src": "forecast",
       "at": "2026-12-29"
      },
-     "roundExact": true
+     "roundExact": true,
+     "svc": true
     },
     {
      "id": "m33630",

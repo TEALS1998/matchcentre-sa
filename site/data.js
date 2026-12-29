@@ -5691,11 +5691,31 @@ window.LEAGUE_DATA = {
      }
     },
     {
+     "id": "m33633",
+     "saffId": "33633",
+     "comp": "league",
+     "round": 17,
+     "date": "2026-12-30",
+     "time": "17:40",
+     "home": "العدالة",
+     "away": "الزلفي",
+     "venue": "ملعب مدينة الأمير عبدالله بن جلوي الرياضية (الأحساء)",
+     "status": "upcoming",
+     "score": null,
+     "weather": {
+      "t": 22,
+      "c": "cloud",
+      "src": "forecast",
+      "at": "2026-12-29"
+     },
+     "roundExact": true
+    },
+    {
      "id": "m33632",
      "saffId": "33632",
      "comp": "league",
      "round": 17,
-     "date": "2026-12-30",
+     "date": "2026-12-31",
      "time": "15:40",
      "home": "ضمك",
      "away": "الجبلين",
@@ -5715,34 +5735,27 @@ window.LEAGUE_DATA = {
         "ملعب نادي ضمك (خميس مشيط)"
        ],
        "at": "2026-11-29"
+      },
+      {
+       "field": "date",
+       "from": [
+        "Wed 30 Dec 2026 15:40",
+        "الأربعاء 30 ديسمبر 15:40"
+       ],
+       "to": [
+        "Thu 31 Dec 2026 15:40",
+        "الخميس 31 ديسمبر 15:40"
+       ],
+       "at": "2026-12-29"
       }
      ],
+     "orig": "2026-12-30",
      "weather": {
-      "t": 20,
-      "c": "partly",
-      "src": "forecast",
-      "at": "2026-12-29"
-     }
-    },
-    {
-     "id": "m33633",
-     "saffId": "33633",
-     "comp": "league",
-     "round": 17,
-     "date": "2026-12-30",
-     "time": "17:40",
-     "home": "العدالة",
-     "away": "الزلفي",
-     "venue": "ملعب مدينة الأمير عبدالله بن جلوي الرياضية (الأحساء)",
-     "status": "upcoming",
-     "score": null,
-     "weather": {
-      "t": 22,
+      "t": 19,
       "c": "cloud",
       "src": "forecast",
       "at": "2026-12-29"
-     },
-     "roundExact": true
+     }
     },
     {
      "id": "m33634",

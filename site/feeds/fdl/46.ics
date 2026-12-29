@@ -226,15 +226,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:m33632-fdl@match-centre
 DTSTAMP:20261229T000000Z
-SEQUENCE:1
-DTSTART:20261230T124000Z
-DTEND:20261230T144000Z
+SEQUENCE:2
+DTSTART:20261231T124000Z
+DTEND:20261231T144000Z
 SUMMARY:ضمك × الجبلين
 LOCATION:ملعب نادي ضمك (خميس مشيط)
 DESCRIPTION:دوري الأولى · الجولة 17\nضد ضمك · خا
  رج أرضنا\nتعديل 2026-11-29: مدينة الأمير سلطا
  ن بن عبدالعزيز الرياضية (أبها) ← ملعب نا
- دي ضمك (خميس مشيط)
+ دي ضمك (خميس مشيط)\nتعديل 2026-12-29: الأربعاء
+  30 ديسمبر 15:40 ← الخميس 31 ديسمبر 15:40
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

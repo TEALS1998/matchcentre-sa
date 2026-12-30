@@ -2803,13 +2803,18 @@ tabs();table();
   const L=n=>n===US?CREST:(LOGOS[n]||"");
   const rk=m=>m.comp!=="league"?0:+m.round||99;const ord=chgList.slice().sort((a,b)=>rk(a)-rk(b)||(a.date<b.date?-1:1));
   const chain=new Set(ord.filter(m=>m.orig&&ord.some(o=>o!==m&&o.date===m.orig)).map(m=>m.id));
+  /* whole words only, so the LED never shows half a word */
+  const fit=(t,n)=>{if(t.length<=n)return t;const w=t.split(" ");while(w.length>1&&w.join(" ").length>n)w.pop();return w.join(" ").slice(0,n);};
+  /* a stadium text in either language -> [English name, English city] */
+  const vparts=v=>{let t=String(v||"").replace(/,[^,]* at home$/i,"").trim();t=vEn(t);const p=t.match(/^(.*?)\s*\(([^()]*)\)$/),k=t.lastIndexOf(",");
+    const n=p?p[1]:k>0?t.slice(0,k):t,c=(p?p[2]:k>0?t.slice(k+1):"").trim(),g=(DATA.cities||{})[c];return [n.trim(),g?g.en:c];};
   const short=(f,t,o)=>{t=String(t||"");if(/not announced|لم يُعلن/i.test(t))return "TBA";if(/^not set/i.test(t))return "NOT SET";
-    if(f==="venue"&&o!=null){const cy=x=>{const c=String(x).split(",");return c.length>1?c[c.length-1].trim():"";};if(cy(t)&&cy(o)&&cy(t)===cy(o))return t.split(",")[0].split(" ").filter(w=>!/^(Stadium|Club)$/i.test(w)).slice(0,2).join(" ").toUpperCase();}
+    if(f==="venue"){const [n,c]=vparts(t),oc=o!=null?vparts(o)[1]:"";return fit((c&&c!==oc?c:n.split(" ").filter(w=>!/^(Stadium|Club|Sports|City)$/i.test(w)).slice(0,2).join(" ").replace(/^Prince /i,"P. ")).toUpperCase(),14);}
+    if(f==="date"){const r2=t.match(/(\d{1,2} [A-Za-z]{3}) to [A-Za-z]{3} (\d{1,2} [A-Za-z]{3})/);if(r2)return `${r2[1]}-${r2[2]}`.toUpperCase();}
     if(f==="date"){const rg=t.match(/(\d{1,2}) to \w* ?(\d{1,2}) ([A-Za-z]{3})/);if(rg)return `${rg[1]} TO ${rg[2]} ${rg[3]}`.toUpperCase();}
     if(f==="date"&&!/\d{1,2} [A-Za-z]{3}/.test(t)){const m=t.match(/([A-Za-z]{3})[a-z]* (\d{4})/);if(m)return (m[1]+" "+m[2]).toUpperCase();}
-    if(f==="date"){const m=t.match(/(\d{1,2}) ([A-Za-z]{3})/);const d=t.match(/^([A-Za-z]{3})/);return m?`${d?d[1]+" ":""}${m[1]} ${m[2]}`.toUpperCase():t.toUpperCase().slice(0,14);}
-    if(f==="time")return t.toUpperCase().slice(0,8);
-    if(f==="venue"){const c=t.split(",");return (c.length>1?c[c.length-1]:t.split(" ").slice(0,2).join(" ")).trim().toUpperCase().slice(0,14);}
+    if(f==="date"){const m=t.match(/(\d{1,2}) ([A-Za-z]{3})/);const d=t.match(/\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]* \d/);return m?`${d?d[1]+" ":""}${m[1]} ${m[2]}`.toUpperCase():t.toUpperCase().slice(0,14);}
+    if(f==="time"){const h=t.match(/\b\d{1,2}:\d{2}\b/);return h?h[0]:"TBC";}
     if(f==="status")return t.split(",")[0].toUpperCase().slice(0,14);
     if(f==="home")return t.replace(/ at home/i," HOME").toUpperCase().slice(0,14);
     return t.toUpperCase().slice(0,14);};
@@ -2820,7 +2825,7 @@ tabs();table();
       if(!isNaN(a)&&!isNaN(b)){const d=Math.round((b-a)/864e5);return chain.has(m.id)&&d>0?["DOMINO +"+d+"D","أثر الدومينو","dom"]:d>0?["DELAYED +"+d+"D",`تأجلت ${AN(d,"day")}`,"del"]:["EARLIER "+d+"D",`قُدّمت ${AN(-d,"day")}`,"del"];}
       return /not announced|لم يُعلن/i.test(x.to[0])?["NO DATE YET","بدون موعد","pp"]:["NEW DATE","موعد جديد","new"];}
     if(x.field==="venue")return ["GATE CHANGE","تغيير الملعب","gate"];
-    if(x.field==="time")return ["TIME SET","تحدد الوقت","new"];
+    if(x.field==="time")return isReal(x.from[0])?["NEW TIME","وقت جديد","new"]:["TIME SET","تحدد الوقت","new"];
     if(x.field==="home")return ["SWAPPED","انعكست الأرض","gate"];
     if(x.field==="status"){if(/played/i.test(x.to[0]))return ["COMPLETED","لُعبت","ok"];if(/postponed/i.test(x.to[0]))return ["POSTPONED","مؤجلة","pp"];return ["BACK ON","عادت للجدول","ok"];}
     return ["UPDATED","تحديث","new"];};
@@ -2828,7 +2833,9 @@ tabs();table();
   const pick=m=>{const by=f=>m.changes.filter(x=>x.field===f);const real=x=>!/not announced|لم يُعلن|^not set/i.test(x.to[0]);
     for(const f of ["date","venue","home","time","status"]){const xs=by(f);if(xs.length){const fr=xs.find(x=>!/not announced|لم يُعلن|^not set/i.test(x.from[0]))||xs[0],to=[...xs].reverse().find(real)||xs[xs.length-1];return {field:f,from:fr.from,to:to.to};}}return m.changes[0];};
   const isReal=t=>!/not announced|لم يُعلن|^not set/i.test(t);
-  const merged=m=>{const out=[];["date","venue","home","time"].forEach(f=>{const xs=m.changes.filter(x=>x.field===f);if(!xs.length)return;const fr=xs.find(x=>isReal(x.from[0]))||xs[0],to=[...xs].reverse().find(x=>isReal(x.to[0]))||xs[xs.length-1];out.push({field:f,from:fr.from,to:to.to});});
+  const merged=m=>{const out=[];["date","venue","home","time"].forEach(f=>{const xs=m.changes.filter(x=>x.field===f);if(!xs.length)return;const fr=xs.find(x=>isReal(x.from[0]))||xs[0],to=[...xs].reverse().find(x=>isReal(x.to[0]))||xs[xs.length-1];
+      /* moved and then moved back: show the last move, not the same value twice */
+      const last=xs[xs.length-1],same=short(f,fr.from[0],to.to[0])===short(f,to.to[0],fr.from[0]);out.push({field:f,from:same?last.from:fr.from,to:same?last.to:to.to});});
     if(!out.length&&m.changes.length){const x=m.changes[m.changes.length-1];out.push(x);}return out;};
   const rmk=(m,x)=>{if(m.status==="postponed")return ["POSTPONED","مؤجلة","pp"];if(x.field==="date"){const rg=x.from[0].match(/(\d{1,2}) to \w* ?\d{1,2} ([A-Za-z]{3}) (\d{4})/);if(rg){const a=Date.parse(rg[1]+" "+rg[2]+" "+rg[3]),b=Date.parse(x.to[0].replace(/^\w+ /,""));if(!isNaN(a)&&!isNaN(b)){const d=Math.round((b-a)/864e5);return ["DELAYED ~"+d+"D",`تأجلت حوالي ${AN(d,"day")}`,"del"];}}
     if(!/\d{1,2} [A-Za-z]{3}/.test(x.from[0])&&isReal(x.from[0]))return ["DATE SET","تحدد الموعد","new"];}return remark(m,x);};

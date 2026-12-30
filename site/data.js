@@ -5704,15 +5704,19 @@ window.LEAGUE_DATA = {
      "home": "العدالة",
      "away": "الزلفي",
      "venue": "ملعب مدينة الأمير عبدالله بن جلوي الرياضية (الأحساء)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      1,
+      0
+     ],
      "weather": {
       "t": 22,
       "c": "cloud",
       "src": "forecast",
       "at": "2026-12-30"
      },
-     "roundExact": true
+     "roundExact": true,
+     "svc": true
     },
     {
      "id": "m33632",

@@ -5666,8 +5666,11 @@ window.LEAGUE_DATA = {
      "home": "الصقر",
      "away": "هجر",
      "venue": "استاد مدينة الملك عبدالله الرياضية (بريدة)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      2,
+      1
+     ],
      "roundExact": true,
      "changes": [
       {
@@ -5688,7 +5691,8 @@ window.LEAGUE_DATA = {
       "c": "partly",
       "src": "forecast",
       "at": "2026-12-30"
-     }
+     },
+     "svc": true
     },
     {
      "id": "m33633",

@@ -5728,8 +5728,11 @@ window.LEAGUE_DATA = {
      "home": "ضمك",
      "away": "الجبلين",
      "venue": "ملعب نادي ضمك (خميس مشيط)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      2,
+      1
+     ],
      "roundExact": true,
      "changes": [
       {
@@ -5763,7 +5766,8 @@ window.LEAGUE_DATA = {
       "c": "cloud",
       "src": "forecast",
       "at": "2026-12-31"
-     }
+     },
+     "svc": true
     },
     {
      "id": "m33634",

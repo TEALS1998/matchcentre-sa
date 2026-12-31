@@ -332,8 +332,11 @@
    "away": "الجبلين",
    "venue": "ملعب نادي ضمك (خميس مشيط)",
    "venueEn": "Damac Club Stadium, Khamis Mushait",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    2,
+    1
+   ],
    "changes": [
     {
      "field": "venue",

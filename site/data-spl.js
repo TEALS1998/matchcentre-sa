@@ -7026,15 +7026,19 @@ window.LEAGUE_DATA = {
      "home": "الاتفاق",
      "away": "الفيحاء",
      "venue": "استاد الأمير محمد بن فهد (الدمام)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      2,
+      1
+     ],
      "roundExact": true,
      "weather": {
       "t": 22,
       "c": "cloud",
       "src": "forecast",
       "at": "2026-12-31"
-     }
+     },
+     "svc": true
     },
     {
      "id": "m33151",

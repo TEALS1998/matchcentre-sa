@@ -360,8 +360,11 @@
    "away": "الفيحاء",
    "venue": "استاد الأمير محمد بن فهد (الدمام)",
    "venueEn": "Prince Mohamed bin Fahd Stadium, Dammam",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    2,
+    1
+   ],
    "changes": []
   },
   {

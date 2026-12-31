@@ -349,14 +349,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mL79633-fdl@match-centre
 DTSTAMP:20261231T000000Z
-SEQUENCE:0
-DTSTART:20270403T161500Z
-DTEND:20270403T181500Z
+SEQUENCE:1
+DTSTART:20270404T161500Z
+DTEND:20270404T181500Z
 SUMMARY:الوحدة × الرائد
 LOCATION:استاد مدينة الملك عبدالعزيز الرياض
  ية (مكة المكرمة)
 DESCRIPTION:دوري الأولى · الجولة 27\nضد الوحدة 
- · خارج أرضنا
+ · خارج أرضنا\nتعديل 2026-12-31: السبت 3 أبريل 1
+ 9:15 ← الأحد 4 أبريل 19:15
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

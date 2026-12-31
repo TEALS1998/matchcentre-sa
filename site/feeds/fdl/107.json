@@ -481,7 +481,7 @@
    "id": "mL79633",
    "comp": "league",
    "round": 27,
-   "date": "2027-04-03",
+   "date": "2027-04-04",
    "time": "19:15",
    "home": "الوحدة",
    "away": "الرائد",
@@ -489,7 +489,14 @@
    "venueEn": "King Abdulaziz Sports City, Makkah",
    "status": "upcoming",
    "score": null,
-   "changes": []
+   "changes": [
+    {
+     "field": "date",
+     "from": "السبت 3 أبريل 19:15",
+     "to": "الأحد 4 أبريل 19:15",
+     "at": "2026-12-31"
+    }
+   ]
   },
   {
    "id": "mL79639",

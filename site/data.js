@@ -7773,26 +7773,6 @@ window.LEAGUE_DATA = {
      "roundExact": true
     },
     {
-     "id": "mL79633",
-     "saffId": "L79633",
-     "comp": "league",
-     "round": 27,
-     "date": "2027-04-03",
-     "time": "19:15",
-     "home": "الوحدة",
-     "away": "الرائد",
-     "venue": "استاد مدينة الملك عبدالعزيز الرياضية (مكة المكرمة)",
-     "status": "upcoming",
-     "score": null,
-     "weather": {
-      "t": 33,
-      "c": "clear",
-      "src": "typical",
-      "at": "2026-12-24"
-     },
-     "roundExact": true
-    },
-    {
      "id": "mL79631",
      "saffId": "L79631",
      "comp": "league",
@@ -7831,6 +7811,41 @@ window.LEAGUE_DATA = {
       "at": "2026-12-24"
      },
      "roundExact": true
+    },
+    {
+     "id": "mL79633",
+     "saffId": "L79633",
+     "comp": "league",
+     "round": 27,
+     "date": "2027-04-04",
+     "time": "19:15",
+     "home": "الوحدة",
+     "away": "الرائد",
+     "venue": "استاد مدينة الملك عبدالعزيز الرياضية (مكة المكرمة)",
+     "status": "upcoming",
+     "score": null,
+     "roundExact": true,
+     "orig": "2027-04-03",
+     "changes": [
+      {
+       "field": "date",
+       "from": [
+        "Sat 3 Apr 2027 19:15",
+        "السبت 3 أبريل 19:15"
+       ],
+       "to": [
+        "Sun 4 Apr 2027 19:15",
+        "الأحد 4 أبريل 19:15"
+       ],
+       "at": "2026-12-31"
+      }
+     ],
+     "weather": {
+      "t": 29,
+      "c": "clear",
+      "src": "typical",
+      "at": "2026-12-31"
+     }
     },
     {
      "id": "mL79634",

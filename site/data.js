@@ -4,7 +4,7 @@
 /* weather per match: t = °C at kick off, c = sun|clear|partly|cloud|rain|storm|dust|fog,
    src = typical (same date last year) | forecast (within 14 days) | observed (after the match). Source: Open-Meteo. */
 window.LEAGUE_DATA = {
- "lastChecked": "2026-12-31",
+ "lastChecked": "2027-01-01",
  "source": "https://www.saff.com.sa/championship.php?id=416",
  "current": "2026/27",
  "teams": {
@@ -5782,10 +5782,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 20,
-      "c": "sun",
+      "t": 16,
+      "c": "rain",
       "src": "forecast",
-      "at": "2026-12-31"
+      "at": "2027-01-01"
      },
      "roundExact": true
     },
@@ -5802,10 +5802,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 15,
+      "t": 20,
       "c": "sun",
       "src": "forecast",
-      "at": "2026-12-31"
+      "at": "2027-01-01"
      },
      "roundExact": true
     },
@@ -5823,9 +5823,9 @@ window.LEAGUE_DATA = {
      "score": null,
      "weather": {
       "t": 21,
-      "c": "rain",
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-12-31"
+      "at": "2027-01-01"
      },
      "roundExact": true
     },
@@ -5845,7 +5845,7 @@ window.LEAGUE_DATA = {
       "t": 22,
       "c": "sun",
       "src": "forecast",
-      "at": "2026-12-31"
+      "at": "2027-01-01"
      },
      "roundExact": true
     },
@@ -5862,10 +5862,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 21,
+      "t": 20,
       "c": "sun",
       "src": "forecast",
-      "at": "2026-12-31"
+      "at": "2027-01-01"
      },
      "roundExact": true
     },
@@ -5885,17 +5885,17 @@ window.LEAGUE_DATA = {
       "t": 20,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-31"
+      "at": "2027-01-01"
      },
      "roundExact": true
     },
     {
      "id": "l18",
      "weather": {
-      "t": 20,
-      "c": "sun",
+      "t": 23,
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-12-31"
+      "at": "2027-01-01"
      },
      "comp": "league",
      "round": 18,
@@ -5961,10 +5961,10 @@ window.LEAGUE_DATA = {
       }
      ],
      "weather": {
-      "t": 24,
-      "c": "sun",
+      "t": 23,
+      "c": "partly",
       "src": "forecast",
-      "at": "2026-12-31"
+      "at": "2027-01-01"
      }
     },
     {
@@ -6010,7 +6010,7 @@ window.LEAGUE_DATA = {
       "t": 27,
       "c": "clear",
       "src": "forecast",
-      "at": "2026-12-31"
+      "at": "2027-01-01"
      }
     },
     {
@@ -6026,10 +6026,10 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 21,
-      "c": "partly",
+      "t": 16,
+      "c": "sun",
       "src": "forecast",
-      "at": "2026-12-31"
+      "at": "2027-01-01"
      },
      "roundExact": true,
      "changes": [
@@ -6073,19 +6073,19 @@ window.LEAGUE_DATA = {
      "status": "upcoming",
      "score": null,
      "weather": {
-      "t": 13,
-      "c": "partly",
+      "t": 16,
+      "c": "sun",
       "src": "forecast",
-      "at": "2026-12-31"
+      "at": "2027-01-01"
      }
     },
     {
      "id": "cup-r16",
      "weather": {
-      "t": 18,
+      "t": 24,
       "c": "sun",
       "src": "forecast",
-      "at": "2026-12-31"
+      "at": "2027-01-01"
      },
      "comp": "cup",
      "round": "r16",
@@ -6172,9 +6172,9 @@ window.LEAGUE_DATA = {
      "src": "Global Sports Archive fixture list (converted to Saudi time); SAFF schedule moved the round to 11-12 Jan 2027",
      "weather": {
       "t": 15,
-      "c": "partly",
+      "c": "clear",
       "src": "forecast",
-      "at": "2026-12-31"
+      "at": "2027-01-01"
      },
      "saffId": "37573"
     },
@@ -6206,9 +6206,9 @@ window.LEAGUE_DATA = {
      "src": "Global Sports Archive fixture list (converted to Saudi time); SAFF schedule moved the round to 11-12 Jan 2027",
      "weather": {
       "t": 12,
-      "c": "partly",
+      "c": "sun",
       "src": "forecast",
-      "at": "2026-12-31"
+      "at": "2027-01-01"
      },
      "saffId": "37570"
     },

@@ -7074,8 +7074,11 @@ window.LEAGUE_DATA = {
      "home": "الاتحاد",
      "away": "التعاون",
      "venue": "مدينة الأمير عبدالله الفيصل الرياضية (جدة)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      2,
+      2
+     ],
      "roundExact": true,
      "changes": [
       {
@@ -7096,7 +7099,8 @@ window.LEAGUE_DATA = {
       "c": "cloud",
       "src": "forecast",
       "at": "2026-12-31"
-     }
+     },
+     "svc": true
     },
     {
      "id": "m33148",

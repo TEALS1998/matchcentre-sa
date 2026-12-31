@@ -7678,19 +7678,33 @@ window.LEAGUE_DATA = {
      "comp": "league",
      "round": 27,
      "date": "2027-04-02",
-     "time": "16:10",
+     "time": "16:20",
      "home": "الجندل",
      "away": "الزلفي",
      "venue": "استاد جامعة الجوف (الجوف)",
      "status": "upcoming",
      "score": null,
+     "roundExact": true,
+     "changes": [
+      {
+       "field": "time",
+       "from": [
+        "Fri 2 Apr 2027 16:10",
+        "الجمعة 2 أبريل 16:10"
+       ],
+       "to": [
+        "Fri 2 Apr 2027 16:20",
+        "الجمعة 2 أبريل 16:20"
+       ],
+       "at": "2026-12-31"
+      }
+     ],
      "weather": {
       "t": 28,
       "c": "cloud",
       "src": "typical",
-      "at": "2026-12-24"
-     },
-     "roundExact": true
+      "at": "2026-12-31"
+     }
     },
     {
      "id": "mL79627",

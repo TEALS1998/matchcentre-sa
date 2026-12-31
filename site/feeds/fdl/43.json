@@ -469,14 +469,21 @@
    "comp": "league",
    "round": 27,
    "date": "2027-04-02",
-   "time": "16:10",
+   "time": "16:20",
    "home": "الجندل",
    "away": "الزلفي",
    "venue": "استاد جامعة الجوف (الجوف)",
    "venueEn": "Al Jouf University Stadium, Sakaka",
    "status": "upcoming",
    "score": null,
-   "changes": []
+   "changes": [
+    {
+     "field": "time",
+     "from": "الجمعة 2 أبريل 16:10",
+     "to": "الجمعة 2 أبريل 16:20",
+     "at": "2026-12-31"
+    }
+   ]
   },
   {
    "id": "mL79635",

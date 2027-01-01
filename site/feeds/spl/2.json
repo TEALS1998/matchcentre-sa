@@ -504,8 +504,11 @@
    "away": "الهلال",
    "venue": "الأول بارك (الرياض)",
    "venueEn": "Al-Awwal Park, Riyadh",
-   "status": "upcoming",
-   "score": null,
+   "status": "played",
+   "score": [
+    0,
+    1
+   ],
    "changes": [
     {
      "field": "time",

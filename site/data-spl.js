@@ -7112,15 +7112,19 @@ window.LEAGUE_DATA = {
      "home": "أبها",
      "away": "الفتح",
      "venue": "استاد مدينة الأمير سلطان بن عبدالعزيز الرياضية (أبها)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      2,
+      0
+     ],
      "roundExact": true,
      "weather": {
       "t": 16,
       "c": "rain",
       "src": "forecast",
       "at": "2027-01-01"
-     }
+     },
+     "svc": true
     },
     {
      "id": "m33156",

@@ -7136,15 +7136,19 @@ window.LEAGUE_DATA = {
      "home": "نيوم",
      "away": "الأهلي",
      "venue": "استاد مدينة الملك خالد الرياضية (تبوك)",
-     "status": "upcoming",
-     "score": null,
+     "status": "played",
+     "score": [
+      2,
+      2
+     ],
      "roundExact": true,
      "weather": {
       "t": 16,
       "c": "sun",
       "src": "forecast",
       "at": "2027-01-01"
-     }
+     },
+     "svc": true
     },
     {
      "id": "m33153",
